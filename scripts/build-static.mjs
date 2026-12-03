@@ -9,6 +9,8 @@ const files = [
   "app.js",
   "styles.css",
   "monk-skin.css",
+  "monk-dark.css",
+  "monk-dark-fix.css",
   "og.png",
   "robots.txt",
   "sitemap.xml",
@@ -35,11 +37,13 @@ for (const file of files) {
 await cp(resolve(root, "reports"), resolve(output, "reports"), { recursive: true });
 // 第三方库放在自己站上（不在运行时依赖 unpkg 等公共 CDN）；文件名带版本号，升级时换文件名
 await cp(resolve(root, "vendor"), resolve(output, "vendor"), { recursive: true });
+// Monk 动效层（来自 monk-universe/ui，规范见那边 README 第 7 节）
+await cp(resolve(root, "ui"), resolve(output, "ui"), { recursive: true });
 
 // app.js / styles.css 加内容指纹：文件一改网址就变，所以可以让浏览器长期缓存
 const sha = (buf, enc = "hex") => createHash("sha256").update(buf).digest(enc);
 let html = await readFile(resolve(output, "index.html"), "utf8");
-for (const asset of ["app.js", "styles.css", "monk-skin.css"]) {
+for (const asset of ["app.js", "styles.css", "monk-skin.css", "monk-dark.css", "monk-dark-fix.css", "ui/monk-motion.css", "ui/monk-motion.js"]) {
   const version = sha(await readFile(resolve(output, asset))).slice(0, 10);
   html = html.replace(new RegExp(`(["'])${asset.replace(/[.-]/g, "\\$&")}(\\?v=[^"']*)?\\1`, "g"), (_, q) => `${q}${asset}?v=${version}${q}`);
 }
@@ -79,6 +83,12 @@ const headers = `# 由 scripts/build-static.mjs 生成
 /styles.css
   Cache-Control: ${LONG}
 /monk-skin.css
+  Cache-Control: ${LONG}
+/monk-dark.css
+  Cache-Control: ${LONG}
+/monk-dark-fix.css
+  Cache-Control: ${LONG}
+/ui/*
   Cache-Control: ${LONG}
 /og.png
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800

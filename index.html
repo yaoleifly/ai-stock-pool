@@ -2,8 +2,37 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
+    <script>/* monk 白天/黑夜 统一写法 v1：见 monk-universe/ui/theme-init.js */(function () {
+  var d = document.documentElement, mq = window.matchMedia ? matchMedia('(prefers-color-scheme: light)') : null;
+  var LIGHT = '#FAF8F4', DARK = '#07080B';
+  function saved() { try { var t = localStorage.getItem('theme') || localStorage.getItem('mk-theme'); return t === 'light' || t === 'dark' ? t : null; } catch (e) { return null; } }
+  function meta() { var ms = document.querySelectorAll('meta[name="theme-color"]'), c = d.classList.contains('dark') ? DARK : LIGHT; for (var i = 0; i < ms.length; i++) { ms[i].setAttribute('content', c); ms[i].removeAttribute('media'); } }
+  function apply(k) { d.classList.toggle('dark', k === 'dark'); if (d.getAttribute('data-theme') !== k) d.setAttribute('data-theme', k); meta(); }
+  function set(k, remember) {
+    apply(k);
+    if (remember) { try { localStorage.setItem('theme', k); localStorage.removeItem('mk-theme'); } catch (e) {} }
+    try { window.dispatchEvent(new CustomEvent('monk-theme', { detail: { dark: k === 'dark' } })); } catch (e) {}
+  }
+  apply(saved() || (mq && mq.matches ? 'light' : 'dark'));
+  window.monkTheme = {
+    isDark: function () { return d.classList.contains('dark'); },
+    set: function (dark, remember) { set(dark ? 'dark' : 'light', remember !== false); },
+    toggle: function () { set(d.classList.contains('dark') ? 'light' : 'dark', true); }
+  };
+  if (mq && mq.addEventListener) mq.addEventListener('change', function (e) { if (!saved()) set(e.matches ? 'light' : 'dark', false); });
+  // 兼容旧代码：直接改 data-theme 的（monk-ui 老按钮）→ 同步 html.dark 并存 'theme'；直接改 html.dark 的（首页老按钮，自己存了 'theme'）→ 同步镜像和顶栏颜色
+  if (window.MutationObserver) new MutationObserver(function (ms) {
+    for (var i = 0; i < ms.length; i++) {
+      var dark = d.classList.contains('dark'), k = d.getAttribute('data-theme');
+      if (ms[i].attributeName === 'data-theme') { if ((k === 'dark' || k === 'light') && (k === 'dark') !== dark) set(k, true); }
+      else if (k !== (dark ? 'dark' : 'light')) { d.setAttribute('data-theme', dark ? 'dark' : 'light'); meta(); try { window.dispatchEvent(new CustomEvent('monk-theme', { detail: { dark: dark } })); } catch (e) {} }
+    }
+  }).observe(d, { attributes: true, attributeFilter: ['data-theme', 'class'] });
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-theme-toggle]'); if (b) { e.preventDefault(); window.monkTheme.toggle(); } });
+  document.addEventListener('DOMContentLoaded', meta);
+})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="light dark" />
     <title>AI 产业链股票池 · 美股 / A 股产业链研究台 | 挖掘机</title>
     <meta name="description" content="把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力，看到线索一键带进挖掘机深度研究。免费使用。" />
     <meta name="keywords" content="AI 产业链,股票池,美股,A股,产业图谱,英伟达产业链,算力,HBM,CPO,光模块,投资研究" />
@@ -23,13 +52,17 @@
     <meta name="twitter:title" content="AI 产业链股票池 · 美股 / A 股产业链研究台 | 挖掘机" />
     <meta name="twitter:description" content="把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力，看到线索一键带进挖掘机深度研究。免费使用。" />
     <meta name="twitter:image" content="https://stocks.mastersgo.cc/og.png" />
-    <meta name="theme-color" content="#FAFAF9" />
+    <meta name="theme-color" content="#07080B" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt：给 AI 读的站点说明" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://monk.party/#org","name":"monk.party","alternateName":["Monk","monk 宇宙"],"url":"https://monk.party/","logo":"https://monk.party/favicon.svg","sameAs":["https://universe.monk.party/"]},{"@type":"WebSite","@id":"https://stocks.mastersgo.cc/#website","url":"https://stocks.mastersgo.cc/","name":"AI 产业链股票池","inLanguage":"zh-CN","publisher":{"@id":"https://monk.party/#org"},"isPartOf":{"@id":"https://universe.monk.party/#website"}},{"@type":"WebApplication","@id":"https://stocks.mastersgo.cc/#app","name":"AI 产业链股票池","url":"https://stocks.mastersgo.cc/","description":"把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力，看到线索一键带进挖掘机深度研究。免费使用。","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"zh-CN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"image":"https://stocks.mastersgo.cc/og.png","publisher":{"@id":"https://monk.party/#org"},"featureList":["美股和 A 股 AI 产业链关系图谱（上游 / 中游 / 下游）","主动发现：新冒出来的候选和论文信号","实时行情位置","政策压力站","一键带进挖掘机（mastersgo.cc）深度研究"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"monk 宇宙","item":"https://universe.monk.party/"},{"@type":"ListItem","position":2,"name":"挖掘机","item":"https://mastersgo.cc/"},{"@type":"ListItem","position":3,"name":"AI 产业链股票池","item":"https://stocks.mastersgo.cc/"}]}]}</script>
     <link rel="preload" href="vendor/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="brand.svg" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="monk-skin.css" />
+    <link rel="stylesheet" href="monk-dark.css" />
+    <link rel="stylesheet" href="monk-dark-fix.css" />
+    <link rel="stylesheet" href="ui/monk-motion.css" />
+    <script src="ui/monk-motion.js" data-mm="auto" defer></script>
     <script defer src="vendor/lucide-0.475.0.min.js"></script>
     <script type="module" src="app.js"></script>
     <script src="https://universe.monk.party/switcher.js" data-site="stockpool" defer></script>
@@ -64,6 +97,10 @@
             <i data-lucide="pickaxe" aria-hidden="true"></i>
             <span>挖掘机</span>
           </a>
+          <button class="topbar-nav-link topbar-theme" type="button" data-theme-toggle aria-label="切换白天 / 黑夜" title="切换白天 / 黑夜">
+            <svg class="t-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="t-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 15.4A9 9 0 0 1 8.6 3.6 9 9 0 1 0 20.4 15.4Z"/></svg>
+          </button>
         </nav>
         <div class="topbar-meta">
           <span class="live-dot" aria-hidden="true"></span>

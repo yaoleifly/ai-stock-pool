@@ -1,0 +1,13 @@
+/* 黑夜模式的手工修正（monk-dark.css 是从亮色样式自动推出来的，这里补它推不准的地方）。2026-12-04 */
+html.dark body { background: #07080B; }
+.topbar-theme { cursor: pointer; font: inherit; }
+.topbar-theme svg { width: 16px; height: 16px; }
+.topbar-theme .t-moon { display: none; }
+html:not(.dark) .topbar-theme .t-sun { display: none; }
+html:not(.dark) .topbar-theme .t-moon { display: inline; }
+/* 手机上顶栏只剩图标时，图标被 flex 压成 4px 宽（原来就有的问题） */
+.topbar-nav-link svg, .topbar-nav-link .lucide { flex: none; }
+/* 这几组小按钮在亮色下用的是浏览器默认底色；黑夜里浏览器默认是很亮的灰，换成 Monk 深色 */
+html.dark .relation-filter button, html.dark .graph-focus-filter button, html.dark .graph-mode-filter button { background-color: #15171C; border: 1px solid rgba(255,255,255,.08); }
+html.dark .relation-filter button:hover, html.dark .relation-filter button.is-active, html.dark .graph-focus-filter button:hover, html.dark .graph-mode-filter button:hover, html.dark .graph-mode-filter button.is-active { background-color: #1D2027; }
+html.dark .graph-focus-filter button.is-active { background-color: rgba(249,115,22,.12); border-color: rgba(249,115,22,.4); color: #FDBA74; }
