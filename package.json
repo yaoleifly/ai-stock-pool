@@ -10,7 +10,8 @@
     "validate:data": "node scripts/validate-data.mjs",
     "check": "npm run validate:data && npm run test && npm run build && node scripts/wrangler-dry-run.mjs",
     "deploy": "npm run build && wrangler deploy",
-    "deploy:cloudflare": "npm run deploy"
+    "deploy:cloudflare": "npm run deploy",
+    "prebuild": "node scripts/gen-dark.mjs monk-dark.css styles.css monk-skin.css"
   },
   "engines": {
     "node": ">=22"
