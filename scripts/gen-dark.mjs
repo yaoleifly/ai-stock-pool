@@ -59,6 +59,8 @@ const fmt = ([r, g, b], a, alphaRaw) =>
 
 function darkOf(c, role) {
   let [L, C, H] = rgb2oklch(c.rgb);
+  // 浅底上用来压一层的「半透明深色」（细线、悬停底色）：黑夜里换成半透明白，否则在深底上看不见
+  if (c.a < 0.4 && L < 0.5 && role !== "text" && !c.alphaRaw) return fmt([255, 255, 255], Math.min(c.a * 1.1, 0.2));
   const chroma = C > 0.06;
   if (role === "bg") {
     if (L >= 0.85) { L = 0.13 + (L - 0.85) * 0.55; C = Math.min(C * 0.5, 0.035); }      // 白底、浅色块 → 深色面板（越白的面板在黑夜里越亮一点，层次不倒过来）
@@ -129,7 +131,7 @@ const prefixSel = (sel) => sel.split(",").map((s) => {
   s = s.trim(); if (!s) return s;
   if (/^:root\b/.test(s)) return s.replace(/^:root/, PREFIX);
   if (/^html\b/.test(s)) return s.replace(/^html(\.[\w-]+|\[[^\]]+\])*/, (m) => PREFIX + m.slice(4));
-  return `${PREFIX} ${s}`;
+  return `:where(${PREFIX}) ${s}`; // :where() 不加权重：黑夜规则和原来的亮色规则一样「重」，原来更具体的规则（比如用变量上色的涨跌颜色）照样生效
 }).join(",\n");
 // 先按顺序收集所有「媒体条件 + 选择器 + 属性」的最后一个值（后面的文件覆盖前面的，比如皮肤文件把底色改成 transparent / 变量），再只给最终生效、带颜色的值出黑夜版
 const decl = new Map(); // key -> { media, sel, prop, val, order }
