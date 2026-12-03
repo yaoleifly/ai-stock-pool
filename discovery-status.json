@@ -1,14 +1,19 @@
 {
   "version": 1,
   "status": "success",
-  "attemptedAt": "2026-12-02T06:49:48.661988+00:00",
-  "attemptedDate": "2026-12-02",
-  "dataDate": "2026-12-02",
+  "attemptedAt": "2026-12-03T08:01:55.573429+00:00",
+  "attemptedDate": "2026-12-03",
+  "dataDate": "2026-12-03",
   "message": "主动发现数据已更新。",
   "counts": {
-    "signals": 114,
-    "papers": 0,
-    "candidates": 61
+    "signals": 58,
+    "papers": 8,
+    "candidates": 50
   },
-  "warnings": []
+  "warnings": [
+    "arXiv KV cache and inference memory: CalledProcessError: Command '['curl', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', 'StockDiscoveryEngine/0.",
+    "arXiv Mixture of experts: CalledProcessError: Command '['curl', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', 'StockDiscoveryEngine/0.",
+    "arXiv Inference serving: CalledProcessError: Command '['curl', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', 'StockDiscoveryEngine/0.",
+    "arXiv World models and robotics: CalledProcessError: Command '['curl', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', 'StockDiscoveryEngine/0."
+  ]
 }
