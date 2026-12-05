@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T01:54:48.468554+00:00",
+  "asOf": "2026-12-05T10:54:29.159159+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -30,7 +30,7 @@
       "id": "ust10y",
       "name": "10年期美债",
       "weight": 0.15,
-      "pressureScore": 81.8,
+      "pressureScore": 82.1,
       "value": "5.022%",
       "changeLabel": "近5日 +9bp",
       "direction": "收益率上升增加压力",
@@ -121,7 +121,7 @@
     {
       "id": "rates",
       "name": "利率与财政约束",
-      "score": 81.8,
+      "score": 82.1,
       "components": [
         "10年期美债"
       ],
@@ -242,34 +242,27 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T01:54:47.806875+00:00",
+      "updatedAt": "2026-12-05T10:54:28.053362+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
     {
       "id": "technology",
       "name": "科技与出口管制",
-      "phase": "escalation",
+      "phase": "softening",
       "phaseCounts": {
-        "escalation": 1,
+        "escalation": 0,
         "softening": 1,
         "execution": 0,
-        "monitoring": 6
+        "monitoring": 7
       },
       "items": [
         {
-          "title": "Trump administration issues new warning to U.S. companies about risks in China - PBS",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5",
-          "source": "PBS",
-          "publishedAt": "2026-11-30T21:07:46+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Wall Street Investment Banks Pour Cold Water: New Semiconductor Export Control Bill Is \"More Noise Than Substance,\" Trump Administration Lacks Will to Push It - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVbFBodXdVNW5nODdxQmp4WVV0YTVxTURHUU1GTURuNWhsdWVMR0Z4MUYxY2NWQVRMN2Z1dVZXT1hyWkpMOEZ1My16OFJrT0JKS3FEZmw4aEVKS3oyUGw4Y0xsYzVYblQ2RnMyaDNCM2xxV2N3Q3c?oc=5",
+          "title": "Jensen Huang Admits Chinese Smuggling of AI Chips; Trump Says He 'May Withdraw Support' - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VFV4US1CU0xfbG1VdTZkSHZzWXVZMF9OaDJBVmZHeGpwdXdGV0FCNUhVTjJ1emhEbml3NnF2R1NtZGlnVVIzbkNUajVlSmVaQ2NMUTVWU1JvcXF1c2lteTc2ZnpUT0s1OTlLMngwajVXSFVoLUE?oc=5",
           "source": "BigGo Finance",
-          "publishedAt": "2026-12-02T09:25:00+00:00",
-          "phase": "escalation"
+          "publishedAt": "2026-12-05T07:35:00+00:00",
+          "phase": "softening"
         },
         {
           "title": "Trump Administration Moves to Close A.I. Chip Loophole Ahead of China Trip - The New York Times",
@@ -284,6 +277,13 @@
           "source": "China Briefing",
           "publishedAt": "2026-11-26T08:00:00+00:00",
           "phase": "monitoring"
+        },
+        {
+          "title": "The BR International Trade Report: November 2026 - Blank Rome LLP",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVdVSFduOHNDeWdxVmhPRUs2ZUF4alV2aVhiSG1tSnNRa1dWcXZnMEYtMnBxMm9hUF9KTmhlRWc4UGs3QVdqMGxKd1poZmVIYTFpTVUzTUdqZHJlbVhrSkRmU3VweWJkVDRHQ05QekJEZ09BMWdXR1N3YUxJTE1ET21HZzFEaG5kaU55UzVNNHQ2eG01?oc=5",
+          "source": "Blank Rome LLP",
+          "publishedAt": "2026-11-09T08:00:00+00:00",
+          "phase": "monitoring"
         }
       ],
       "poolCategories": [
@@ -294,9 +294,9 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T01:54:47.731087+00:00",
-      "phaseLabel": "强硬升级",
-      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
+      "updatedAt": "2026-12-05T10:54:27.903336+00:00",
+      "phaseLabel": "软化/谈判",
+      "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
     },
     {
       "id": "geopolitical",
@@ -331,11 +331,11 @@
           "phase": "softening"
         },
         {
-          "title": "Trump says ceasefire ‘over’ after U.S., Iran trade attacks but that talks can continue - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNtd1V3TWhyd0hDQzlLOGJQUlhobGw3VTlJYnp0a3Ayak9tdEIzSXFJekhiNXFiRnZjSEZxN1dFczZtUVRWM0REcnRCSDZnVW9aUkFpeDhRUWhlSnM2YTFzRXMzdTlielRWOU96c1BBaDIxSlFFbnVpazF4M01TUGxFY2RzSnVnQ21UV29YOFk4c3VIeDhTZ3JpX1VHcXhEb0ZlQ0x5SF9pYVdobzZ0dmdxQlRNZnc?oc=5",
-          "source": "NBC News",
+          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
+          "source": "BBC",
           "publishedAt": "2026-07-08T07:00:00+00:00",
-          "phase": "softening"
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T01:54:47.631774+00:00",
+      "updatedAt": "2026-12-05T10:54:27.864251+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T01:54:47.747840+00:00",
+      "updatedAt": "2026-12-05T10:54:28.097385+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-05T01:54:48.466781+00:00",
+    "asOf": "2026-12-05T10:54:29.157032+00:00",
     "aggregateScore": 69.2,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -1124,704 +1124,704 @@
         ],
         "priceTimeline": [
           {
-            "date": "2026-07-15",
-            "price": 529.14,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 27826200
-          },
-          {
             "date": "2026-07-16",
             "price": 500.94,
-            "priceIndex": 94.67,
-            "sectorIndex": 95.54,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
             "volume": 27093700
           },
           {
             "date": "2026-07-17",
             "price": 495.76,
-            "priceIndex": 93.69,
-            "sectorIndex": 93.97,
+            "priceIndex": 98.97,
+            "sectorIndex": 98.36,
             "volume": 32115900
           },
           {
             "date": "2026-07-20",
             "price": 503.57,
-            "priceIndex": 95.17,
-            "sectorIndex": 94.39,
+            "priceIndex": 100.53,
+            "sectorIndex": 98.8,
             "volume": 23440700
           },
           {
             "date": "2026-07-21",
             "price": 544.43,
-            "priceIndex": 102.89,
-            "sectorIndex": 99.54,
+            "priceIndex": 108.68,
+            "sectorIndex": 104.18,
             "volume": 29045100
           },
           {
             "date": "2026-07-22",
             "price": 552.33,
-            "priceIndex": 104.38,
-            "sectorIndex": 100.05,
+            "priceIndex": 110.26,
+            "sectorIndex": 104.72,
             "volume": 24776700
           },
           {
             "date": "2026-07-23",
             "price": 539.69,
-            "priceIndex": 101.99,
-            "sectorIndex": 99.27,
+            "priceIndex": 107.74,
+            "sectorIndex": 103.91,
             "volume": 27155100
           },
           {
             "date": "2026-07-24",
             "price": 521.95,
-            "priceIndex": 98.64,
-            "sectorIndex": 94.91,
+            "priceIndex": 104.19,
+            "sectorIndex": 99.34,
             "volume": 27200700
           },
           {
             "date": "2026-07-27",
             "price": 494.95,
-            "priceIndex": 93.54,
-            "sectorIndex": 92.97,
+            "priceIndex": 98.8,
+            "sectorIndex": 97.31,
             "volume": 31800300
           },
           {
             "date": "2026-07-28",
             "price": 454.62,
-            "priceIndex": 85.92,
-            "sectorIndex": 88.51,
+            "priceIndex": 90.75,
+            "sectorIndex": 92.64,
             "volume": 36315500
           },
           {
             "date": "2026-07-29",
             "price": 429.56,
-            "priceIndex": 81.18,
-            "sectorIndex": 83.74,
+            "priceIndex": 85.75,
+            "sectorIndex": 87.65,
             "volume": 32304900
           },
           {
             "date": "2026-07-30",
             "price": 485.39,
-            "priceIndex": 91.73,
-            "sectorIndex": 90.86,
+            "priceIndex": 96.9,
+            "sectorIndex": 95.1,
             "volume": 36936600
           },
           {
             "date": "2026-07-31",
             "price": 476.15,
-            "priceIndex": 89.99,
-            "sectorIndex": 90.93,
+            "priceIndex": 95.05,
+            "sectorIndex": 95.17,
             "volume": 26615700
           },
           {
             "date": "2026-08-03",
             "price": 484.64,
-            "priceIndex": 91.59,
-            "sectorIndex": 91.43,
+            "priceIndex": 96.75,
+            "sectorIndex": 95.7,
             "volume": 24422300
           },
           {
             "date": "2026-08-04",
             "price": 518.58,
-            "priceIndex": 98.0,
-            "sectorIndex": 97.65,
+            "priceIndex": 103.52,
+            "sectorIndex": 102.21,
             "volume": 48463600
           },
           {
             "date": "2026-08-05",
             "price": 482.05,
-            "priceIndex": 91.1,
-            "sectorIndex": 95.58,
+            "priceIndex": 96.23,
+            "sectorIndex": 100.04,
             "volume": 49615800
           },
           {
             "date": "2026-08-06",
             "price": 489.28,
-            "priceIndex": 92.47,
-            "sectorIndex": 95.9,
+            "priceIndex": 97.67,
+            "sectorIndex": 100.38,
             "volume": 24675300
           },
           {
             "date": "2026-08-07",
             "price": 483.36,
-            "priceIndex": 91.35,
-            "sectorIndex": 97.84,
+            "priceIndex": 96.49,
+            "sectorIndex": 102.41,
             "volume": 26618800
           },
           {
             "date": "2026-08-10",
             "price": 469.56,
-            "priceIndex": 88.74,
-            "sectorIndex": 95.34,
+            "priceIndex": 93.74,
+            "sectorIndex": 99.79,
             "volume": 19656600
           },
           {
             "date": "2026-08-11",
             "price": 474.32,
-            "priceIndex": 89.64,
-            "sectorIndex": 96.21,
+            "priceIndex": 94.69,
+            "sectorIndex": 100.7,
             "volume": 18052500
           },
           {
             "date": "2026-08-12",
             "price": 482.93,
-            "priceIndex": 91.27,
-            "sectorIndex": 98.44,
+            "priceIndex": 96.4,
+            "sectorIndex": 103.04,
             "volume": 18628300
           },
           {
             "date": "2026-08-13",
             "price": 483.01,
-            "priceIndex": 91.28,
-            "sectorIndex": 99.18,
+            "priceIndex": 96.42,
+            "sectorIndex": 103.82,
             "volume": 18764900
           },
           {
             "date": "2026-08-14",
             "price": 514.39,
-            "priceIndex": 97.21,
-            "sectorIndex": 99.13,
+            "priceIndex": 102.68,
+            "sectorIndex": 103.75,
             "volume": 25570300
           },
           {
             "date": "2026-08-17",
             "price": 506.0,
-            "priceIndex": 95.63,
-            "sectorIndex": 100.69,
+            "priceIndex": 101.01,
+            "sectorIndex": 105.39,
             "volume": 20057600
           },
           {
             "date": "2026-08-18",
             "price": 484.39,
-            "priceIndex": 91.54,
-            "sectorIndex": 95.7,
+            "priceIndex": 96.7,
+            "sectorIndex": 100.17,
             "volume": 23721500
           },
           {
             "date": "2026-08-19",
             "price": 466.42,
-            "priceIndex": 88.15,
-            "sectorIndex": 93.59,
+            "priceIndex": 93.11,
+            "sectorIndex": 97.96,
             "volume": 19208400
           },
           {
             "date": "2026-08-20",
             "price": 469.46,
-            "priceIndex": 88.72,
-            "sectorIndex": 94.07,
+            "priceIndex": 93.72,
+            "sectorIndex": 98.46,
             "volume": 15178900
           },
           {
             "date": "2026-08-21",
             "price": 473.25,
-            "priceIndex": 89.44,
-            "sectorIndex": 93.66,
+            "priceIndex": 94.47,
+            "sectorIndex": 98.03,
             "volume": 14343900
           },
           {
             "date": "2026-08-24",
             "price": 456.75,
-            "priceIndex": 86.32,
-            "sectorIndex": 91.16,
+            "priceIndex": 91.18,
+            "sectorIndex": 95.42,
             "volume": 16602200
           },
           {
             "date": "2026-08-25",
             "price": 479.18,
-            "priceIndex": 90.56,
-            "sectorIndex": 92.58,
+            "priceIndex": 95.66,
+            "sectorIndex": 96.9,
             "volume": 19001400
           },
           {
             "date": "2026-08-26",
             "price": 480.93,
-            "priceIndex": 90.89,
-            "sectorIndex": 92.82,
+            "priceIndex": 96.01,
+            "sectorIndex": 97.15,
             "volume": 14348100
           },
           {
             "date": "2026-08-27",
             "price": 476.67,
-            "priceIndex": 90.08,
-            "sectorIndex": 94.63,
+            "priceIndex": 95.16,
+            "sectorIndex": 99.04,
             "volume": 16441800
           },
           {
             "date": "2026-08-28",
             "price": 465.58,
-            "priceIndex": 87.99,
-            "sectorIndex": 91.6,
+            "priceIndex": 92.94,
+            "sectorIndex": 95.88,
             "volume": 15373900
           },
           {
             "date": "2026-08-31",
             "price": 470.72,
-            "priceIndex": 88.96,
-            "sectorIndex": 92.03,
+            "priceIndex": 93.97,
+            "sectorIndex": 96.33,
             "volume": 12463000
           },
           {
             "date": "2026-09-01",
             "price": 459.61,
-            "priceIndex": 86.86,
-            "sectorIndex": 90.1,
+            "priceIndex": 91.75,
+            "sectorIndex": 94.31,
             "volume": 16212800
           },
           {
             "date": "2026-09-02",
             "price": 457.06,
-            "priceIndex": 86.38,
-            "sectorIndex": 90.31,
+            "priceIndex": 91.24,
+            "sectorIndex": 94.52,
             "volume": 11938800
           },
           {
             "date": "2026-09-03",
             "price": 456.16,
-            "priceIndex": 86.21,
-            "sectorIndex": 90.44,
+            "priceIndex": 91.06,
+            "sectorIndex": 94.67,
             "volume": 14868100
           },
           {
             "date": "2026-09-04",
             "price": 477.57,
-            "priceIndex": 90.25,
-            "sectorIndex": 93.62,
+            "priceIndex": 95.33,
+            "sectorIndex": 97.99,
             "volume": 19678700
           },
           {
             "date": "2026-09-08",
             "price": 505.74,
-            "priceIndex": 95.58,
-            "sectorIndex": 95.16,
+            "priceIndex": 100.96,
+            "sectorIndex": 99.6,
             "volume": 28166500
           },
           {
             "date": "2026-09-09",
             "price": 521.1,
-            "priceIndex": 98.48,
-            "sectorIndex": 95.81,
+            "priceIndex": 104.02,
+            "sectorIndex": 100.28,
             "volume": 22152400
           },
           {
             "date": "2026-09-10",
             "price": 503.6,
-            "priceIndex": 95.17,
-            "sectorIndex": 93.19,
+            "priceIndex": 100.53,
+            "sectorIndex": 97.54,
             "volume": 16005500
           },
           {
             "date": "2026-09-11",
             "price": 516.13,
-            "priceIndex": 97.54,
-            "sectorIndex": 94.92,
+            "priceIndex": 103.03,
+            "sectorIndex": 99.35,
             "volume": 19026200
           },
           {
             "date": "2026-09-14",
             "price": 493.41,
-            "priceIndex": 93.25,
-            "sectorIndex": 89.58,
+            "priceIndex": 98.5,
+            "sectorIndex": 93.76,
             "volume": 24810100
           },
           {
             "date": "2026-09-15",
             "price": 504.2,
-            "priceIndex": 95.29,
-            "sectorIndex": 89.84,
+            "priceIndex": 100.65,
+            "sectorIndex": 94.03,
             "volume": 17134000
           },
           {
             "date": "2026-09-16",
             "price": 512.5,
-            "priceIndex": 96.86,
-            "sectorIndex": 90.42,
+            "priceIndex": 102.31,
+            "sectorIndex": 94.64,
             "volume": 22317700
           },
           {
             "date": "2026-09-17",
             "price": 545.09,
-            "priceIndex": 103.01,
-            "sectorIndex": 93.49,
+            "priceIndex": 108.81,
+            "sectorIndex": 97.85,
             "volume": 28464700
           },
           {
             "date": "2026-09-18",
             "price": 559.82,
-            "priceIndex": 105.8,
-            "sectorIndex": 96.0,
+            "priceIndex": 111.75,
+            "sectorIndex": 100.48,
             "volume": 31867300
           },
           {
             "date": "2026-09-21",
             "price": 615.52,
-            "priceIndex": 116.32,
-            "sectorIndex": 100.73,
+            "priceIndex": 122.87,
+            "sectorIndex": 105.44,
             "volume": 44494300
           },
           {
             "date": "2026-09-22",
             "price": 623.77,
-            "priceIndex": 117.88,
-            "sectorIndex": 103.15,
+            "priceIndex": 124.52,
+            "sectorIndex": 107.97,
             "volume": 28282800
           },
           {
             "date": "2026-09-23",
             "price": 614.61,
-            "priceIndex": 116.15,
-            "sectorIndex": 101.88,
+            "priceIndex": 122.69,
+            "sectorIndex": 106.64,
             "volume": 16338200
           },
           {
             "date": "2026-09-24",
             "price": 629.26,
-            "priceIndex": 118.92,
-            "sectorIndex": 101.95,
+            "priceIndex": 125.62,
+            "sectorIndex": 106.7,
             "volume": 25318900
           },
           {
             "date": "2026-09-25",
             "price": 630.63,
-            "priceIndex": 119.18,
-            "sectorIndex": 103.14,
+            "priceIndex": 125.89,
+            "sectorIndex": 107.95,
             "volume": 17632100
           },
           {
             "date": "2026-09-28",
             "price": 607.87,
-            "priceIndex": 114.88,
-            "sectorIndex": 100.99,
+            "priceIndex": 121.35,
+            "sectorIndex": 105.71,
             "volume": 22124100
           },
           {
             "date": "2026-09-29",
             "price": 607.57,
-            "priceIndex": 114.82,
-            "sectorIndex": 102.19,
+            "priceIndex": 121.29,
+            "sectorIndex": 106.96,
             "volume": 16513900
           },
           {
             "date": "2026-09-30",
             "price": 611.76,
-            "priceIndex": 115.61,
-            "sectorIndex": 102.41,
+            "priceIndex": 122.12,
+            "sectorIndex": 107.19,
             "volume": 16749100
           },
           {
             "date": "2026-10-01",
             "price": 615.73,
-            "priceIndex": 116.36,
-            "sectorIndex": 103.79,
+            "priceIndex": 122.91,
+            "sectorIndex": 108.64,
             "volume": 17134500
           },
           {
             "date": "2026-10-02",
             "price": 633.91,
-            "priceIndex": 119.8,
-            "sectorIndex": 106.06,
+            "priceIndex": 126.54,
+            "sectorIndex": 111.01,
             "volume": 19865300
           },
           {
             "date": "2026-10-05",
             "price": 631.75,
-            "priceIndex": 119.39,
-            "sectorIndex": 106.17,
+            "priceIndex": 126.11,
+            "sectorIndex": 111.12,
             "volume": 13717500
           },
           {
             "date": "2026-10-06",
             "price": 649.42,
-            "priceIndex": 122.73,
-            "sectorIndex": 106.16,
+            "priceIndex": 129.64,
+            "sectorIndex": 111.11,
             "volume": 24245900
           },
           {
             "date": "2026-10-07",
             "price": 645.86,
-            "priceIndex": 122.06,
-            "sectorIndex": 104.96,
+            "priceIndex": 128.93,
+            "sectorIndex": 109.86,
             "volume": 18561100
           },
           {
             "date": "2026-10-08",
             "price": 620.68,
-            "priceIndex": 117.3,
-            "sectorIndex": 101.44,
+            "priceIndex": 123.9,
+            "sectorIndex": 106.18,
             "volume": 23488200
           },
           {
             "date": "2026-10-09",
             "price": 608.1,
-            "priceIndex": 114.92,
-            "sectorIndex": 100.74,
+            "priceIndex": 121.39,
+            "sectorIndex": 105.45,
             "volume": 13733300
           },
           {
             "date": "2026-10-12",
             "price": 594.24,
-            "priceIndex": 112.3,
-            "sectorIndex": 98.12,
+            "priceIndex": 118.62,
+            "sectorIndex": 102.7,
             "volume": 15379900
           },
           {
             "date": "2026-10-13",
             "price": 605.53,
-            "priceIndex": 114.44,
-            "sectorIndex": 97.95,
+            "priceIndex": 120.88,
+            "sectorIndex": 102.53,
             "volume": 17932700
           },
           {
             "date": "2026-10-14",
             "price": 570.82,
-            "priceIndex": 107.88,
-            "sectorIndex": 93.54,
+            "priceIndex": 113.95,
+            "sectorIndex": 97.91,
             "volume": 22319500
           },
           {
             "date": "2026-10-15",
             "price": 562.23,
-            "priceIndex": 106.25,
-            "sectorIndex": 92.7,
+            "priceIndex": 112.23,
+            "sectorIndex": 97.02,
             "volume": 28834600
           },
           {
             "date": "2026-10-16",
             "price": 528.75,
-            "priceIndex": 99.93,
-            "sectorIndex": 88.86,
+            "priceIndex": 105.55,
+            "sectorIndex": 93.0,
             "volume": 22575500
           },
           {
             "date": "2026-10-19",
             "price": 538.05,
-            "priceIndex": 101.68,
-            "sectorIndex": 90.39,
+            "priceIndex": 107.41,
+            "sectorIndex": 94.61,
             "volume": 20199700
           },
           {
             "date": "2026-10-20",
             "price": 534.74,
-            "priceIndex": 101.06,
-            "sectorIndex": 90.05,
+            "priceIndex": 106.75,
+            "sectorIndex": 94.25,
             "volume": 15187000
           },
           {
             "date": "2026-10-21",
             "price": 552.72,
-            "priceIndex": 104.46,
-            "sectorIndex": 91.91,
+            "priceIndex": 110.34,
+            "sectorIndex": 96.2,
             "volume": 17998600
           },
           {
             "date": "2026-10-22",
             "price": 507.93,
-            "priceIndex": 95.99,
-            "sectorIndex": 85.67,
+            "priceIndex": 101.4,
+            "sectorIndex": 89.67,
             "volume": 28007400
           },
           {
             "date": "2026-10-23",
             "price": 516.79,
-            "priceIndex": 97.67,
-            "sectorIndex": 86.12,
+            "priceIndex": 103.16,
+            "sectorIndex": 90.14,
             "volume": 15177900
           },
           {
             "date": "2026-10-26",
             "price": 531.28,
-            "priceIndex": 100.4,
-            "sectorIndex": 88.57,
+            "priceIndex": 106.06,
+            "sectorIndex": 92.71,
             "volume": 16796800
           },
           {
             "date": "2026-10-27",
             "price": 560.26,
-            "priceIndex": 105.88,
-            "sectorIndex": 92.04,
+            "priceIndex": 111.84,
+            "sectorIndex": 96.34,
             "volume": 20599900
           },
           {
             "date": "2026-10-28",
             "price": 578.44,
-            "priceIndex": 109.32,
-            "sectorIndex": 94.0,
+            "priceIndex": 115.47,
+            "sectorIndex": 98.39,
             "volume": 18848600
           },
           {
             "date": "2026-10-29",
             "price": 566.42,
-            "priceIndex": 107.05,
-            "sectorIndex": 92.54,
+            "priceIndex": 113.07,
+            "sectorIndex": 96.86,
             "volume": 16873300
           },
           {
             "date": "2026-10-30",
             "price": 504.8,
-            "priceIndex": 95.4,
-            "sectorIndex": 84.92,
+            "priceIndex": 100.77,
+            "sectorIndex": 88.88,
             "volume": 39697500
           },
           {
             "date": "2026-11-02",
             "price": 466.84,
-            "priceIndex": 88.23,
-            "sectorIndex": 81.7,
+            "priceIndex": 93.19,
+            "sectorIndex": 85.51,
             "volume": 32141000
           },
           {
             "date": "2026-11-03",
             "price": 483.9,
-            "priceIndex": 91.45,
-            "sectorIndex": 83.74,
+            "priceIndex": 96.6,
+            "sectorIndex": 87.65,
             "volume": 35255100
           },
           {
             "date": "2026-11-04",
             "price": 488.78,
-            "priceIndex": 92.37,
-            "sectorIndex": 81.12,
+            "priceIndex": 97.57,
+            "sectorIndex": 84.9,
             "volume": 50984800
           },
           {
             "date": "2026-11-05",
             "price": 404.4,
-            "priceIndex": 76.43,
-            "sectorIndex": 71.26,
+            "priceIndex": 80.73,
+            "sectorIndex": 74.59,
             "volume": 71237400
           },
           {
             "date": "2026-11-06",
             "price": 449.04,
-            "priceIndex": 84.86,
-            "sectorIndex": 73.76,
+            "priceIndex": 89.64,
+            "sectorIndex": 77.21,
             "volume": 45759800
           },
           {
             "date": "2026-11-09",
             "price": 508.58,
-            "priceIndex": 96.11,
-            "sectorIndex": 79.29,
+            "priceIndex": 101.53,
+            "sectorIndex": 82.99,
             "volume": 51261000
           },
           {
             "date": "2026-11-10",
             "price": 515.21,
-            "priceIndex": 97.37,
-            "sectorIndex": 79.2,
+            "priceIndex": 102.85,
+            "sectorIndex": 82.9,
             "volume": 47159100
           },
           {
             "date": "2026-11-11",
             "price": 552.9,
-            "priceIndex": 104.49,
-            "sectorIndex": 83.96,
+            "priceIndex": 110.37,
+            "sectorIndex": 87.88,
             "volume": 45872800
           },
           {
             "date": "2026-11-12",
             "price": 585.3,
-            "priceIndex": 110.61,
-            "sectorIndex": 83.74,
+            "priceIndex": 116.84,
+            "sectorIndex": 87.65,
             "volume": 55411500
           },
           {
             "date": "2026-11-13",
             "price": 534.06,
-            "priceIndex": 100.93,
-            "sectorIndex": 80.66,
+            "priceIndex": 106.61,
+            "sectorIndex": 84.43,
             "volume": 49387600
           },
           {
             "date": "2026-11-16",
             "price": 504.28,
-            "priceIndex": 95.3,
-            "sectorIndex": 76.3,
+            "priceIndex": 100.67,
+            "sectorIndex": 79.86,
             "volume": 37115600
           },
           {
             "date": "2026-11-17",
             "price": 503.41,
-            "priceIndex": 95.14,
-            "sectorIndex": 76.43,
+            "priceIndex": 100.49,
+            "sectorIndex": 80.0,
             "volume": 36294700
           },
           {
             "date": "2026-11-18",
             "price": 530.14,
-            "priceIndex": 100.19,
-            "sectorIndex": 76.64,
+            "priceIndex": 105.83,
+            "sectorIndex": 80.22,
             "volume": 34028600
           },
           {
             "date": "2026-11-19",
             "price": 489.19,
-            "priceIndex": 92.45,
-            "sectorIndex": 74.53,
+            "priceIndex": 97.65,
+            "sectorIndex": 78.01,
             "volume": 71660700
           },
           {
             "date": "2026-11-20",
             "price": 424.39,
-            "priceIndex": 80.2,
-            "sectorIndex": 66.67,
+            "priceIndex": 84.72,
+            "sectorIndex": 69.78,
             "volume": 70280900
           },
           {
             "date": "2026-11-23",
             "price": 453.46,
-            "priceIndex": 85.7,
-            "sectorIndex": 75.76,
+            "priceIndex": 90.52,
+            "sectorIndex": 79.3,
             "volume": 54000600
           },
           {
             "date": "2026-11-24",
             "price": 413.27,
-            "priceIndex": 78.1,
-            "sectorIndex": 69.49,
+            "priceIndex": 82.5,
+            "sectorIndex": 72.74,
             "volume": 46230400
           },
           {
             "date": "2026-11-25",
             "price": 406.03,
-            "priceIndex": 76.73,
-            "sectorIndex": 69.14,
+            "priceIndex": 81.05,
+            "sectorIndex": 72.37,
             "volume": 51632000
           },
           {
             "date": "2026-11-27",
             "price": 424.54,
-            "priceIndex": 80.23,
-            "sectorIndex": 72.44,
+            "priceIndex": 84.75,
+            "sectorIndex": 75.82,
             "volume": 22329200
           },
           {
             "date": "2026-11-30",
             "price": 427.78,
-            "priceIndex": 80.84,
-            "sectorIndex": 74.51,
+            "priceIndex": 85.4,
+            "sectorIndex": 77.99,
             "volume": 28664100
           },
           {
             "date": "2026-12-01",
             "price": 463.7,
-            "priceIndex": 87.63,
-            "sectorIndex": 78.26,
+            "priceIndex": 92.57,
+            "sectorIndex": 81.92,
             "volume": 29855700
           },
           {
             "date": "2026-12-02",
             "price": 457.75,
-            "priceIndex": 86.51,
-            "sectorIndex": 76.27,
+            "priceIndex": 91.38,
+            "sectorIndex": 79.83,
             "volume": 23123900
           },
           {
             "date": "2026-12-03",
             "price": 490.43,
-            "priceIndex": 92.68,
-            "sectorIndex": 79.58,
+            "priceIndex": 97.9,
+            "sectorIndex": 83.3,
             "volume": 28221400
+          },
+          {
+            "date": "2026-12-04",
+            "price": 451.14,
+            "priceIndex": 90.06,
+            "sectorIndex": 77.81,
+            "volume": 34571500
           }
         ],
         "score": 79.4,
@@ -1841,8 +1841,8 @@
           "targetLow": 500.0,
           "targetHigh": 1250.0,
           "targetUpside": 43.4,
-          "return5d": 11.1,
-          "return20d": -7.7,
+          "return5d": 6.3,
+          "return20d": 11.6,
           "drawdown3m": -30.5,
           "targetRaises45d": 10,
           "targetCuts45d": 4,
@@ -3499,704 +3499,704 @@
         ],
         "priceTimeline": [
           {
-            "date": "2026-07-15",
-            "price": 394.28,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 16324100
-          },
-          {
             "date": "2026-07-16",
             "price": 374.45,
-            "priceIndex": 94.97,
-            "sectorIndex": 95.54,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
             "volume": 23407200
           },
           {
             "date": "2026-07-17",
             "price": 370.83,
-            "priceIndex": 94.05,
-            "sectorIndex": 93.97,
+            "priceIndex": 99.03,
+            "sectorIndex": 98.36,
             "volume": 23272200
           },
           {
             "date": "2026-07-20",
             "price": 378.16,
-            "priceIndex": 95.91,
-            "sectorIndex": 94.39,
+            "priceIndex": 100.99,
+            "sectorIndex": 98.8,
             "volume": 14420500
           },
           {
             "date": "2026-07-21",
             "price": 386.5,
-            "priceIndex": 98.03,
-            "sectorIndex": 99.54,
+            "priceIndex": 103.22,
+            "sectorIndex": 104.18,
             "volume": 17291100
           },
           {
             "date": "2026-07-22",
             "price": 396.81,
-            "priceIndex": 100.64,
-            "sectorIndex": 100.05,
+            "priceIndex": 105.97,
+            "sectorIndex": 104.72,
             "volume": 16966200
           },
           {
             "date": "2026-07-23",
             "price": 392.47,
-            "priceIndex": 99.54,
-            "sectorIndex": 99.27,
+            "priceIndex": 104.81,
+            "sectorIndex": 103.91,
             "volume": 16348700
           },
           {
             "date": "2026-07-24",
             "price": 381.92,
-            "priceIndex": 96.87,
-            "sectorIndex": 94.91,
+            "priceIndex": 101.99,
+            "sectorIndex": 99.34,
             "volume": 15149400
           },
           {
             "date": "2026-07-27",
             "price": 383.22,
-            "priceIndex": 97.19,
-            "sectorIndex": 92.97,
+            "priceIndex": 102.34,
+            "sectorIndex": 97.31,
             "volume": 18502100
           },
           {
             "date": "2026-07-28",
             "price": 380.91,
-            "priceIndex": 96.61,
-            "sectorIndex": 88.51,
+            "priceIndex": 101.73,
+            "sectorIndex": 92.64,
             "volume": 20328400
           },
           {
             "date": "2026-07-29",
             "price": 370.32,
-            "priceIndex": 93.92,
-            "sectorIndex": 83.74,
+            "priceIndex": 98.9,
+            "sectorIndex": 87.65,
             "volume": 21374400
           },
           {
             "date": "2026-07-30",
             "price": 387.84,
-            "priceIndex": 98.37,
-            "sectorIndex": 90.86,
+            "priceIndex": 103.58,
+            "sectorIndex": 95.1,
             "volume": 23639800
           },
           {
             "date": "2026-07-31",
             "price": 389.28,
-            "priceIndex": 98.73,
-            "sectorIndex": 90.93,
+            "priceIndex": 103.96,
+            "sectorIndex": 95.17,
             "volume": 20391000
           },
           {
             "date": "2026-08-03",
             "price": 392.23,
-            "priceIndex": 99.48,
-            "sectorIndex": 91.43,
+            "priceIndex": 104.75,
+            "sectorIndex": 95.7,
             "volume": 17315100
           },
           {
             "date": "2026-08-04",
             "price": 418.16,
-            "priceIndex": 106.06,
-            "sectorIndex": 97.65,
+            "priceIndex": 111.67,
+            "sectorIndex": 102.21,
             "volume": 29564200
           },
           {
             "date": "2026-08-05",
             "price": 418.28,
-            "priceIndex": 106.09,
-            "sectorIndex": 95.58,
+            "priceIndex": 111.71,
+            "sectorIndex": 100.04,
             "volume": 16880400
           },
           {
             "date": "2026-08-06",
             "price": 420.57,
-            "priceIndex": 106.67,
-            "sectorIndex": 95.9,
+            "priceIndex": 112.32,
+            "sectorIndex": 100.38,
             "volume": 13907500
           },
           {
             "date": "2026-08-07",
             "price": 427.76,
-            "priceIndex": 108.49,
-            "sectorIndex": 97.84,
+            "priceIndex": 114.24,
+            "sectorIndex": 102.41,
             "volume": 14698300
           },
           {
             "date": "2026-08-10",
             "price": 422.4,
-            "priceIndex": 107.13,
-            "sectorIndex": 95.34,
+            "priceIndex": 112.81,
+            "sectorIndex": 99.79,
             "volume": 13854100
           },
           {
             "date": "2026-08-11",
             "price": 416.08,
-            "priceIndex": 105.53,
-            "sectorIndex": 96.21,
+            "priceIndex": 111.12,
+            "sectorIndex": 100.7,
             "volume": 12882700
           },
           {
             "date": "2026-08-12",
             "price": 416.05,
-            "priceIndex": 105.52,
-            "sectorIndex": 98.44,
+            "priceIndex": 111.11,
+            "sectorIndex": 103.04,
             "volume": 15859200
           },
           {
             "date": "2026-08-13",
             "price": 417.82,
-            "priceIndex": 105.97,
-            "sectorIndex": 99.18,
+            "priceIndex": 111.58,
+            "sectorIndex": 103.82,
             "volume": 13180500
           },
           {
             "date": "2026-08-14",
             "price": 392.99,
-            "priceIndex": 99.67,
-            "sectorIndex": 99.13,
+            "priceIndex": 104.95,
+            "sectorIndex": 103.75,
             "volume": 29513600
           },
           {
             "date": "2026-08-17",
             "price": 392.43,
-            "priceIndex": 99.53,
-            "sectorIndex": 100.69,
+            "priceIndex": 104.8,
+            "sectorIndex": 105.39,
             "volume": 20042600
           },
           {
             "date": "2026-08-18",
             "price": 380.0,
-            "priceIndex": 96.38,
-            "sectorIndex": 95.7,
+            "priceIndex": 101.48,
+            "sectorIndex": 100.17,
             "volume": 22878200
           },
           {
             "date": "2026-08-19",
             "price": 362.48,
-            "priceIndex": 91.93,
-            "sectorIndex": 93.59,
+            "priceIndex": 96.8,
+            "sectorIndex": 97.96,
             "volume": 35091400
           },
           {
             "date": "2026-08-20",
             "price": 364.03,
-            "priceIndex": 92.33,
-            "sectorIndex": 94.07,
+            "priceIndex": 97.22,
+            "sectorIndex": 98.46,
             "volume": 19729800
           },
           {
             "date": "2026-08-21",
             "price": 368.45,
-            "priceIndex": 93.45,
-            "sectorIndex": 93.66,
+            "priceIndex": 98.4,
+            "sectorIndex": 98.03,
             "volume": 19037100
           },
           {
             "date": "2026-08-24",
             "price": 358.76,
-            "priceIndex": 90.99,
-            "sectorIndex": 91.16,
+            "priceIndex": 95.81,
+            "sectorIndex": 95.42,
             "volume": 18717200
           },
           {
             "date": "2026-08-25",
             "price": 356.74,
-            "priceIndex": 90.48,
-            "sectorIndex": 92.58,
+            "priceIndex": 95.27,
+            "sectorIndex": 96.9,
             "volume": 18014900
           },
           {
             "date": "2026-08-26",
             "price": 355.59,
-            "priceIndex": 90.19,
-            "sectorIndex": 92.82,
+            "priceIndex": 94.96,
+            "sectorIndex": 97.15,
             "volume": 19196300
           },
           {
             "date": "2026-08-27",
             "price": 371.54,
-            "priceIndex": 94.23,
-            "sectorIndex": 94.63,
+            "priceIndex": 99.22,
+            "sectorIndex": 99.04,
             "volume": 21330000
           },
           {
             "date": "2026-08-28",
             "price": 368.79,
-            "priceIndex": 93.54,
-            "sectorIndex": 91.6,
+            "priceIndex": 98.49,
+            "sectorIndex": 95.88,
             "volume": 16596100
           },
           {
             "date": "2026-08-31",
             "price": 370.34,
-            "priceIndex": 93.93,
-            "sectorIndex": 92.03,
+            "priceIndex": 98.9,
+            "sectorIndex": 96.33,
             "volume": 21948000
           },
           {
             "date": "2026-09-01",
             "price": 369.68,
-            "priceIndex": 93.76,
-            "sectorIndex": 90.1,
+            "priceIndex": 98.73,
+            "sectorIndex": 94.31,
             "volume": 19288900
           },
           {
             "date": "2026-09-02",
             "price": 367.24,
-            "priceIndex": 93.14,
-            "sectorIndex": 90.31,
+            "priceIndex": 98.07,
+            "sectorIndex": 94.52,
             "volume": 38874600
           },
           {
             "date": "2026-09-03",
             "price": 357.16,
-            "priceIndex": 90.59,
-            "sectorIndex": 90.44,
+            "priceIndex": 95.38,
+            "sectorIndex": 94.67,
             "volume": 60242600
           },
           {
             "date": "2026-09-04",
             "price": 357.9,
-            "priceIndex": 90.77,
-            "sectorIndex": 93.62,
+            "priceIndex": 95.58,
+            "sectorIndex": 97.99,
             "volume": 32863300
           },
           {
             "date": "2026-09-08",
             "price": 368.56,
-            "priceIndex": 93.48,
-            "sectorIndex": 95.16,
+            "priceIndex": 98.43,
+            "sectorIndex": 99.6,
             "volume": 30464900
           },
           {
             "date": "2026-09-09",
             "price": 364.38,
-            "priceIndex": 92.42,
-            "sectorIndex": 95.81,
+            "priceIndex": 97.31,
+            "sectorIndex": 100.28,
             "volume": 25918200
           },
           {
             "date": "2026-09-10",
             "price": 360.83,
-            "priceIndex": 91.52,
-            "sectorIndex": 93.19,
+            "priceIndex": 96.36,
+            "sectorIndex": 97.54,
             "volume": 23994300
           },
           {
             "date": "2026-09-11",
             "price": 361.99,
-            "priceIndex": 91.81,
-            "sectorIndex": 94.92,
+            "priceIndex": 96.67,
+            "sectorIndex": 99.35,
             "volume": 21166900
           },
           {
             "date": "2026-09-14",
             "price": 344.72,
-            "priceIndex": 87.43,
-            "sectorIndex": 89.58,
+            "priceIndex": 92.06,
+            "sectorIndex": 93.76,
             "volume": 32662800
           },
           {
             "date": "2026-09-15",
             "price": 339.27,
-            "priceIndex": 86.05,
-            "sectorIndex": 89.84,
+            "priceIndex": 90.6,
+            "sectorIndex": 94.03,
             "volume": 24783900
           },
           {
             "date": "2026-09-16",
             "price": 339.51,
-            "priceIndex": 86.11,
-            "sectorIndex": 90.42,
+            "priceIndex": 90.67,
+            "sectorIndex": 94.64,
             "volume": 23152500
           },
           {
             "date": "2026-09-17",
             "price": 347.3,
-            "priceIndex": 88.08,
-            "sectorIndex": 93.49,
+            "priceIndex": 92.75,
+            "sectorIndex": 97.85,
             "volume": 24389600
           },
           {
             "date": "2026-09-18",
             "price": 357.61,
-            "priceIndex": 90.7,
-            "sectorIndex": 96.0,
+            "priceIndex": 95.5,
+            "sectorIndex": 100.48,
             "volume": 44032800
           },
           {
             "date": "2026-09-21",
             "price": 362.66,
-            "priceIndex": 91.98,
-            "sectorIndex": 100.73,
+            "priceIndex": 96.85,
+            "sectorIndex": 105.44,
             "volume": 26498600
           },
           {
             "date": "2026-09-22",
             "price": 364.54,
-            "priceIndex": 92.46,
-            "sectorIndex": 103.15,
+            "priceIndex": 97.35,
+            "sectorIndex": 107.97,
             "volume": 20570800
           },
           {
             "date": "2026-09-23",
             "price": 354.99,
-            "priceIndex": 90.03,
-            "sectorIndex": 101.88,
+            "priceIndex": 94.8,
+            "sectorIndex": 106.64,
             "volume": 23387700
           },
           {
             "date": "2026-09-24",
             "price": 350.36,
-            "priceIndex": 88.86,
-            "sectorIndex": 101.95,
+            "priceIndex": 93.57,
+            "sectorIndex": 106.7,
             "volume": 20930400
           },
           {
             "date": "2026-09-25",
             "price": 352.81,
-            "priceIndex": 89.48,
-            "sectorIndex": 103.14,
+            "priceIndex": 94.22,
+            "sectorIndex": 107.95,
             "volume": 16255500
           },
           {
             "date": "2026-09-28",
             "price": 349.57,
-            "priceIndex": 88.66,
-            "sectorIndex": 100.99,
+            "priceIndex": 93.36,
+            "sectorIndex": 105.71,
             "volume": 21527900
           },
           {
             "date": "2026-09-29",
             "price": 355.1,
-            "priceIndex": 90.06,
-            "sectorIndex": 102.19,
+            "priceIndex": 94.83,
+            "sectorIndex": 106.96,
             "volume": 19187400
           },
           {
             "date": "2026-09-30",
             "price": 351.19,
-            "priceIndex": 89.07,
-            "sectorIndex": 102.41,
+            "priceIndex": 93.79,
+            "sectorIndex": 107.19,
             "volume": 19760700
           },
           {
             "date": "2026-10-01",
             "price": 343.64,
-            "priceIndex": 87.16,
-            "sectorIndex": 103.79,
+            "priceIndex": 91.77,
+            "sectorIndex": 108.64,
             "volume": 24574100
           },
           {
             "date": "2026-10-02",
             "price": 355.14,
-            "priceIndex": 90.07,
-            "sectorIndex": 106.06,
+            "priceIndex": 94.84,
+            "sectorIndex": 111.01,
             "volume": 24639600
           },
           {
             "date": "2026-10-05",
             "price": 362.51,
-            "priceIndex": 91.94,
-            "sectorIndex": 106.17,
+            "priceIndex": 96.81,
+            "sectorIndex": 111.12,
             "volume": 21481600
           },
           {
             "date": "2026-10-06",
             "price": 375.81,
-            "priceIndex": 95.32,
-            "sectorIndex": 106.16,
+            "priceIndex": 100.36,
+            "sectorIndex": 111.11,
             "volume": 30834300
           },
           {
             "date": "2026-10-07",
             "price": 376.51,
-            "priceIndex": 95.49,
-            "sectorIndex": 104.96,
+            "priceIndex": 100.55,
+            "sectorIndex": 109.86,
             "volume": 18046100
           },
           {
             "date": "2026-10-08",
             "price": 360.14,
-            "priceIndex": 91.34,
-            "sectorIndex": 101.44,
+            "priceIndex": 96.18,
+            "sectorIndex": 106.18,
             "volume": 27145200
           },
           {
             "date": "2026-10-09",
             "price": 361.54,
-            "priceIndex": 91.7,
-            "sectorIndex": 100.74,
+            "priceIndex": 96.55,
+            "sectorIndex": 105.45,
             "volume": 16843800
           },
           {
             "date": "2026-10-12",
             "price": 354.73,
-            "priceIndex": 89.97,
-            "sectorIndex": 98.12,
+            "priceIndex": 94.73,
+            "sectorIndex": 102.7,
             "volume": 16336800
           },
           {
             "date": "2026-10-13",
             "price": 357.31,
-            "priceIndex": 90.62,
-            "sectorIndex": 97.95,
+            "priceIndex": 95.42,
+            "sectorIndex": 102.53,
             "volume": 17266700
           },
           {
             "date": "2026-10-14",
             "price": 346.25,
-            "priceIndex": 87.82,
-            "sectorIndex": 93.54,
+            "priceIndex": 92.47,
+            "sectorIndex": 97.91,
             "volume": 23127400
           },
           {
             "date": "2026-10-15",
             "price": 344.33,
-            "priceIndex": 87.33,
-            "sectorIndex": 92.7,
+            "priceIndex": 91.96,
+            "sectorIndex": 97.02,
             "volume": 28455800
           },
           {
             "date": "2026-10-16",
             "price": 328.75,
-            "priceIndex": 83.38,
-            "sectorIndex": 88.86,
+            "priceIndex": 87.8,
+            "sectorIndex": 93.0,
             "volume": 29839600
           },
           {
             "date": "2026-10-19",
             "price": 334.59,
-            "priceIndex": 84.86,
-            "sectorIndex": 90.39,
+            "priceIndex": 89.36,
+            "sectorIndex": 94.61,
             "volume": 17457600
           },
           {
             "date": "2026-10-20",
             "price": 334.37,
-            "priceIndex": 84.81,
-            "sectorIndex": 90.05,
+            "priceIndex": 89.3,
+            "sectorIndex": 94.25,
             "volume": 15951800
           },
           {
             "date": "2026-10-21",
             "price": 337.8,
-            "priceIndex": 85.68,
-            "sectorIndex": 91.91,
+            "priceIndex": 90.21,
+            "sectorIndex": 96.2,
             "volume": 17123600
           },
           {
             "date": "2026-10-22",
             "price": 323.24,
-            "priceIndex": 81.98,
-            "sectorIndex": 85.67,
+            "priceIndex": 86.32,
+            "sectorIndex": 89.67,
             "volume": 28139100
           },
           {
             "date": "2026-10-23",
             "price": 321.68,
-            "priceIndex": 81.59,
-            "sectorIndex": 86.12,
+            "priceIndex": 85.91,
+            "sectorIndex": 90.14,
             "volume": 15917000
           },
           {
             "date": "2026-10-26",
             "price": 329.17,
-            "priceIndex": 83.49,
-            "sectorIndex": 88.57,
+            "priceIndex": 87.91,
+            "sectorIndex": 92.71,
             "volume": 18646700
           },
           {
             "date": "2026-10-27",
             "price": 342.33,
-            "priceIndex": 86.82,
-            "sectorIndex": 92.04,
+            "priceIndex": 91.42,
+            "sectorIndex": 96.34,
             "volume": 25567200
           },
           {
             "date": "2026-10-28",
             "price": 351.81,
-            "priceIndex": 89.23,
-            "sectorIndex": 94.0,
+            "priceIndex": 93.95,
+            "sectorIndex": 98.39,
             "volume": 22718200
           },
           {
             "date": "2026-10-29",
             "price": 345.0,
-            "priceIndex": 87.5,
-            "sectorIndex": 92.54,
+            "priceIndex": 92.14,
+            "sectorIndex": 96.86,
             "volume": 17052700
           },
           {
             "date": "2026-10-30",
             "price": 326.08,
-            "priceIndex": 82.7,
-            "sectorIndex": 84.92,
+            "priceIndex": 87.08,
+            "sectorIndex": 88.88,
             "volume": 36511800
           },
           {
             "date": "2026-11-02",
             "price": 322.23,
-            "priceIndex": 81.73,
-            "sectorIndex": 81.7,
+            "priceIndex": 86.05,
+            "sectorIndex": 85.51,
             "volume": 20326900
           },
           {
             "date": "2026-11-03",
             "price": 332.13,
-            "priceIndex": 84.24,
-            "sectorIndex": 83.74,
+            "priceIndex": 88.7,
+            "sectorIndex": 87.65,
             "volume": 17274500
           },
           {
             "date": "2026-11-04",
             "price": 325.48,
-            "priceIndex": 82.55,
-            "sectorIndex": 81.12,
+            "priceIndex": 86.92,
+            "sectorIndex": 84.9,
             "volume": 23881800
           },
           {
             "date": "2026-11-05",
             "price": 291.53,
-            "priceIndex": 73.94,
-            "sectorIndex": 71.26,
+            "priceIndex": 77.86,
+            "sectorIndex": 74.59,
             "volume": 53835500
           },
           {
             "date": "2026-11-06",
             "price": 293.69,
-            "priceIndex": 74.49,
-            "sectorIndex": 73.76,
+            "priceIndex": 78.43,
+            "sectorIndex": 77.21,
             "volume": 32442500
           },
           {
             "date": "2026-11-09",
             "price": 319.48,
-            "priceIndex": 81.03,
-            "sectorIndex": 79.29,
+            "priceIndex": 85.32,
+            "sectorIndex": 82.99,
             "volume": 36685300
           },
           {
             "date": "2026-11-10",
             "price": 331.98,
-            "priceIndex": 84.2,
-            "sectorIndex": 79.2,
+            "priceIndex": 88.66,
+            "sectorIndex": 82.9,
             "volume": 28441800
           },
           {
             "date": "2026-11-11",
             "price": 345.22,
-            "priceIndex": 87.56,
-            "sectorIndex": 83.96,
+            "priceIndex": 92.19,
+            "sectorIndex": 87.88,
             "volume": 33642500
           },
           {
             "date": "2026-11-12",
             "price": 364.36,
-            "priceIndex": 92.41,
-            "sectorIndex": 83.74,
+            "priceIndex": 97.31,
+            "sectorIndex": 87.65,
             "volume": 43768100
           },
           {
             "date": "2026-11-13",
             "price": 347.01,
-            "priceIndex": 88.01,
-            "sectorIndex": 80.66,
+            "priceIndex": 92.67,
+            "sectorIndex": 84.43,
             "volume": 31654200
           },
           {
             "date": "2026-11-16",
             "price": 333.4,
-            "priceIndex": 84.56,
-            "sectorIndex": 76.3,
+            "priceIndex": 89.04,
+            "sectorIndex": 79.86,
             "volume": 27023000
           },
           {
             "date": "2026-11-17",
             "price": 341.6,
-            "priceIndex": 86.64,
-            "sectorIndex": 76.43,
+            "priceIndex": 91.23,
+            "sectorIndex": 80.0,
             "volume": 26184000
           },
           {
             "date": "2026-11-18",
             "price": 354.05,
-            "priceIndex": 89.8,
-            "sectorIndex": 76.64,
+            "priceIndex": 94.55,
+            "sectorIndex": 80.22,
             "volume": 26113300
           },
           {
             "date": "2026-11-19",
             "price": 346.65,
-            "priceIndex": 87.92,
-            "sectorIndex": 74.53,
+            "priceIndex": 92.58,
+            "sectorIndex": 78.01,
             "volume": 26075600
           },
           {
             "date": "2026-11-20",
             "price": 304.41,
-            "priceIndex": 77.21,
-            "sectorIndex": 66.67,
+            "priceIndex": 81.3,
+            "sectorIndex": 69.78,
             "volume": 60112600
           },
           {
             "date": "2026-11-23",
             "price": 313.55,
-            "priceIndex": 79.52,
-            "sectorIndex": 75.76,
+            "priceIndex": 83.74,
+            "sectorIndex": 79.3,
             "volume": 41104900
           },
           {
             "date": "2026-11-24",
             "price": 301.08,
-            "priceIndex": 76.36,
-            "sectorIndex": 69.49,
+            "priceIndex": 80.41,
+            "sectorIndex": 72.74,
             "volume": 31269900
           },
           {
             "date": "2026-11-25",
             "price": 300.86,
-            "priceIndex": 76.31,
-            "sectorIndex": 69.14,
+            "priceIndex": 80.35,
+            "sectorIndex": 72.37,
             "volume": 34349500
           },
           {
             "date": "2026-11-27",
             "price": 312.34,
-            "priceIndex": 79.22,
-            "sectorIndex": 72.44,
+            "priceIndex": 83.41,
+            "sectorIndex": 75.82,
             "volume": 17092000
           },
           {
             "date": "2026-11-30",
             "price": 324.3,
-            "priceIndex": 82.25,
-            "sectorIndex": 74.51,
+            "priceIndex": 86.61,
+            "sectorIndex": 77.99,
             "volume": 35686800
           },
           {
             "date": "2026-12-01",
             "price": 341.86,
-            "priceIndex": 86.7,
-            "sectorIndex": 78.26,
+            "priceIndex": 91.3,
+            "sectorIndex": 81.92,
             "volume": 26396900
           },
           {
             "date": "2026-12-02",
             "price": 340.36,
-            "priceIndex": 86.32,
-            "sectorIndex": 76.27,
+            "priceIndex": 90.9,
+            "sectorIndex": 79.83,
             "volume": 17673800
           },
           {
             "date": "2026-12-03",
             "price": 344.08,
-            "priceIndex": 87.27,
-            "sectorIndex": 79.58,
+            "priceIndex": 91.89,
+            "sectorIndex": 83.3,
             "volume": 16564700
+          },
+          {
+            "date": "2026-12-04",
+            "price": 317.18,
+            "priceIndex": 84.71,
+            "sectorIndex": 77.81,
+            "volume": 28200900
           }
         ],
         "score": 78.3,
@@ -4216,8 +4216,8 @@
           "targetLow": 398.47,
           "targetHigh": 660.0,
           "targetUpside": 63.7,
-          "return5d": 5.4,
-          "return20d": -2.6,
+          "return5d": 1.5,
+          "return20d": 8.8,
           "drawdown3m": -15.8,
           "targetRaises45d": 1,
           "targetCuts45d": 0,
@@ -5875,704 +5875,704 @@
         ],
         "priceTimeline": [
           {
-            "date": "2026-07-15",
-            "price": 904.28,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 54779200
-          },
-          {
             "date": "2026-07-16",
             "price": 853.2,
-            "priceIndex": 94.35,
-            "sectorIndex": 95.54,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
             "volume": 46718000
           },
           {
             "date": "2026-07-17",
             "price": 848.95,
-            "priceIndex": 93.88,
-            "sectorIndex": 93.97,
+            "priceIndex": 99.5,
+            "sectorIndex": 98.36,
             "volume": 63346300
           },
           {
             "date": "2026-07-20",
             "price": 865.46,
-            "priceIndex": 95.71,
-            "sectorIndex": 94.39,
+            "priceIndex": 101.44,
+            "sectorIndex": 98.8,
             "volume": 37705200
           },
           {
             "date": "2026-07-21",
             "price": 970.82,
-            "priceIndex": 107.36,
-            "sectorIndex": 99.54,
+            "priceIndex": 113.79,
+            "sectorIndex": 104.18,
             "volume": 49369000
           },
           {
             "date": "2026-07-22",
             "price": 959.48,
-            "priceIndex": 106.1,
-            "sectorIndex": 100.05,
+            "priceIndex": 112.46,
+            "sectorIndex": 104.72,
             "volume": 31588600
           },
           {
             "date": "2026-07-23",
             "price": 990.21,
-            "priceIndex": 109.5,
-            "sectorIndex": 99.27,
+            "priceIndex": 116.06,
+            "sectorIndex": 103.91,
             "volume": 40196300
           },
           {
             "date": "2026-07-24",
             "price": 920.95,
-            "priceIndex": 101.84,
-            "sectorIndex": 94.91,
+            "priceIndex": 107.94,
+            "sectorIndex": 99.34,
             "volume": 40803100
           },
           {
             "date": "2026-07-27",
             "price": 900.2,
-            "priceIndex": 99.55,
-            "sectorIndex": 92.97,
+            "priceIndex": 105.51,
+            "sectorIndex": 97.31,
             "volume": 47591200
           },
           {
             "date": "2026-07-28",
             "price": 820.53,
-            "priceIndex": 90.74,
-            "sectorIndex": 88.51,
+            "priceIndex": 96.17,
+            "sectorIndex": 92.64,
             "volume": 61039300
           },
           {
             "date": "2026-07-29",
             "price": 739.0,
-            "priceIndex": 81.72,
-            "sectorIndex": 83.74,
+            "priceIndex": 86.62,
+            "sectorIndex": 87.65,
             "volume": 69846000
           },
           {
             "date": "2026-07-30",
             "price": 874.66,
-            "priceIndex": 96.72,
-            "sectorIndex": 90.86,
+            "priceIndex": 102.52,
+            "sectorIndex": 95.1,
             "volume": 63075300
           },
           {
             "date": "2026-07-31",
             "price": 823.03,
-            "priceIndex": 91.01,
-            "sectorIndex": 90.93,
+            "priceIndex": 96.46,
+            "sectorIndex": 95.17,
             "volume": 54538600
           },
           {
             "date": "2026-08-03",
             "price": 829.5,
-            "priceIndex": 91.73,
-            "sectorIndex": 91.43,
+            "priceIndex": 97.22,
+            "sectorIndex": 95.7,
             "volume": 42607100
           },
           {
             "date": "2026-08-04",
             "price": 892.67,
-            "priceIndex": 98.72,
-            "sectorIndex": 97.65,
+            "priceIndex": 104.63,
+            "sectorIndex": 102.21,
             "volume": 37478600
           },
           {
             "date": "2026-08-05",
             "price": 893.19,
-            "priceIndex": 98.77,
-            "sectorIndex": 95.58,
+            "priceIndex": 104.69,
+            "sectorIndex": 100.04,
             "volume": 34720300
           },
           {
             "date": "2026-08-06",
             "price": 881.47,
-            "priceIndex": 97.48,
-            "sectorIndex": 95.9,
+            "priceIndex": 103.31,
+            "sectorIndex": 100.38,
             "volume": 35784100
           },
           {
             "date": "2026-08-07",
             "price": 877.57,
-            "priceIndex": 97.05,
-            "sectorIndex": 97.84,
+            "priceIndex": 102.86,
+            "sectorIndex": 102.41,
             "volume": 34568500
           },
           {
             "date": "2026-08-10",
             "price": 861.0,
-            "priceIndex": 95.21,
-            "sectorIndex": 95.34,
+            "priceIndex": 100.91,
+            "sectorIndex": 99.79,
             "volume": 27818600
           },
           {
             "date": "2026-08-11",
             "price": 868.52,
-            "priceIndex": 96.05,
-            "sectorIndex": 96.21,
+            "priceIndex": 101.8,
+            "sectorIndex": 100.7,
             "volume": 29438300
           },
           {
             "date": "2026-08-12",
             "price": 911.29,
-            "priceIndex": 100.78,
-            "sectorIndex": 98.44,
+            "priceIndex": 106.81,
+            "sectorIndex": 103.04,
             "volume": 36804900
           },
           {
             "date": "2026-08-13",
             "price": 949.83,
-            "priceIndex": 105.04,
-            "sectorIndex": 99.18,
+            "priceIndex": 111.33,
+            "sectorIndex": 103.82,
             "volume": 36704700
           },
           {
             "date": "2026-08-14",
             "price": 971.66,
-            "priceIndex": 107.45,
-            "sectorIndex": 99.13,
+            "priceIndex": 113.88,
+            "sectorIndex": 103.75,
             "volume": 27881100
           },
           {
             "date": "2026-08-17",
             "price": 1011.75,
-            "priceIndex": 111.88,
-            "sectorIndex": 100.69,
+            "priceIndex": 118.58,
+            "sectorIndex": 105.39,
             "volume": 33430500
           },
           {
             "date": "2026-08-18",
             "price": 940.76,
-            "priceIndex": 104.03,
-            "sectorIndex": 95.7,
+            "priceIndex": 110.26,
+            "sectorIndex": 100.17,
             "volume": 37306000
           },
           {
             "date": "2026-08-19",
             "price": 937.11,
-            "priceIndex": 103.63,
-            "sectorIndex": 93.59,
+            "priceIndex": 109.83,
+            "sectorIndex": 97.96,
             "volume": 26901900
           },
           {
             "date": "2026-08-20",
             "price": 974.33,
-            "priceIndex": 107.75,
-            "sectorIndex": 94.07,
+            "priceIndex": 114.2,
+            "sectorIndex": 98.46,
             "volume": 25212200
           },
           {
             "date": "2026-08-21",
             "price": 966.78,
-            "priceIndex": 106.91,
-            "sectorIndex": 93.66,
+            "priceIndex": 113.31,
+            "sectorIndex": 98.03,
             "volume": 21823400
           },
           {
             "date": "2026-08-24",
             "price": 910.43,
-            "priceIndex": 100.68,
-            "sectorIndex": 91.16,
+            "priceIndex": 106.71,
+            "sectorIndex": 95.42,
             "volume": 30012600
           },
           {
             "date": "2026-08-25",
             "price": 932.97,
-            "priceIndex": 103.17,
-            "sectorIndex": 92.58,
+            "priceIndex": 109.35,
+            "sectorIndex": 96.9,
             "volume": 19163200
           },
           {
             "date": "2026-08-26",
             "price": 938.4,
-            "priceIndex": 103.77,
-            "sectorIndex": 92.82,
+            "priceIndex": 109.99,
+            "sectorIndex": 97.15,
             "volume": 18721700
           },
           {
             "date": "2026-08-27",
             "price": 935.39,
-            "priceIndex": 103.44,
-            "sectorIndex": 94.63,
+            "priceIndex": 109.63,
+            "sectorIndex": 99.04,
             "volume": 28838500
           },
           {
             "date": "2026-08-28",
             "price": 932.86,
-            "priceIndex": 103.16,
-            "sectorIndex": 91.6,
+            "priceIndex": 109.34,
+            "sectorIndex": 95.88,
             "volume": 22890100
           },
           {
             "date": "2026-08-31",
             "price": 958.73,
-            "priceIndex": 106.02,
-            "sectorIndex": 92.03,
+            "priceIndex": 112.37,
+            "sectorIndex": 96.33,
             "volume": 22569500
           },
           {
             "date": "2026-09-01",
             "price": 933.44,
-            "priceIndex": 103.22,
-            "sectorIndex": 90.1,
+            "priceIndex": 109.4,
+            "sectorIndex": 94.31,
             "volume": 27762200
           },
           {
             "date": "2026-09-02",
             "price": 956.08,
-            "priceIndex": 105.73,
-            "sectorIndex": 90.31,
+            "priceIndex": 112.06,
+            "sectorIndex": 94.52,
             "volume": 21440500
           },
           {
             "date": "2026-09-03",
             "price": 958.16,
-            "priceIndex": 105.96,
-            "sectorIndex": 90.44,
+            "priceIndex": 112.3,
+            "sectorIndex": 94.67,
             "volume": 24175900
           },
           {
             "date": "2026-09-04",
             "price": 1016.59,
-            "priceIndex": 112.42,
-            "sectorIndex": 93.62,
+            "priceIndex": 119.15,
+            "sectorIndex": 97.99,
             "volume": 35249500
           },
           {
             "date": "2026-09-08",
             "price": 1000.26,
-            "priceIndex": 110.61,
-            "sectorIndex": 95.16,
+            "priceIndex": 117.24,
+            "sectorIndex": 99.6,
             "volume": 26604900
           },
           {
             "date": "2026-09-09",
             "price": 1027.77,
-            "priceIndex": 113.66,
-            "sectorIndex": 95.81,
+            "priceIndex": 120.46,
+            "sectorIndex": 100.28,
             "volume": 23812000
           },
           {
             "date": "2026-09-10",
             "price": 977.41,
-            "priceIndex": 108.09,
-            "sectorIndex": 93.19,
+            "priceIndex": 114.56,
+            "sectorIndex": 97.54,
             "volume": 26230400
           },
           {
             "date": "2026-09-11",
             "price": 975.26,
-            "priceIndex": 107.85,
-            "sectorIndex": 94.92,
+            "priceIndex": 114.31,
+            "sectorIndex": 99.35,
             "volume": 21740300
           },
           {
             "date": "2026-09-14",
             "price": 924.03,
-            "priceIndex": 102.18,
-            "sectorIndex": 89.58,
+            "priceIndex": 108.3,
+            "sectorIndex": 93.76,
             "volume": 27141900
           },
           {
             "date": "2026-09-15",
             "price": 927.6,
-            "priceIndex": 102.58,
-            "sectorIndex": 89.84,
+            "priceIndex": 108.72,
+            "sectorIndex": 94.03,
             "volume": 20434700
           },
           {
             "date": "2026-09-16",
             "price": 926.55,
-            "priceIndex": 102.46,
-            "sectorIndex": 90.42,
+            "priceIndex": 108.6,
+            "sectorIndex": 94.64,
             "volume": 20213000
           },
           {
             "date": "2026-09-17",
             "price": 977.5,
-            "priceIndex": 108.1,
-            "sectorIndex": 93.49,
+            "priceIndex": 114.57,
+            "sectorIndex": 97.85,
             "volume": 22091600
           },
           {
             "date": "2026-09-18",
             "price": 1015.8,
-            "priceIndex": 112.33,
-            "sectorIndex": 96.0,
+            "priceIndex": 119.06,
+            "sectorIndex": 100.48,
             "volume": 35803500
           },
           {
             "date": "2026-09-21",
             "price": 1043.96,
-            "priceIndex": 115.45,
-            "sectorIndex": 100.73,
+            "priceIndex": 122.36,
+            "sectorIndex": 105.44,
             "volume": 28174400
           },
           {
             "date": "2026-09-22",
             "price": 1096.16,
-            "priceIndex": 121.22,
-            "sectorIndex": 103.15,
+            "priceIndex": 128.48,
+            "sectorIndex": 107.97,
             "volume": 29189700
           },
           {
             "date": "2026-09-23",
             "price": 1071.88,
-            "priceIndex": 118.53,
-            "sectorIndex": 101.88,
+            "priceIndex": 125.63,
+            "sectorIndex": 106.64,
             "volume": 21572800
           },
           {
             "date": "2026-09-24",
             "price": 1080.53,
-            "priceIndex": 119.49,
-            "sectorIndex": 101.95,
+            "priceIndex": 126.64,
+            "sectorIndex": 106.7,
             "volume": 22069900
           },
           {
             "date": "2026-09-25",
             "price": 1082.28,
-            "priceIndex": 119.68,
-            "sectorIndex": 103.14,
+            "priceIndex": 126.85,
+            "sectorIndex": 107.95,
             "volume": 20947900
           },
           {
             "date": "2026-09-28",
             "price": 1053.98,
-            "priceIndex": 116.55,
-            "sectorIndex": 100.99,
+            "priceIndex": 123.53,
+            "sectorIndex": 105.71,
             "volume": 22227200
           },
           {
             "date": "2026-09-29",
             "price": 1065.08,
-            "priceIndex": 117.78,
-            "sectorIndex": 102.19,
+            "priceIndex": 124.83,
+            "sectorIndex": 106.96,
             "volume": 19723100
           },
           {
             "date": "2026-09-30",
             "price": 1065.11,
-            "priceIndex": 117.79,
-            "sectorIndex": 102.41,
+            "priceIndex": 124.84,
+            "sectorIndex": 107.19,
             "volume": 31103200
           },
           {
             "date": "2026-10-01",
             "price": 1097.39,
-            "priceIndex": 121.36,
-            "sectorIndex": 103.79,
+            "priceIndex": 128.62,
+            "sectorIndex": 108.64,
             "volume": 45735400
           },
           {
             "date": "2026-10-02",
             "price": 1074.89,
-            "priceIndex": 118.87,
-            "sectorIndex": 106.06,
+            "priceIndex": 125.98,
+            "sectorIndex": 111.01,
             "volume": 27337500
           },
           {
             "date": "2026-10-05",
             "price": 1063.96,
-            "priceIndex": 117.66,
-            "sectorIndex": 106.17,
+            "priceIndex": 124.7,
+            "sectorIndex": 111.12,
             "volume": 18261700
           },
           {
             "date": "2026-10-06",
             "price": 1045.56,
-            "priceIndex": 115.62,
-            "sectorIndex": 106.16,
+            "priceIndex": 122.55,
+            "sectorIndex": 111.11,
             "volume": 21781200
           },
           {
             "date": "2026-10-07",
             "price": 1088.0,
-            "priceIndex": 120.32,
-            "sectorIndex": 104.96,
+            "priceIndex": 127.52,
+            "sectorIndex": 109.86,
             "volume": 30859500
           },
           {
             "date": "2026-10-08",
             "price": 1035.84,
-            "priceIndex": 114.55,
-            "sectorIndex": 101.44,
+            "priceIndex": 121.41,
+            "sectorIndex": 106.18,
             "volume": 29910700
           },
           {
             "date": "2026-10-09",
             "price": 1029.0,
-            "priceIndex": 113.79,
-            "sectorIndex": 100.74,
+            "priceIndex": 120.6,
+            "sectorIndex": 105.45,
             "volume": 19918900
           },
           {
             "date": "2026-10-12",
             "price": 989.04,
-            "priceIndex": 109.37,
-            "sectorIndex": 98.12,
+            "priceIndex": 115.92,
+            "sectorIndex": 102.7,
             "volume": 23983800
           },
           {
             "date": "2026-10-13",
             "price": 953.19,
-            "priceIndex": 105.41,
-            "sectorIndex": 97.95,
+            "priceIndex": 111.72,
+            "sectorIndex": 102.53,
             "volume": 29227200
           },
           {
             "date": "2026-10-14",
             "price": 914.13,
-            "priceIndex": 101.09,
-            "sectorIndex": 93.54,
+            "priceIndex": 107.14,
+            "sectorIndex": 97.91,
             "volume": 27843700
           },
           {
             "date": "2026-10-15",
             "price": 931.24,
-            "priceIndex": 102.98,
-            "sectorIndex": 92.7,
+            "priceIndex": 109.15,
+            "sectorIndex": 97.02,
             "volume": 39095100
           },
           {
             "date": "2026-10-16",
             "price": 878.84,
-            "priceIndex": 97.19,
-            "sectorIndex": 88.86,
+            "priceIndex": 103.01,
+            "sectorIndex": 93.0,
             "volume": 30514600
           },
           {
             "date": "2026-10-19",
             "price": 904.9,
-            "priceIndex": 100.07,
-            "sectorIndex": 90.39,
+            "priceIndex": 106.06,
+            "sectorIndex": 94.61,
             "volume": 25740500
           },
           {
             "date": "2026-10-20",
             "price": 896.07,
-            "priceIndex": 99.09,
-            "sectorIndex": 90.05,
+            "priceIndex": 105.02,
+            "sectorIndex": 94.25,
             "volume": 20304200
           },
           {
             "date": "2026-10-21",
             "price": 913.67,
-            "priceIndex": 101.04,
-            "sectorIndex": 91.91,
+            "priceIndex": 107.09,
+            "sectorIndex": 96.2,
             "volume": 21035000
           },
           {
             "date": "2026-10-22",
             "price": 856.49,
-            "priceIndex": 94.72,
-            "sectorIndex": 85.67,
+            "priceIndex": 100.39,
+            "sectorIndex": 89.67,
             "volume": 32176000
           },
           {
             "date": "2026-10-23",
             "price": 877.55,
-            "priceIndex": 97.04,
-            "sectorIndex": 86.12,
+            "priceIndex": 102.85,
+            "sectorIndex": 90.14,
             "volume": 21249900
           },
           {
             "date": "2026-10-26",
             "price": 903.7,
-            "priceIndex": 99.94,
-            "sectorIndex": 88.57,
+            "priceIndex": 105.92,
+            "sectorIndex": 92.71,
             "volume": 22848900
           },
           {
             "date": "2026-10-27",
             "price": 928.76,
-            "priceIndex": 102.71,
-            "sectorIndex": 92.04,
+            "priceIndex": 108.86,
+            "sectorIndex": 96.34,
             "volume": 23194900
           },
           {
             "date": "2026-10-28",
             "price": 983.23,
-            "priceIndex": 108.73,
-            "sectorIndex": 94.0,
+            "priceIndex": 115.24,
+            "sectorIndex": 98.39,
             "volume": 30711300
           },
           {
             "date": "2026-10-29",
             "price": 934.27,
-            "priceIndex": 103.32,
-            "sectorIndex": 92.54,
+            "priceIndex": 109.5,
+            "sectorIndex": 96.86,
             "volume": 22390300
           },
           {
             "date": "2026-10-30",
             "price": 884.74,
-            "priceIndex": 97.84,
-            "sectorIndex": 84.92,
+            "priceIndex": 103.7,
+            "sectorIndex": 88.88,
             "volume": 30872700
           },
           {
             "date": "2026-11-02",
             "price": 833.59,
-            "priceIndex": 92.18,
-            "sectorIndex": 81.7,
+            "priceIndex": 97.7,
+            "sectorIndex": 85.51,
             "volume": 29902100
           },
           {
             "date": "2026-11-03",
             "price": 855.1,
-            "priceIndex": 94.56,
-            "sectorIndex": 83.74,
+            "priceIndex": 100.22,
+            "sectorIndex": 87.65,
             "volume": 21286500
           },
           {
             "date": "2026-11-04",
             "price": 795.23,
-            "priceIndex": 87.94,
-            "sectorIndex": 81.12,
+            "priceIndex": 93.21,
+            "sectorIndex": 84.9,
             "volume": 35906100
           },
           {
             "date": "2026-11-05",
             "price": 656.39,
-            "priceIndex": 72.59,
-            "sectorIndex": 71.26,
+            "priceIndex": 76.93,
+            "sectorIndex": 74.59,
             "volume": 77872700
           },
           {
             "date": "2026-11-06",
             "price": 690.0,
-            "priceIndex": 76.3,
-            "sectorIndex": 73.76,
+            "priceIndex": 80.87,
+            "sectorIndex": 77.21,
             "volume": 44887900
           },
           {
             "date": "2026-11-09",
             "price": 733.15,
-            "priceIndex": 81.08,
-            "sectorIndex": 79.29,
+            "priceIndex": 85.93,
+            "sectorIndex": 82.99,
             "volume": 32172100
           },
           {
             "date": "2026-11-10",
             "price": 725.11,
-            "priceIndex": 80.19,
-            "sectorIndex": 79.2,
+            "priceIndex": 84.99,
+            "sectorIndex": 82.9,
             "volume": 28421400
           },
           {
             "date": "2026-11-11",
             "price": 811.3,
-            "priceIndex": 89.72,
-            "sectorIndex": 83.96,
+            "priceIndex": 95.09,
+            "sectorIndex": 87.88,
             "volume": 36711600
           },
           {
             "date": "2026-11-12",
             "price": 798.44,
-            "priceIndex": 88.3,
-            "sectorIndex": 83.74,
+            "priceIndex": 93.58,
+            "sectorIndex": 87.65,
             "volume": 27638400
           },
           {
             "date": "2026-11-13",
             "price": 778.31,
-            "priceIndex": 86.07,
-            "sectorIndex": 80.66,
+            "priceIndex": 91.22,
+            "sectorIndex": 84.43,
             "volume": 27921000
           },
           {
             "date": "2026-11-16",
             "price": 719.02,
-            "priceIndex": 79.51,
-            "sectorIndex": 76.3,
+            "priceIndex": 84.27,
+            "sectorIndex": 79.86,
             "volume": 27126700
           },
           {
             "date": "2026-11-17",
             "price": 712.42,
-            "priceIndex": 78.78,
-            "sectorIndex": 76.43,
+            "priceIndex": 83.5,
+            "sectorIndex": 80.0,
             "volume": 33502600
           },
           {
             "date": "2026-11-18",
             "price": 705.27,
-            "priceIndex": 77.99,
-            "sectorIndex": 76.64,
+            "priceIndex": 82.66,
+            "sectorIndex": 80.22,
             "volume": 27515600
           },
           {
             "date": "2026-11-19",
             "price": 690.44,
-            "priceIndex": 76.35,
-            "sectorIndex": 74.53,
+            "priceIndex": 80.92,
+            "sectorIndex": 78.01,
             "volume": 35401500
           },
           {
             "date": "2026-11-20",
             "price": 594.51,
-            "priceIndex": 65.74,
-            "sectorIndex": 66.67,
+            "priceIndex": 69.68,
+            "sectorIndex": 69.78,
             "volume": 59423100
           },
           {
             "date": "2026-11-23",
             "price": 707.7,
-            "priceIndex": 78.26,
-            "sectorIndex": 75.76,
+            "priceIndex": 82.95,
+            "sectorIndex": 79.3,
             "volume": 49973900
           },
           {
             "date": "2026-11-24",
             "price": 629.79,
-            "priceIndex": 69.65,
-            "sectorIndex": 69.49,
+            "priceIndex": 73.82,
+            "sectorIndex": 72.74,
             "volume": 39141400
           },
           {
             "date": "2026-11-25",
             "price": 601.25,
-            "priceIndex": 66.49,
-            "sectorIndex": 69.14,
+            "priceIndex": 70.47,
+            "sectorIndex": 72.37,
             "volume": 52988400
           },
           {
             "date": "2026-11-27",
             "price": 646.95,
-            "priceIndex": 71.54,
-            "sectorIndex": 72.44,
+            "priceIndex": 75.83,
+            "sectorIndex": 75.82,
             "volume": 26904900
           },
           {
             "date": "2026-11-30",
             "price": 690.46,
-            "priceIndex": 76.35,
-            "sectorIndex": 74.51,
+            "priceIndex": 80.93,
+            "sectorIndex": 77.99,
             "volume": 41741800
           },
           {
             "date": "2026-12-01",
             "price": 731.58,
-            "priceIndex": 80.9,
-            "sectorIndex": 78.26,
+            "priceIndex": 85.75,
+            "sectorIndex": 81.92,
             "volume": 37034600
           },
           {
             "date": "2026-12-02",
             "price": 719.51,
-            "priceIndex": 79.57,
-            "sectorIndex": 76.27,
+            "priceIndex": 84.33,
+            "sectorIndex": 79.83,
             "volume": 32932700
           },
           {
             "date": "2026-12-03",
             "price": 761.1,
-            "priceIndex": 84.17,
-            "sectorIndex": 79.58,
+            "priceIndex": 89.21,
+            "sectorIndex": 83.3,
             "volume": 34951600
+          },
+          {
+            "date": "2026-12-04",
+            "price": 727.08,
+            "priceIndex": 85.22,
+            "sectorIndex": 77.81,
+            "volume": 36169900
           }
         ],
         "score": 77.7,
@@ -6591,8 +6591,8 @@
           "targetLow": 361.0,
           "targetHigh": 3000.0,
           "targetUpside": 106.3,
-          "return5d": 20.9,
-          "return20d": -8.6,
+          "return5d": 12.4,
+          "return20d": 10.8,
           "drawdown3m": -33.7,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
@@ -7583,14 +7583,14 @@
             "excess": 2.8
           },
           "day5": {
-            "stock": 5.1,
-            "sector": 1.7,
-            "excess": 3.4
+            "stock": -1.1,
+            "sector": -5.0,
+            "excess": 3.9
           },
           "day20": {
-            "stock": 5.1,
-            "sector": 1.7,
-            "excess": 3.4
+            "stock": -1.1,
+            "sector": -5.0,
+            "excess": 3.9
           },
           "reactionVolumeRatio": 1.48,
           "classification": "relative_strength",
@@ -8269,704 +8269,704 @@
         ],
         "priceTimeline": [
           {
-            "date": "2026-07-15",
-            "price": 206.26,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 26827600
-          },
-          {
             "date": "2026-07-16",
             "price": 188.3,
-            "priceIndex": 91.29,
-            "sectorIndex": 95.54,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
             "volume": 34893000
           },
           {
             "date": "2026-07-17",
             "price": 188.68,
-            "priceIndex": 91.48,
-            "sectorIndex": 93.97,
+            "priceIndex": 100.2,
+            "sectorIndex": 98.36,
             "volume": 29656300
           },
           {
             "date": "2026-07-20",
             "price": 194.94,
-            "priceIndex": 94.51,
-            "sectorIndex": 94.39,
+            "priceIndex": 103.53,
+            "sectorIndex": 98.8,
             "volume": 25070600
           },
           {
             "date": "2026-07-21",
             "price": 207.96,
-            "priceIndex": 100.82,
-            "sectorIndex": 99.54,
+            "priceIndex": 110.44,
+            "sectorIndex": 104.18,
             "volume": 22153600
           },
           {
             "date": "2026-07-22",
             "price": 210.99,
-            "priceIndex": 102.29,
-            "sectorIndex": 100.05,
+            "priceIndex": 112.05,
+            "sectorIndex": 104.72,
             "volume": 16890300
           },
           {
             "date": "2026-07-23",
             "price": 209.32,
-            "priceIndex": 101.48,
-            "sectorIndex": 99.27,
+            "priceIndex": 111.16,
+            "sectorIndex": 103.91,
             "volume": 16359900
           },
           {
             "date": "2026-07-24",
             "price": 194.23,
-            "priceIndex": 94.17,
-            "sectorIndex": 94.91,
+            "priceIndex": 103.15,
+            "sectorIndex": 99.34,
             "volume": 19837100
           },
           {
             "date": "2026-07-27",
             "price": 189.17,
-            "priceIndex": 91.71,
-            "sectorIndex": 92.97,
+            "priceIndex": 100.46,
+            "sectorIndex": 97.31,
             "volume": 21637700
           },
           {
             "date": "2026-07-28",
             "price": 174.47,
-            "priceIndex": 84.59,
-            "sectorIndex": 88.51,
+            "priceIndex": 92.66,
+            "sectorIndex": 92.64,
             "volume": 29188500
           },
           {
             "date": "2026-07-29",
             "price": 163.4,
-            "priceIndex": 79.22,
-            "sectorIndex": 83.74,
+            "priceIndex": 86.78,
+            "sectorIndex": 87.65,
             "volume": 25708900
           },
           {
             "date": "2026-07-30",
             "price": 183.3,
-            "priceIndex": 88.87,
-            "sectorIndex": 90.86,
+            "priceIndex": 97.34,
+            "sectorIndex": 95.1,
             "volume": 29861700
           },
           {
             "date": "2026-07-31",
             "price": 187.56,
-            "priceIndex": 90.93,
-            "sectorIndex": 90.93,
+            "priceIndex": 99.61,
+            "sectorIndex": 95.17,
             "volume": 26835500
           },
           {
             "date": "2026-08-03",
             "price": 193.78,
-            "priceIndex": 93.95,
-            "sectorIndex": 91.43,
+            "priceIndex": 102.91,
+            "sectorIndex": 95.7,
             "volume": 21015800
           },
           {
             "date": "2026-08-04",
             "price": 218.59,
-            "priceIndex": 105.98,
-            "sectorIndex": 97.65,
+            "priceIndex": 116.09,
+            "sectorIndex": 102.21,
             "volume": 33923400
           },
           {
             "date": "2026-08-05",
             "price": 211.02,
-            "priceIndex": 102.31,
-            "sectorIndex": 95.58,
+            "priceIndex": 112.07,
+            "sectorIndex": 100.04,
             "volume": 16884600
           },
           {
             "date": "2026-08-06",
             "price": 210.54,
-            "priceIndex": 102.08,
-            "sectorIndex": 95.9,
+            "priceIndex": 111.81,
+            "sectorIndex": 100.38,
             "volume": 16804200
           },
           {
             "date": "2026-08-07",
             "price": 218.72,
-            "priceIndex": 106.04,
-            "sectorIndex": 97.84,
+            "priceIndex": 116.16,
+            "sectorIndex": 102.41,
             "volume": 19663400
           },
           {
             "date": "2026-08-10",
             "price": 208.56,
-            "priceIndex": 101.12,
-            "sectorIndex": 95.34,
+            "priceIndex": 110.76,
+            "sectorIndex": 99.79,
             "volume": 20948500
           },
           {
             "date": "2026-08-11",
             "price": 212.31,
-            "priceIndex": 102.93,
-            "sectorIndex": 96.21,
+            "priceIndex": 112.75,
+            "sectorIndex": 100.7,
             "volume": 15429200
           },
           {
             "date": "2026-08-12",
             "price": 217.08,
-            "priceIndex": 105.25,
-            "sectorIndex": 98.44,
+            "priceIndex": 115.28,
+            "sectorIndex": 103.04,
             "volume": 25134300
           },
           {
             "date": "2026-08-13",
             "price": 222.18,
-            "priceIndex": 107.72,
-            "sectorIndex": 99.18,
+            "priceIndex": 117.99,
+            "sectorIndex": 103.82,
             "volume": 19255500
           },
           {
             "date": "2026-08-14",
             "price": 222.02,
-            "priceIndex": 107.64,
-            "sectorIndex": 99.13,
+            "priceIndex": 117.91,
+            "sectorIndex": 103.75,
             "volume": 14487800
           },
           {
             "date": "2026-08-17",
             "price": 234.33,
-            "priceIndex": 113.61,
-            "sectorIndex": 100.69,
+            "priceIndex": 124.45,
+            "sectorIndex": 105.39,
             "volume": 21113500
           },
           {
             "date": "2026-08-18",
             "price": 216.0,
-            "priceIndex": 104.72,
-            "sectorIndex": 95.7,
+            "priceIndex": 114.71,
+            "sectorIndex": 100.17,
             "volume": 25860700
           },
           {
             "date": "2026-08-19",
             "price": 237.27,
-            "priceIndex": 115.03,
-            "sectorIndex": 93.59,
+            "priceIndex": 126.01,
+            "sectorIndex": 97.96,
             "volume": 44011800
           },
           {
             "date": "2026-08-20",
             "price": 251.01,
-            "priceIndex": 121.7,
-            "sectorIndex": 94.07,
+            "priceIndex": 133.3,
+            "sectorIndex": 98.46,
             "volume": 29226500
           },
           {
             "date": "2026-08-21",
             "price": 237.04,
-            "priceIndex": 114.92,
-            "sectorIndex": 93.66,
+            "priceIndex": 125.88,
+            "sectorIndex": 98.03,
             "volume": 25526600
           },
           {
             "date": "2026-08-24",
             "price": 229.29,
-            "priceIndex": 111.17,
-            "sectorIndex": 91.16,
+            "priceIndex": 121.77,
+            "sectorIndex": 95.42,
             "volume": 18791400
           },
           {
             "date": "2026-08-25",
             "price": 240.38,
-            "priceIndex": 116.54,
-            "sectorIndex": 92.58,
+            "priceIndex": 127.66,
+            "sectorIndex": 96.9,
             "volume": 21347000
           },
           {
             "date": "2026-08-26",
             "price": 245.11,
-            "priceIndex": 118.84,
-            "sectorIndex": 92.82,
+            "priceIndex": 130.17,
+            "sectorIndex": 97.15,
             "volume": 17107000
           },
           {
             "date": "2026-08-27",
             "price": 241.45,
-            "priceIndex": 117.06,
-            "sectorIndex": 94.63,
+            "priceIndex": 128.23,
+            "sectorIndex": 99.04,
             "volume": 41014700
           },
           {
             "date": "2026-08-28",
             "price": 216.62,
-            "priceIndex": 105.02,
-            "sectorIndex": 91.6,
+            "priceIndex": 115.04,
+            "sectorIndex": 95.88,
             "volume": 48979900
           },
           {
             "date": "2026-08-31",
             "price": 211.66,
-            "priceIndex": 102.62,
-            "sectorIndex": 92.03,
+            "priceIndex": 112.41,
+            "sectorIndex": 96.33,
             "volume": 23650800
           },
           {
             "date": "2026-09-01",
             "price": 210.39,
-            "priceIndex": 102.0,
-            "sectorIndex": 90.1,
+            "priceIndex": 111.73,
+            "sectorIndex": 94.31,
             "volume": 22284200
           },
           {
             "date": "2026-09-02",
             "price": 206.48,
-            "priceIndex": 100.11,
-            "sectorIndex": 90.31,
+            "priceIndex": 109.65,
+            "sectorIndex": 94.52,
             "volume": 15224800
           },
           {
             "date": "2026-09-03",
             "price": 208.83,
-            "priceIndex": 101.25,
-            "sectorIndex": 90.44,
+            "priceIndex": 110.9,
+            "sectorIndex": 94.67,
             "volume": 18768900
           },
           {
             "date": "2026-09-04",
             "price": 223.55,
-            "priceIndex": 108.38,
-            "sectorIndex": 93.62,
+            "priceIndex": 118.72,
+            "sectorIndex": 97.99,
             "volume": 21218100
           },
           {
             "date": "2026-09-08",
             "price": 225.41,
-            "priceIndex": 109.28,
-            "sectorIndex": 95.16,
+            "priceIndex": 119.71,
+            "sectorIndex": 99.6,
             "volume": 20618200
           },
           {
             "date": "2026-09-09",
             "price": 235.01,
-            "priceIndex": 113.94,
-            "sectorIndex": 95.81,
+            "priceIndex": 124.81,
+            "sectorIndex": 100.28,
             "volume": 20477900
           },
           {
             "date": "2026-09-10",
             "price": 226.96,
-            "priceIndex": 110.04,
-            "sectorIndex": 93.19,
+            "priceIndex": 120.53,
+            "sectorIndex": 97.54,
             "volume": 16467600
           },
           {
             "date": "2026-09-11",
             "price": 236.1,
-            "priceIndex": 114.47,
-            "sectorIndex": 94.92,
+            "priceIndex": 125.39,
+            "sectorIndex": 99.35,
             "volume": 17310200
           },
           {
             "date": "2026-09-14",
             "price": 218.82,
-            "priceIndex": 106.09,
-            "sectorIndex": 89.58,
+            "priceIndex": 116.21,
+            "sectorIndex": 93.76,
             "volume": 22196800
           },
           {
             "date": "2026-09-15",
             "price": 221.7,
-            "priceIndex": 107.49,
-            "sectorIndex": 89.84,
+            "priceIndex": 117.74,
+            "sectorIndex": 94.03,
             "volume": 12742900
           },
           {
             "date": "2026-09-16",
             "price": 229.71,
-            "priceIndex": 111.37,
-            "sectorIndex": 90.42,
+            "priceIndex": 121.99,
+            "sectorIndex": 94.64,
             "volume": 16377400
           },
           {
             "date": "2026-09-17",
             "price": 240.76,
-            "priceIndex": 116.73,
-            "sectorIndex": 93.49,
+            "priceIndex": 127.86,
+            "sectorIndex": 97.85,
             "volume": 20969900
           },
           {
             "date": "2026-09-18",
             "price": 244.25,
-            "priceIndex": 118.42,
-            "sectorIndex": 96.0,
+            "priceIndex": 129.71,
+            "sectorIndex": 100.48,
             "volume": 23635600
           },
           {
             "date": "2026-09-21",
             "price": 257.38,
-            "priceIndex": 124.78,
-            "sectorIndex": 100.73,
+            "priceIndex": 136.69,
+            "sectorIndex": 105.44,
             "volume": 21466200
           },
           {
             "date": "2026-09-22",
             "price": 262.36,
-            "priceIndex": 127.2,
-            "sectorIndex": 103.15,
+            "priceIndex": 139.33,
+            "sectorIndex": 107.97,
             "volume": 19926600
           },
           {
             "date": "2026-09-23",
             "price": 260.9,
-            "priceIndex": 126.49,
-            "sectorIndex": 101.88,
+            "priceIndex": 138.56,
+            "sectorIndex": 106.64,
             "volume": 13683600
           },
           {
             "date": "2026-09-24",
             "price": 258.95,
-            "priceIndex": 125.55,
-            "sectorIndex": 101.95,
+            "priceIndex": 137.52,
+            "sectorIndex": 106.7,
             "volume": 13424700
           },
           {
             "date": "2026-09-25",
             "price": 261.94,
-            "priceIndex": 127.0,
-            "sectorIndex": 103.14,
+            "priceIndex": 139.11,
+            "sectorIndex": 107.95,
             "volume": 12427900
           },
           {
             "date": "2026-09-28",
             "price": 251.9,
-            "priceIndex": 122.13,
-            "sectorIndex": 100.99,
+            "priceIndex": 133.78,
+            "sectorIndex": 105.71,
             "volume": 16916400
           },
           {
             "date": "2026-09-29",
             "price": 263.27,
-            "priceIndex": 127.64,
-            "sectorIndex": 102.19,
+            "priceIndex": 139.81,
+            "sectorIndex": 106.96,
             "volume": 17098900
           },
           {
             "date": "2026-09-30",
             "price": 264.21,
-            "priceIndex": 128.1,
-            "sectorIndex": 102.41,
+            "priceIndex": 140.31,
+            "sectorIndex": 107.19,
             "volume": 11978900
           },
           {
             "date": "2026-10-01",
             "price": 268.08,
-            "priceIndex": 129.97,
-            "sectorIndex": 103.79,
+            "priceIndex": 142.37,
+            "sectorIndex": 108.64,
             "volume": 19030200
           },
           {
             "date": "2026-10-02",
             "price": 272.29,
-            "priceIndex": 132.01,
-            "sectorIndex": 106.06,
+            "priceIndex": 144.6,
+            "sectorIndex": 111.01,
             "volume": 15905500
           },
           {
             "date": "2026-10-05",
             "price": 271.25,
-            "priceIndex": 131.51,
-            "sectorIndex": 106.17,
+            "priceIndex": 144.05,
+            "sectorIndex": 111.12,
             "volume": 12895800
           },
           {
             "date": "2026-10-06",
             "price": 287.01,
-            "priceIndex": 139.15,
-            "sectorIndex": 106.16,
+            "priceIndex": 152.42,
+            "sectorIndex": 111.11,
             "volume": 51285500
           },
           {
             "date": "2026-10-07",
             "price": 284.68,
-            "priceIndex": 138.02,
-            "sectorIndex": 104.96,
+            "priceIndex": 151.18,
+            "sectorIndex": 109.86,
             "volume": 23822300
           },
           {
             "date": "2026-10-08",
             "price": 274.66,
-            "priceIndex": 133.16,
-            "sectorIndex": 101.44,
+            "priceIndex": 145.86,
+            "sectorIndex": 106.18,
             "volume": 29199700
           },
           {
             "date": "2026-10-09",
             "price": 275.28,
-            "priceIndex": 133.46,
-            "sectorIndex": 100.74,
+            "priceIndex": 146.19,
+            "sectorIndex": 105.45,
             "volume": 15082800
           },
           {
             "date": "2026-10-12",
             "price": 265.86,
-            "priceIndex": 128.9,
-            "sectorIndex": 98.12,
+            "priceIndex": 141.19,
+            "sectorIndex": 102.7,
             "volume": 19104000
           },
           {
             "date": "2026-10-13",
             "price": 268.73,
-            "priceIndex": 130.29,
-            "sectorIndex": 97.95,
+            "priceIndex": 142.71,
+            "sectorIndex": 102.53,
             "volume": 18439700
           },
           {
             "date": "2026-10-14",
             "price": 245.28,
-            "priceIndex": 118.92,
-            "sectorIndex": 93.54,
+            "priceIndex": 130.26,
+            "sectorIndex": 97.91,
             "volume": 26083000
           },
           {
             "date": "2026-10-15",
             "price": 241.24,
-            "priceIndex": 116.96,
-            "sectorIndex": 92.7,
+            "priceIndex": 128.11,
+            "sectorIndex": 97.02,
             "volume": 23900900
           },
           {
             "date": "2026-10-16",
             "price": 227.83,
-            "priceIndex": 110.46,
-            "sectorIndex": 88.86,
+            "priceIndex": 120.99,
+            "sectorIndex": 93.0,
             "volume": 21506500
           },
           {
             "date": "2026-10-19",
             "price": 237.09,
-            "priceIndex": 114.95,
-            "sectorIndex": 90.39,
+            "priceIndex": 125.91,
+            "sectorIndex": 94.61,
             "volume": 18004500
           },
           {
             "date": "2026-10-20",
             "price": 240.42,
-            "priceIndex": 116.56,
-            "sectorIndex": 90.05,
+            "priceIndex": 127.68,
+            "sectorIndex": 94.25,
             "volume": 16744900
           },
           {
             "date": "2026-10-21",
             "price": 244.76,
-            "priceIndex": 118.67,
-            "sectorIndex": 91.91,
+            "priceIndex": 129.98,
+            "sectorIndex": 96.2,
             "volume": 14400600
           },
           {
             "date": "2026-10-22",
             "price": 223.47,
-            "priceIndex": 108.34,
-            "sectorIndex": 85.67,
+            "priceIndex": 118.68,
+            "sectorIndex": 89.67,
             "volume": 24961500
           },
           {
             "date": "2026-10-23",
             "price": 228.51,
-            "priceIndex": 110.79,
-            "sectorIndex": 86.12,
+            "priceIndex": 121.35,
+            "sectorIndex": 90.14,
             "volume": 13039800
           },
           {
             "date": "2026-10-26",
             "price": 233.78,
-            "priceIndex": 113.34,
-            "sectorIndex": 88.57,
+            "priceIndex": 124.15,
+            "sectorIndex": 92.71,
             "volume": 14543600
           },
           {
             "date": "2026-10-27",
             "price": 243.57,
-            "priceIndex": 118.09,
-            "sectorIndex": 92.04,
+            "priceIndex": 129.35,
+            "sectorIndex": 96.34,
             "volume": 15452800
           },
           {
             "date": "2026-10-28",
             "price": 251.65,
-            "priceIndex": 122.01,
-            "sectorIndex": 94.0,
+            "priceIndex": 133.64,
+            "sectorIndex": 98.39,
             "volume": 16342300
           },
           {
             "date": "2026-10-29",
             "price": 218.34,
-            "priceIndex": 105.86,
-            "sectorIndex": 92.54,
+            "priceIndex": 115.95,
+            "sectorIndex": 96.86,
             "volume": 42028000
           },
           {
             "date": "2026-10-30",
             "price": 196.4,
-            "priceIndex": 95.22,
-            "sectorIndex": 84.92,
+            "priceIndex": 104.3,
+            "sectorIndex": 88.88,
             "volume": 43190100
           },
           {
             "date": "2026-11-02",
             "price": 171.41,
-            "priceIndex": 83.1,
-            "sectorIndex": 81.7,
+            "priceIndex": 91.03,
+            "sectorIndex": 85.51,
             "volume": 61467100
           },
           {
             "date": "2026-11-03",
             "price": 171.97,
-            "priceIndex": 83.38,
-            "sectorIndex": 83.74,
+            "priceIndex": 91.33,
+            "sectorIndex": 87.65,
             "volume": 39412100
           },
           {
             "date": "2026-11-04",
             "price": 159.8,
-            "priceIndex": 77.48,
-            "sectorIndex": 81.12,
+            "priceIndex": 84.86,
+            "sectorIndex": 84.9,
             "volume": 46568100
           },
           {
             "date": "2026-11-05",
             "price": 133.55,
-            "priceIndex": 64.75,
-            "sectorIndex": 71.26,
+            "priceIndex": 70.92,
+            "sectorIndex": 74.59,
             "volume": 66645300
           },
           {
             "date": "2026-11-06",
             "price": 141.2,
-            "priceIndex": 68.46,
-            "sectorIndex": 73.76,
+            "priceIndex": 74.99,
+            "sectorIndex": 77.21,
             "volume": 33562100
           },
           {
             "date": "2026-11-09",
             "price": 154.6,
-            "priceIndex": 74.95,
-            "sectorIndex": 79.29,
+            "priceIndex": 82.1,
+            "sectorIndex": 82.99,
             "volume": 33768200
           },
           {
             "date": "2026-11-10",
             "price": 154.39,
-            "priceIndex": 74.85,
-            "sectorIndex": 79.2,
+            "priceIndex": 81.99,
+            "sectorIndex": 82.9,
             "volume": 24738500
           },
           {
             "date": "2026-11-11",
             "price": 168.8,
-            "priceIndex": 81.84,
-            "sectorIndex": 83.96,
+            "priceIndex": 89.64,
+            "sectorIndex": 87.88,
             "volume": 33939800
           },
           {
             "date": "2026-11-12",
             "price": 164.45,
-            "priceIndex": 79.73,
-            "sectorIndex": 83.74,
+            "priceIndex": 87.33,
+            "sectorIndex": 87.65,
             "volume": 21641200
           },
           {
             "date": "2026-11-13",
             "price": 156.76,
-            "priceIndex": 76.0,
-            "sectorIndex": 80.66,
+            "priceIndex": 83.25,
+            "sectorIndex": 84.43,
             "volume": 23816400
           },
           {
             "date": "2026-11-16",
             "price": 145.36,
-            "priceIndex": 70.47,
-            "sectorIndex": 76.3,
+            "priceIndex": 77.2,
+            "sectorIndex": 79.86,
             "volume": 23235500
           },
           {
             "date": "2026-11-17",
             "price": 148.74,
-            "priceIndex": 72.11,
-            "sectorIndex": 76.43,
+            "priceIndex": 78.99,
+            "sectorIndex": 80.0,
             "volume": 27118700
           },
           {
             "date": "2026-11-18",
             "price": 145.54,
-            "priceIndex": 70.56,
-            "sectorIndex": 76.64,
+            "priceIndex": 77.29,
+            "sectorIndex": 80.22,
             "volume": 19526300
           },
           {
             "date": "2026-11-19",
             "price": 138.47,
-            "priceIndex": 67.13,
-            "sectorIndex": 74.53,
+            "priceIndex": 73.54,
+            "sectorIndex": 78.01,
             "volume": 30063800
           },
           {
             "date": "2026-11-20",
             "price": 122.28,
-            "priceIndex": 59.28,
-            "sectorIndex": 66.67,
+            "priceIndex": 64.94,
+            "sectorIndex": 69.78,
             "volume": 40483400
           },
           {
             "date": "2026-11-23",
             "price": 144.74,
-            "priceIndex": 70.17,
-            "sectorIndex": 75.76,
+            "priceIndex": 76.87,
+            "sectorIndex": 79.3,
             "volume": 36890300
           },
           {
             "date": "2026-11-24",
             "price": 131.57,
-            "priceIndex": 63.79,
-            "sectorIndex": 69.49,
+            "priceIndex": 69.87,
+            "sectorIndex": 72.74,
             "volume": 28181700
           },
           {
             "date": "2026-11-25",
             "price": 130.93,
-            "priceIndex": 63.48,
-            "sectorIndex": 69.14,
+            "priceIndex": 69.53,
+            "sectorIndex": 72.37,
             "volume": 28713100
           },
           {
             "date": "2026-11-27",
             "price": 140.54,
-            "priceIndex": 68.14,
-            "sectorIndex": 72.44,
+            "priceIndex": 74.64,
+            "sectorIndex": 75.82,
             "volume": 18352700
           },
           {
             "date": "2026-11-30",
             "price": 144.93,
-            "priceIndex": 70.27,
-            "sectorIndex": 74.51,
+            "priceIndex": 76.97,
+            "sectorIndex": 77.99,
             "volume": 34094400
           },
           {
             "date": "2026-12-01",
             "price": 153.67,
-            "priceIndex": 74.5,
-            "sectorIndex": 78.26,
+            "priceIndex": 81.61,
+            "sectorIndex": 81.92,
             "volume": 53485200
           },
           {
             "date": "2026-12-02",
             "price": 153.92,
-            "priceIndex": 74.62,
-            "sectorIndex": 76.27,
+            "priceIndex": 81.74,
+            "sectorIndex": 79.83,
             "volume": 49655500
           },
           {
             "date": "2026-12-03",
             "price": 161.45,
-            "priceIndex": 78.27,
-            "sectorIndex": 79.58,
+            "priceIndex": 85.74,
+            "sectorIndex": 83.3,
             "volume": 36056900
+          },
+          {
+            "date": "2026-12-04",
+            "price": 151.91,
+            "priceIndex": 80.67,
+            "sectorIndex": 77.81,
+            "volume": 28971100
           }
         ],
         "score": 67.3,
@@ -8980,13 +8980,13 @@
         "metrics": {
           "bullishShare": 85.7,
           "bullishShare3mAgo": 87.0,
-          "targetMean": 257.49,
+          "targetMean": 256.05,
           "targetMedian": 250.0,
           "targetLow": 145.0,
           "targetHigh": 370.0,
-          "targetUpside": 69.5,
-          "return5d": 16.0,
-          "return20d": -4.9,
+          "targetUpside": 68.6,
+          "return5d": 8.1,
+          "return20d": 13.7,
           "drawdown3m": -47.1,
           "targetRaises45d": 0,
           "targetCuts45d": 9,
@@ -9060,14 +9060,14 @@
               "period": "0y",
               "endDate": "2027-01-31",
               "eps": {
-                "current": 4.33162,
+                "current": 4.33407,
                 "value30dAgo": 4.22647,
                 "value60dAgo": 4.21529,
                 "change30d": 2.5,
                 "change60d": 2.8
               },
               "revenue": {
-                "current": 12198901540.0,
+                "current": 12203824610.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -9079,14 +9079,14 @@
               "period": "+1y",
               "endDate": "2028-01-31",
               "eps": {
-                "current": 8.65058,
+                "current": 8.65334,
                 "value30dAgo": 7.34277,
                 "value60dAgo": 6.74936,
                 "change30d": 17.8,
                 "change60d": 28.2
               },
               "revenue": {
-                "current": 21997228290.0,
+                "current": 21969127410.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -10323,704 +10323,704 @@
         ],
         "priceTimeline": [
           {
-            "date": "2026-07-15",
-            "price": 26.89,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 25550600
-          },
-          {
             "date": "2026-07-16",
             "price": 24.68,
-            "priceIndex": 91.78,
-            "sectorIndex": 95.54,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
             "volume": 36021900
           },
           {
             "date": "2026-07-17",
             "price": 24.18,
-            "priceIndex": 89.92,
-            "sectorIndex": 93.97,
+            "priceIndex": 97.97,
+            "sectorIndex": 98.36,
             "volume": 32264800
           },
           {
             "date": "2026-07-20",
             "price": 23.83,
-            "priceIndex": 88.62,
-            "sectorIndex": 94.39,
+            "priceIndex": 96.56,
+            "sectorIndex": 98.8,
             "volume": 24919400
           },
           {
             "date": "2026-07-21",
             "price": 25.5,
-            "priceIndex": 94.83,
-            "sectorIndex": 99.54,
+            "priceIndex": 103.32,
+            "sectorIndex": 104.18,
             "volume": 51156400
           },
           {
             "date": "2026-07-22",
             "price": 30.56,
-            "priceIndex": 113.65,
-            "sectorIndex": 100.05,
+            "priceIndex": 123.82,
+            "sectorIndex": 104.72,
             "volume": 163015100
           },
           {
             "date": "2026-07-23",
             "price": 31.2,
-            "priceIndex": 116.03,
-            "sectorIndex": 99.27,
+            "priceIndex": 126.42,
+            "sectorIndex": 103.91,
             "volume": 86788900
           },
           {
             "date": "2026-07-24",
             "price": 30.1,
-            "priceIndex": 111.94,
-            "sectorIndex": 94.91,
+            "priceIndex": 121.96,
+            "sectorIndex": 99.34,
             "volume": 49701600
           },
           {
             "date": "2026-07-27",
             "price": 29.81,
-            "priceIndex": 110.86,
-            "sectorIndex": 92.97,
+            "priceIndex": 120.79,
+            "sectorIndex": 97.31,
             "volume": 35912300
           },
           {
             "date": "2026-07-28",
             "price": 28.45,
-            "priceIndex": 105.8,
-            "sectorIndex": 88.51,
+            "priceIndex": 115.28,
+            "sectorIndex": 92.64,
             "volume": 36449800
           },
           {
             "date": "2026-07-29",
             "price": 25.7,
-            "priceIndex": 95.57,
-            "sectorIndex": 83.74,
+            "priceIndex": 104.13,
+            "sectorIndex": 87.65,
             "volume": 40892200
           },
           {
             "date": "2026-07-30",
             "price": 27.73,
-            "priceIndex": 103.12,
-            "sectorIndex": 90.86,
+            "priceIndex": 112.36,
+            "sectorIndex": 95.1,
             "volume": 38544900
           },
           {
             "date": "2026-07-31",
             "price": 28.4,
-            "priceIndex": 105.62,
-            "sectorIndex": 90.93,
+            "priceIndex": 115.07,
+            "sectorIndex": 95.17,
             "volume": 34956100
           },
           {
             "date": "2026-08-03",
             "price": 28.64,
-            "priceIndex": 106.51,
-            "sectorIndex": 91.43,
+            "priceIndex": 116.05,
+            "sectorIndex": 95.7,
             "volume": 24010900
           },
           {
             "date": "2026-08-04",
             "price": 31.69,
-            "priceIndex": 117.85,
-            "sectorIndex": 97.65,
+            "priceIndex": 128.4,
+            "sectorIndex": 102.21,
             "volume": 56404600
           },
           {
             "date": "2026-08-05",
             "price": 30.32,
-            "priceIndex": 112.76,
-            "sectorIndex": 95.58,
+            "priceIndex": 122.85,
+            "sectorIndex": 100.04,
             "volume": 35605000
           },
           {
             "date": "2026-08-06",
             "price": 29.38,
-            "priceIndex": 109.26,
-            "sectorIndex": 95.9,
+            "priceIndex": 119.04,
+            "sectorIndex": 100.38,
             "volume": 26698000
           },
           {
             "date": "2026-08-07",
             "price": 31.13,
-            "priceIndex": 115.77,
-            "sectorIndex": 97.84,
+            "priceIndex": 126.13,
+            "sectorIndex": 102.41,
             "volume": 32380700
           },
           {
             "date": "2026-08-10",
             "price": 31.46,
-            "priceIndex": 117.0,
-            "sectorIndex": 95.34,
+            "priceIndex": 127.47,
+            "sectorIndex": 99.79,
             "volume": 56320400
           },
           {
             "date": "2026-08-11",
             "price": 31.6,
-            "priceIndex": 117.52,
-            "sectorIndex": 96.21,
+            "priceIndex": 128.04,
+            "sectorIndex": 100.7,
             "volume": 95520500
           },
           {
             "date": "2026-08-12",
             "price": 37.61,
-            "priceIndex": 139.87,
-            "sectorIndex": 98.44,
+            "priceIndex": 152.39,
+            "sectorIndex": 103.04,
             "volume": 165736400
           },
           {
             "date": "2026-08-13",
             "price": 39.16,
-            "priceIndex": 145.63,
-            "sectorIndex": 99.18,
+            "priceIndex": 158.67,
+            "sectorIndex": 103.82,
             "volume": 122775700
           },
           {
             "date": "2026-08-14",
             "price": 39.84,
-            "priceIndex": 148.16,
-            "sectorIndex": 99.13,
+            "priceIndex": 161.43,
+            "sectorIndex": 103.75,
             "volume": 61990900
           },
           {
             "date": "2026-08-17",
             "price": 38.28,
-            "priceIndex": 142.36,
-            "sectorIndex": 100.69,
+            "priceIndex": 155.11,
+            "sectorIndex": 105.39,
             "volume": 55467000
           },
           {
             "date": "2026-08-18",
             "price": 37.41,
-            "priceIndex": 139.12,
-            "sectorIndex": 95.7,
+            "priceIndex": 151.58,
+            "sectorIndex": 100.17,
             "volume": 52260100
           },
           {
             "date": "2026-08-19",
             "price": 36.58,
-            "priceIndex": 136.04,
-            "sectorIndex": 93.59,
+            "priceIndex": 148.22,
+            "sectorIndex": 97.96,
             "volume": 35466200
           },
           {
             "date": "2026-08-20",
             "price": 36.5,
-            "priceIndex": 135.74,
-            "sectorIndex": 94.07,
+            "priceIndex": 147.89,
+            "sectorIndex": 98.46,
             "volume": 51286600
           },
           {
             "date": "2026-08-21",
             "price": 37.24,
-            "priceIndex": 138.49,
-            "sectorIndex": 93.66,
+            "priceIndex": 150.89,
+            "sectorIndex": 98.03,
             "volume": 36474300
           },
           {
             "date": "2026-08-24",
             "price": 35.17,
-            "priceIndex": 130.79,
-            "sectorIndex": 91.16,
+            "priceIndex": 142.5,
+            "sectorIndex": 95.42,
             "volume": 39934900
           },
           {
             "date": "2026-08-25",
             "price": 38.46,
-            "priceIndex": 143.03,
-            "sectorIndex": 92.58,
+            "priceIndex": 155.83,
+            "sectorIndex": 96.9,
             "volume": 48106900
           },
           {
             "date": "2026-08-26",
             "price": 37.39,
-            "priceIndex": 139.05,
-            "sectorIndex": 92.82,
+            "priceIndex": 151.5,
+            "sectorIndex": 97.15,
             "volume": 33723200
           },
           {
             "date": "2026-08-27",
             "price": 38.46,
-            "priceIndex": 143.03,
-            "sectorIndex": 94.63,
+            "priceIndex": 155.83,
+            "sectorIndex": 99.04,
             "volume": 41662100
           },
           {
             "date": "2026-08-28",
             "price": 37.08,
-            "priceIndex": 137.9,
-            "sectorIndex": 91.6,
+            "priceIndex": 150.24,
+            "sectorIndex": 95.88,
             "volume": 29132900
           },
           {
             "date": "2026-08-31",
             "price": 37.28,
-            "priceIndex": 138.64,
-            "sectorIndex": 92.03,
+            "priceIndex": 151.05,
+            "sectorIndex": 96.33,
             "volume": 22915000
           },
           {
             "date": "2026-09-01",
             "price": 36.71,
-            "priceIndex": 136.52,
-            "sectorIndex": 90.1,
+            "priceIndex": 148.74,
+            "sectorIndex": 94.31,
             "volume": 26862900
           },
           {
             "date": "2026-09-02",
             "price": 37.0,
-            "priceIndex": 137.6,
-            "sectorIndex": 90.31,
+            "priceIndex": 149.92,
+            "sectorIndex": 94.52,
             "volume": 33258800
           },
           {
             "date": "2026-09-03",
             "price": 37.87,
-            "priceIndex": 140.83,
-            "sectorIndex": 90.44,
+            "priceIndex": 153.44,
+            "sectorIndex": 94.67,
             "volume": 34436400
           },
           {
             "date": "2026-09-04",
             "price": 39.59,
-            "priceIndex": 147.23,
-            "sectorIndex": 93.62,
+            "priceIndex": 160.41,
+            "sectorIndex": 97.99,
             "volume": 53633200
           },
           {
             "date": "2026-09-08",
             "price": 40.26,
-            "priceIndex": 149.72,
-            "sectorIndex": 95.16,
+            "priceIndex": 163.13,
+            "sectorIndex": 99.6,
             "volume": 42400700
           },
           {
             "date": "2026-09-09",
             "price": 38.93,
-            "priceIndex": 144.78,
-            "sectorIndex": 95.81,
+            "priceIndex": 157.74,
+            "sectorIndex": 100.28,
             "volume": 31197000
           },
           {
             "date": "2026-09-10",
             "price": 37.38,
-            "priceIndex": 139.01,
-            "sectorIndex": 93.19,
+            "priceIndex": 151.46,
+            "sectorIndex": 97.54,
             "volume": 26771400
           },
           {
             "date": "2026-09-11",
             "price": 40.1,
-            "priceIndex": 149.13,
-            "sectorIndex": 94.92,
+            "priceIndex": 162.48,
+            "sectorIndex": 99.35,
             "volume": 46492700
           },
           {
             "date": "2026-09-14",
             "price": 36.74,
-            "priceIndex": 136.63,
-            "sectorIndex": 89.58,
+            "priceIndex": 148.87,
+            "sectorIndex": 93.76,
             "volume": 39892500
           },
           {
             "date": "2026-09-15",
             "price": 35.64,
-            "priceIndex": 132.54,
-            "sectorIndex": 89.84,
+            "priceIndex": 144.41,
+            "sectorIndex": 94.03,
             "volume": 26725900
           },
           {
             "date": "2026-09-16",
             "price": 36.85,
-            "priceIndex": 137.04,
-            "sectorIndex": 90.42,
+            "priceIndex": 149.31,
+            "sectorIndex": 94.64,
             "volume": 31390500
           },
           {
             "date": "2026-09-17",
             "price": 40.35,
-            "priceIndex": 150.06,
-            "sectorIndex": 93.49,
+            "priceIndex": 163.49,
+            "sectorIndex": 97.85,
             "volume": 62517100
           },
           {
             "date": "2026-09-18",
             "price": 39.09,
-            "priceIndex": 145.37,
-            "sectorIndex": 96.0,
+            "priceIndex": 158.39,
+            "sectorIndex": 100.48,
             "volume": 48079300
           },
           {
             "date": "2026-09-21",
             "price": 41.2,
-            "priceIndex": 153.22,
-            "sectorIndex": 100.73,
+            "priceIndex": 166.94,
+            "sectorIndex": 105.44,
             "volume": 48218400
           },
           {
             "date": "2026-09-22",
             "price": 41.54,
-            "priceIndex": 154.48,
-            "sectorIndex": 103.15,
+            "priceIndex": 168.31,
+            "sectorIndex": 107.97,
             "volume": 30249800
           },
           {
             "date": "2026-09-23",
             "price": 41.44,
-            "priceIndex": 154.11,
-            "sectorIndex": 101.88,
+            "priceIndex": 167.91,
+            "sectorIndex": 106.64,
             "volume": 40871500
           },
           {
             "date": "2026-09-24",
             "price": 41.51,
-            "priceIndex": 154.37,
-            "sectorIndex": 101.95,
+            "priceIndex": 168.19,
+            "sectorIndex": 106.7,
             "volume": 34885600
           },
           {
             "date": "2026-09-25",
             "price": 43.26,
-            "priceIndex": 160.88,
-            "sectorIndex": 103.14,
+            "priceIndex": 175.28,
+            "sectorIndex": 107.95,
             "volume": 49323200
           },
           {
             "date": "2026-09-28",
             "price": 41.78,
-            "priceIndex": 155.37,
-            "sectorIndex": 100.99,
+            "priceIndex": 169.29,
+            "sectorIndex": 105.71,
             "volume": 29494500
           },
           {
             "date": "2026-09-29",
             "price": 41.02,
-            "priceIndex": 152.55,
-            "sectorIndex": 102.19,
+            "priceIndex": 166.21,
+            "sectorIndex": 106.96,
             "volume": 25272900
           },
           {
             "date": "2026-09-30",
             "price": 41.07,
-            "priceIndex": 152.73,
-            "sectorIndex": 102.41,
+            "priceIndex": 166.41,
+            "sectorIndex": 107.19,
             "volume": 31947800
           },
           {
             "date": "2026-10-01",
             "price": 41.92,
-            "priceIndex": 155.89,
-            "sectorIndex": 103.79,
+            "priceIndex": 169.85,
+            "sectorIndex": 108.64,
             "volume": 26504300
           },
           {
             "date": "2026-10-02",
             "price": 43.69,
-            "priceIndex": 162.48,
-            "sectorIndex": 106.06,
+            "priceIndex": 177.03,
+            "sectorIndex": 111.01,
             "volume": 44497400
           },
           {
             "date": "2026-10-05",
             "price": 43.19,
-            "priceIndex": 160.62,
-            "sectorIndex": 106.17,
+            "priceIndex": 175.0,
+            "sectorIndex": 111.12,
             "volume": 22119800
           },
           {
             "date": "2026-10-06",
             "price": 43.46,
-            "priceIndex": 161.62,
-            "sectorIndex": 106.16,
+            "priceIndex": 176.09,
+            "sectorIndex": 111.11,
             "volume": 27806300
           },
           {
             "date": "2026-10-07",
             "price": 44.94,
-            "priceIndex": 167.13,
-            "sectorIndex": 104.96,
+            "priceIndex": 182.09,
+            "sectorIndex": 109.86,
             "volume": 40541100
           },
           {
             "date": "2026-10-08",
             "price": 42.77,
-            "priceIndex": 159.06,
-            "sectorIndex": 101.44,
+            "priceIndex": 173.3,
+            "sectorIndex": 106.18,
             "volume": 38837000
           },
           {
             "date": "2026-10-09",
             "price": 41.86,
-            "priceIndex": 155.67,
-            "sectorIndex": 100.74,
+            "priceIndex": 169.61,
+            "sectorIndex": 105.45,
             "volume": 27320000
           },
           {
             "date": "2026-10-12",
             "price": 39.98,
-            "priceIndex": 148.68,
-            "sectorIndex": 98.12,
+            "priceIndex": 161.99,
+            "sectorIndex": 102.7,
             "volume": 25516200
           },
           {
             "date": "2026-10-13",
             "price": 39.07,
-            "priceIndex": 145.3,
-            "sectorIndex": 97.95,
+            "priceIndex": 158.31,
+            "sectorIndex": 102.53,
             "volume": 25223100
           },
           {
             "date": "2026-10-14",
             "price": 35.78,
-            "priceIndex": 133.06,
-            "sectorIndex": 93.54,
+            "priceIndex": 144.98,
+            "sectorIndex": 97.91,
             "volume": 33239900
           },
           {
             "date": "2026-10-15",
             "price": 35.09,
-            "priceIndex": 130.49,
-            "sectorIndex": 92.7,
+            "priceIndex": 142.18,
+            "sectorIndex": 97.02,
             "volume": 37696900
           },
           {
             "date": "2026-10-16",
             "price": 31.63,
-            "priceIndex": 117.63,
-            "sectorIndex": 88.86,
+            "priceIndex": 128.16,
+            "sectorIndex": 93.0,
             "volume": 44217900
           },
           {
             "date": "2026-10-19",
             "price": 32.1,
-            "priceIndex": 119.38,
-            "sectorIndex": 90.39,
+            "priceIndex": 130.06,
+            "sectorIndex": 94.61,
             "volume": 30394800
           },
           {
             "date": "2026-10-20",
             "price": 32.47,
-            "priceIndex": 120.75,
-            "sectorIndex": 90.05,
+            "priceIndex": 131.56,
+            "sectorIndex": 94.25,
             "volume": 42353100
           },
           {
             "date": "2026-10-21",
             "price": 35.57,
-            "priceIndex": 132.28,
-            "sectorIndex": 91.91,
+            "priceIndex": 144.12,
+            "sectorIndex": 96.2,
             "volume": 82415700
           },
           {
             "date": "2026-10-22",
             "price": 33.72,
-            "priceIndex": 125.4,
-            "sectorIndex": 85.67,
+            "priceIndex": 136.63,
+            "sectorIndex": 89.67,
             "volume": 44007200
           },
           {
             "date": "2026-10-23",
             "price": 32.94,
-            "priceIndex": 122.5,
-            "sectorIndex": 86.12,
+            "priceIndex": 133.47,
+            "sectorIndex": 90.14,
             "volume": 29728000
           },
           {
             "date": "2026-10-26",
             "price": 32.69,
-            "priceIndex": 121.57,
-            "sectorIndex": 88.57,
+            "priceIndex": 132.46,
+            "sectorIndex": 92.71,
             "volume": 23286400
           },
           {
             "date": "2026-10-27",
             "price": 35.09,
-            "priceIndex": 130.49,
-            "sectorIndex": 92.04,
+            "priceIndex": 142.18,
+            "sectorIndex": 96.34,
             "volume": 31443600
           },
           {
             "date": "2026-10-28",
             "price": 35.81,
-            "priceIndex": 133.17,
-            "sectorIndex": 94.0,
+            "priceIndex": 145.1,
+            "sectorIndex": 98.39,
             "volume": 30016200
           },
           {
             "date": "2026-10-29",
             "price": 34.43,
-            "priceIndex": 128.04,
-            "sectorIndex": 92.54,
+            "priceIndex": 139.51,
+            "sectorIndex": 96.86,
             "volume": 25307500
           },
           {
             "date": "2026-10-30",
             "price": 32.95,
-            "priceIndex": 122.54,
-            "sectorIndex": 84.92,
+            "priceIndex": 133.51,
+            "sectorIndex": 88.88,
             "volume": 38349900
           },
           {
             "date": "2026-11-02",
             "price": 30.44,
-            "priceIndex": 113.2,
-            "sectorIndex": 81.7,
+            "priceIndex": 123.34,
+            "sectorIndex": 85.51,
             "volume": 41257200
           },
           {
             "date": "2026-11-03",
             "price": 31.39,
-            "priceIndex": 116.73,
-            "sectorIndex": 83.74,
+            "priceIndex": 127.19,
+            "sectorIndex": 87.65,
             "volume": 63878300
           },
           {
             "date": "2026-11-04",
             "price": 29.6,
-            "priceIndex": 110.08,
-            "sectorIndex": 81.12,
+            "priceIndex": 119.94,
+            "sectorIndex": 84.9,
             "volume": 88731500
           },
           {
             "date": "2026-11-05",
             "price": 27.08,
-            "priceIndex": 100.71,
-            "sectorIndex": 71.26,
+            "priceIndex": 109.72,
+            "sectorIndex": 74.59,
             "volume": 62938500
           },
           {
             "date": "2026-11-06",
             "price": 28.76,
-            "priceIndex": 106.95,
-            "sectorIndex": 73.76,
+            "priceIndex": 116.53,
+            "sectorIndex": 77.21,
             "volume": 37178600
           },
           {
             "date": "2026-11-09",
             "price": 28.6,
-            "priceIndex": 106.36,
-            "sectorIndex": 79.29,
+            "priceIndex": 115.88,
+            "sectorIndex": 82.99,
             "volume": 41827700
           },
           {
             "date": "2026-11-10",
             "price": 27.79,
-            "priceIndex": 103.35,
-            "sectorIndex": 79.2,
+            "priceIndex": 112.6,
+            "sectorIndex": 82.9,
             "volume": 46061300
           },
           {
             "date": "2026-11-11",
             "price": 30.43,
-            "priceIndex": 113.16,
-            "sectorIndex": 83.96,
+            "priceIndex": 123.3,
+            "sectorIndex": 87.88,
             "volume": 42851000
           },
           {
             "date": "2026-11-12",
             "price": 26.99,
-            "priceIndex": 100.37,
-            "sectorIndex": 83.74,
+            "priceIndex": 109.36,
+            "sectorIndex": 87.65,
             "volume": 115264000
           },
           {
             "date": "2026-11-13",
             "price": 26.87,
-            "priceIndex": 99.93,
-            "sectorIndex": 80.66,
+            "priceIndex": 108.87,
+            "sectorIndex": 84.43,
             "volume": 45568100
           },
           {
             "date": "2026-11-16",
             "price": 25.03,
-            "priceIndex": 93.08,
-            "sectorIndex": 76.3,
+            "priceIndex": 101.42,
+            "sectorIndex": 79.86,
             "volume": 34333000
           },
           {
             "date": "2026-11-17",
             "price": 24.14,
-            "priceIndex": 89.77,
-            "sectorIndex": 76.43,
+            "priceIndex": 97.81,
+            "sectorIndex": 80.0,
             "volume": 50270400
           },
           {
             "date": "2026-11-18",
             "price": 24.37,
-            "priceIndex": 90.63,
-            "sectorIndex": 76.64,
+            "priceIndex": 98.74,
+            "sectorIndex": 80.22,
             "volume": 27217000
           },
           {
             "date": "2026-11-19",
             "price": 23.84,
-            "priceIndex": 88.66,
-            "sectorIndex": 74.53,
+            "priceIndex": 96.6,
+            "sectorIndex": 78.01,
             "volume": 36206500
           },
           {
             "date": "2026-11-20",
             "price": 21.65,
-            "priceIndex": 80.51,
-            "sectorIndex": 66.67,
+            "priceIndex": 87.72,
+            "sectorIndex": 69.78,
             "volume": 48447600
           },
           {
             "date": "2026-11-23",
             "price": 24.53,
-            "priceIndex": 91.22,
-            "sectorIndex": 75.76,
+            "priceIndex": 99.39,
+            "sectorIndex": 79.3,
             "volume": 62563600
           },
           {
             "date": "2026-11-24",
             "price": 22.62,
-            "priceIndex": 84.12,
-            "sectorIndex": 69.49,
+            "priceIndex": 91.65,
+            "sectorIndex": 72.74,
             "volume": 39375300
           },
           {
             "date": "2026-11-25",
             "price": 23.31,
-            "priceIndex": 86.69,
-            "sectorIndex": 69.14,
+            "priceIndex": 94.45,
+            "sectorIndex": 72.37,
             "volume": 43383900
           },
           {
             "date": "2026-11-27",
             "price": 23.76,
-            "priceIndex": 88.36,
-            "sectorIndex": 72.44,
+            "priceIndex": 96.27,
+            "sectorIndex": 75.82,
             "volume": 21711500
           },
           {
             "date": "2026-11-30",
             "price": 23.78,
-            "priceIndex": 88.43,
-            "sectorIndex": 74.51,
+            "priceIndex": 96.35,
+            "sectorIndex": 77.99,
             "volume": 35510900
           },
           {
             "date": "2026-12-01",
             "price": 25.63,
-            "priceIndex": 95.31,
-            "sectorIndex": 78.26,
+            "priceIndex": 103.85,
+            "sectorIndex": 81.92,
             "volume": 30732100
           },
           {
             "date": "2026-12-02",
             "price": 25.58,
-            "priceIndex": 95.13,
-            "sectorIndex": 76.27,
+            "priceIndex": 103.65,
+            "sectorIndex": 79.83,
             "volume": 27409000
           },
           {
             "date": "2026-12-03",
             "price": 25.93,
-            "priceIndex": 96.43,
-            "sectorIndex": 79.58,
+            "priceIndex": 105.06,
+            "sectorIndex": 83.3,
             "volume": 36277400
+          },
+          {
+            "date": "2026-12-04",
+            "price": 24.53,
+            "priceIndex": 99.39,
+            "sectorIndex": 77.81,
+            "volume": 27515400
           }
         ],
         "score": 61.0,
@@ -11039,8 +11039,8 @@
           "targetLow": 18.0,
           "targetHigh": 65.0,
           "targetUpside": 77.7,
-          "return5d": 5.2,
-          "return20d": -17.1,
+          "return5d": 3.2,
+          "return20d": -9.4,
           "drawdown3m": -45.4,
           "targetRaises45d": 3,
           "targetCuts45d": 0,
@@ -12036,14 +12036,14 @@
             "excess": 9.0
           },
           "day20": {
-            "stock": -3.1,
-            "sector": 4.1,
-            "excess": -7.2
+            "stock": -10.7,
+            "sector": -2.7,
+            "excess": -8.0
           },
           "reactionVolumeRatio": 1.59,
-          "classification": "company_specific_weakness",
-          "label": "公司特异性走弱",
-          "explanation": "财报后明显跑输SOXX，公司自身预期差占主导。"
+          "classification": "company_specific_distribution",
+          "label": "公司特异性派发",
+          "explanation": "财报后显著跑输SOXX且反应日放量，不能仅用行业去杠杆解释。"
         },
         "downgradeLag": {
           "status": "cut_after_price",
@@ -12717,704 +12717,704 @@
         ],
         "priceTimeline": [
           {
-            "date": "2026-07-15",
-            "price": 212.5,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 124797200
-          },
-          {
             "date": "2026-07-16",
             "price": 207.4,
-            "priceIndex": 97.6,
-            "sectorIndex": 95.54,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
             "volume": 122986100
           },
           {
             "date": "2026-07-17",
             "price": 202.81,
-            "priceIndex": 95.44,
-            "sectorIndex": 93.97,
+            "priceIndex": 97.79,
+            "sectorIndex": 98.36,
             "volume": 144281900
           },
           {
             "date": "2026-07-20",
             "price": 203.28,
-            "priceIndex": 95.66,
-            "sectorIndex": 94.39,
+            "priceIndex": 98.01,
+            "sectorIndex": 98.8,
             "volume": 88701500
           },
           {
             "date": "2026-07-21",
             "price": 207.29,
-            "priceIndex": 97.55,
-            "sectorIndex": 99.54,
+            "priceIndex": 99.95,
+            "sectorIndex": 104.18,
             "volume": 108685600
           },
           {
             "date": "2026-07-22",
             "price": 212.06,
-            "priceIndex": 99.79,
-            "sectorIndex": 100.05,
+            "priceIndex": 102.25,
+            "sectorIndex": 104.72,
             "volume": 137645600
           },
           {
             "date": "2026-07-23",
             "price": 208.76,
-            "priceIndex": 98.24,
-            "sectorIndex": 99.27,
+            "priceIndex": 100.66,
+            "sectorIndex": 103.91,
             "volume": 110505300
           },
           {
             "date": "2026-07-24",
             "price": 206.84,
-            "priceIndex": 97.34,
-            "sectorIndex": 94.91,
+            "priceIndex": 99.73,
+            "sectorIndex": 99.34,
             "volume": 114836800
           },
           {
             "date": "2026-07-27",
             "price": 196.51,
-            "priceIndex": 92.48,
-            "sectorIndex": 92.97,
+            "priceIndex": 94.75,
+            "sectorIndex": 97.31,
             "volume": 154353700
           },
           {
             "date": "2026-07-28",
             "price": 197.01,
-            "priceIndex": 92.71,
-            "sectorIndex": 88.51,
+            "priceIndex": 94.99,
+            "sectorIndex": 92.64,
             "volume": 134111500
           },
           {
             "date": "2026-07-29",
             "price": 190.01,
-            "priceIndex": 89.42,
-            "sectorIndex": 83.74,
+            "priceIndex": 91.62,
+            "sectorIndex": 87.65,
             "volume": 147680800
           },
           {
             "date": "2026-07-30",
             "price": 195.04,
-            "priceIndex": 91.78,
-            "sectorIndex": 90.86,
+            "priceIndex": 94.04,
+            "sectorIndex": 95.1,
             "volume": 129010200
           },
           {
             "date": "2026-07-31",
             "price": 200.75,
-            "priceIndex": 94.47,
-            "sectorIndex": 90.93,
+            "priceIndex": 96.79,
+            "sectorIndex": 95.17,
             "volume": 139961200
           },
           {
             "date": "2026-08-03",
             "price": 206.64,
-            "priceIndex": 97.24,
-            "sectorIndex": 91.43,
+            "priceIndex": 99.63,
+            "sectorIndex": 95.7,
             "volume": 128406900
           },
           {
             "date": "2026-08-04",
             "price": 211.94,
-            "priceIndex": 99.74,
-            "sectorIndex": 97.65,
+            "priceIndex": 102.19,
+            "sectorIndex": 102.21,
             "volume": 134922000
           },
           {
             "date": "2026-08-05",
             "price": 219.22,
-            "priceIndex": 103.16,
-            "sectorIndex": 95.58,
+            "priceIndex": 105.7,
+            "sectorIndex": 100.04,
             "volume": 158187400
           },
           {
             "date": "2026-08-06",
             "price": 218.99,
-            "priceIndex": 103.05,
-            "sectorIndex": 95.9,
+            "priceIndex": 105.59,
+            "sectorIndex": 100.38,
             "volume": 113940600
           },
           {
             "date": "2026-08-07",
             "price": 223.96,
-            "priceIndex": 105.39,
-            "sectorIndex": 97.84,
+            "priceIndex": 107.98,
+            "sectorIndex": 102.41,
             "volume": 105669400
           },
           {
             "date": "2026-08-10",
             "price": 217.55,
-            "priceIndex": 102.38,
-            "sectorIndex": 95.34,
+            "priceIndex": 104.89,
+            "sectorIndex": 99.79,
             "volume": 115846600
           },
           {
             "date": "2026-08-11",
             "price": 217.5,
-            "priceIndex": 102.35,
-            "sectorIndex": 96.21,
+            "priceIndex": 104.87,
+            "sectorIndex": 100.7,
             "volume": 101273100
           },
           {
             "date": "2026-08-12",
             "price": 224.09,
-            "priceIndex": 105.45,
-            "sectorIndex": 98.44,
+            "priceIndex": 108.05,
+            "sectorIndex": 103.04,
             "volume": 108783600
           },
           {
             "date": "2026-08-13",
             "price": 225.3,
-            "priceIndex": 106.02,
-            "sectorIndex": 99.18,
+            "priceIndex": 108.63,
+            "sectorIndex": 103.82,
             "volume": 98867200
           },
           {
             "date": "2026-08-14",
             "price": 225.16,
-            "priceIndex": 105.96,
-            "sectorIndex": 99.13,
+            "priceIndex": 108.56,
+            "sectorIndex": 103.75,
             "volume": 75680900
           },
           {
             "date": "2026-08-17",
             "price": 225.01,
-            "priceIndex": 105.89,
-            "sectorIndex": 100.69,
+            "priceIndex": 108.49,
+            "sectorIndex": 105.39,
             "volume": 93678700
           },
           {
             "date": "2026-08-18",
             "price": 219.74,
-            "priceIndex": 103.41,
-            "sectorIndex": 95.7,
+            "priceIndex": 105.95,
+            "sectorIndex": 100.17,
             "volume": 103128200
           },
           {
             "date": "2026-08-19",
             "price": 217.56,
-            "priceIndex": 102.38,
-            "sectorIndex": 93.59,
+            "priceIndex": 104.9,
+            "sectorIndex": 97.96,
             "volume": 96797300
           },
           {
             "date": "2026-08-20",
             "price": 216.85,
-            "priceIndex": 102.05,
-            "sectorIndex": 94.07,
+            "priceIndex": 104.56,
+            "sectorIndex": 98.46,
             "volume": 92457000
           },
           {
             "date": "2026-08-21",
             "price": 214.72,
-            "priceIndex": 101.04,
-            "sectorIndex": 93.66,
+            "priceIndex": 103.53,
+            "sectorIndex": 98.03,
             "volume": 98869300
           },
           {
             "date": "2026-08-24",
             "price": 208.48,
-            "priceIndex": 98.11,
-            "sectorIndex": 91.16,
+            "priceIndex": 100.52,
+            "sectorIndex": 95.42,
             "volume": 135187300
           },
           {
             "date": "2026-08-25",
             "price": 213.05,
-            "priceIndex": 100.26,
-            "sectorIndex": 92.58,
+            "priceIndex": 102.72,
+            "sectorIndex": 96.9,
             "volume": 122309000
           },
           {
             "date": "2026-08-26",
             "price": 209.66,
-            "priceIndex": 98.66,
-            "sectorIndex": 92.82,
+            "priceIndex": 101.09,
+            "sectorIndex": 97.15,
             "volume": 179900000
           },
           {
             "date": "2026-08-27",
             "price": 227.98,
-            "priceIndex": 107.28,
-            "sectorIndex": 94.63,
+            "priceIndex": 109.92,
+            "sectorIndex": 99.04,
             "volume": 298909800
           },
           {
             "date": "2026-08-28",
             "price": 217.55,
-            "priceIndex": 102.38,
-            "sectorIndex": 91.6,
+            "priceIndex": 104.89,
+            "sectorIndex": 95.88,
             "volume": 195116400
           },
           {
             "date": "2026-08-31",
             "price": 220.78,
-            "priceIndex": 103.9,
-            "sectorIndex": 92.03,
+            "priceIndex": 106.45,
+            "sectorIndex": 96.33,
             "volume": 124702700
           },
           {
             "date": "2026-09-01",
             "price": 217.44,
-            "priceIndex": 102.32,
-            "sectorIndex": 90.1,
+            "priceIndex": 104.84,
+            "sectorIndex": 94.31,
             "volume": 109756200
           },
           {
             "date": "2026-09-02",
             "price": 224.41,
-            "priceIndex": 105.6,
-            "sectorIndex": 90.31,
+            "priceIndex": 108.2,
+            "sectorIndex": 94.52,
             "volume": 157104700
           },
           {
             "date": "2026-09-03",
             "price": 228.45,
-            "priceIndex": 107.51,
-            "sectorIndex": 90.44,
+            "priceIndex": 110.15,
+            "sectorIndex": 94.67,
             "volume": 134681600
           },
           {
             "date": "2026-09-04",
             "price": 230.36,
-            "priceIndex": 108.4,
-            "sectorIndex": 93.62,
+            "priceIndex": 111.07,
+            "sectorIndex": 97.99,
             "volume": 135352400
           },
           {
             "date": "2026-09-08",
             "price": 225.73,
-            "priceIndex": 106.23,
-            "sectorIndex": 95.16,
+            "priceIndex": 108.84,
+            "sectorIndex": 99.6,
             "volume": 122965600
           },
           {
             "date": "2026-09-09",
             "price": 223.67,
-            "priceIndex": 105.26,
-            "sectorIndex": 95.81,
+            "priceIndex": 107.84,
+            "sectorIndex": 100.28,
             "volume": 82955500
           },
           {
             "date": "2026-09-10",
             "price": 218.36,
-            "priceIndex": 102.76,
-            "sectorIndex": 93.19,
+            "priceIndex": 105.28,
+            "sectorIndex": 97.54,
             "volume": 105768000
           },
           {
             "date": "2026-09-11",
             "price": 218.29,
-            "priceIndex": 102.72,
-            "sectorIndex": 94.92,
+            "priceIndex": 105.25,
+            "sectorIndex": 99.35,
             "volume": 89060100
           },
           {
             "date": "2026-09-14",
             "price": 210.96,
-            "priceIndex": 99.28,
-            "sectorIndex": 89.58,
+            "priceIndex": 101.72,
+            "sectorIndex": 93.76,
             "volume": 132267200
           },
           {
             "date": "2026-09-15",
             "price": 212.17,
-            "priceIndex": 99.84,
-            "sectorIndex": 89.84,
+            "priceIndex": 102.3,
+            "sectorIndex": 94.03,
             "volume": 88059700
           },
           {
             "date": "2026-09-16",
             "price": 213.9,
-            "priceIndex": 100.66,
-            "sectorIndex": 90.42,
+            "priceIndex": 103.13,
+            "sectorIndex": 94.64,
             "volume": 96563600
           },
           {
             "date": "2026-09-17",
             "price": 219.34,
-            "priceIndex": 103.22,
-            "sectorIndex": 93.49,
+            "priceIndex": 105.76,
+            "sectorIndex": 97.85,
             "volume": 94191300
           },
           {
             "date": "2026-09-18",
             "price": 222.27,
-            "priceIndex": 104.6,
-            "sectorIndex": 96.0,
+            "priceIndex": 107.17,
+            "sectorIndex": 100.48,
             "volume": 190287400
           },
           {
             "date": "2026-09-21",
             "price": 227.38,
-            "priceIndex": 107.0,
-            "sectorIndex": 100.73,
+            "priceIndex": 109.63,
+            "sectorIndex": 105.44,
             "volume": 109806100
           },
           {
             "date": "2026-09-22",
             "price": 228.87,
-            "priceIndex": 107.7,
-            "sectorIndex": 103.15,
+            "priceIndex": 110.35,
+            "sectorIndex": 107.97,
             "volume": 95746700
           },
           {
             "date": "2026-09-23",
             "price": 225.51,
-            "priceIndex": 106.12,
-            "sectorIndex": 101.88,
+            "priceIndex": 108.73,
+            "sectorIndex": 106.64,
             "volume": 89547300
           },
           {
             "date": "2026-09-24",
             "price": 224.58,
-            "priceIndex": 105.68,
-            "sectorIndex": 101.95,
+            "priceIndex": 108.28,
+            "sectorIndex": 106.7,
             "volume": 77469900
           },
           {
             "date": "2026-09-25",
             "price": 225.07,
-            "priceIndex": 105.92,
-            "sectorIndex": 103.14,
+            "priceIndex": 108.52,
+            "sectorIndex": 107.95,
             "volume": 89947700
           },
           {
             "date": "2026-09-28",
             "price": 228.86,
-            "priceIndex": 107.7,
-            "sectorIndex": 100.99,
+            "priceIndex": 110.35,
+            "sectorIndex": 105.71,
             "volume": 142344300
           },
           {
             "date": "2026-09-29",
             "price": 227.21,
-            "priceIndex": 106.92,
-            "sectorIndex": 102.19,
+            "priceIndex": 109.55,
+            "sectorIndex": 106.96,
             "volume": 101494900
           },
           {
             "date": "2026-09-30",
             "price": 228.38,
-            "priceIndex": 107.47,
-            "sectorIndex": 102.41,
+            "priceIndex": 110.12,
+            "sectorIndex": 107.19,
             "volume": 121732200
           },
           {
             "date": "2026-10-01",
             "price": 230.86,
-            "priceIndex": 108.64,
-            "sectorIndex": 103.79,
+            "priceIndex": 111.31,
+            "sectorIndex": 108.64,
             "volume": 98591400
           },
           {
             "date": "2026-10-02",
             "price": 233.95,
-            "priceIndex": 110.09,
-            "sectorIndex": 106.06,
+            "priceIndex": 112.8,
+            "sectorIndex": 111.01,
             "volume": 135167800
           },
           {
             "date": "2026-10-05",
             "price": 238.9,
-            "priceIndex": 112.42,
-            "sectorIndex": 106.17,
+            "priceIndex": 115.19,
+            "sectorIndex": 111.12,
             "volume": 127171500
           },
           {
             "date": "2026-10-06",
             "price": 239.24,
-            "priceIndex": 112.58,
-            "sectorIndex": 106.16,
+            "priceIndex": 115.35,
+            "sectorIndex": 111.11,
             "volume": 101701900
           },
           {
             "date": "2026-10-07",
             "price": 237.47,
-            "priceIndex": 111.75,
-            "sectorIndex": 104.96,
+            "priceIndex": 114.5,
+            "sectorIndex": 109.86,
             "volume": 81772400
           },
           {
             "date": "2026-10-08",
             "price": 230.48,
-            "priceIndex": 108.46,
-            "sectorIndex": 101.44,
+            "priceIndex": 111.13,
+            "sectorIndex": 106.18,
             "volume": 118697400
           },
           {
             "date": "2026-10-09",
             "price": 229.28,
-            "priceIndex": 107.9,
-            "sectorIndex": 100.74,
+            "priceIndex": 110.55,
+            "sectorIndex": 105.45,
             "volume": 84645600
           },
           {
             "date": "2026-10-12",
             "price": 226.32,
-            "priceIndex": 106.5,
-            "sectorIndex": 98.12,
+            "priceIndex": 109.12,
+            "sectorIndex": 102.7,
             "volume": 70690300
           },
           {
             "date": "2026-10-13",
             "price": 228.52,
-            "priceIndex": 107.54,
-            "sectorIndex": 97.95,
+            "priceIndex": 110.18,
+            "sectorIndex": 102.53,
             "volume": 84036900
           },
           {
             "date": "2026-10-14",
             "price": 221.3,
-            "priceIndex": 104.14,
-            "sectorIndex": 93.54,
+            "priceIndex": 106.7,
+            "sectorIndex": 97.91,
             "volume": 118730100
           },
           {
             "date": "2026-10-15",
             "price": 217.23,
-            "priceIndex": 102.23,
-            "sectorIndex": 92.7,
+            "priceIndex": 104.74,
+            "sectorIndex": 97.02,
             "volume": 127087900
           },
           {
             "date": "2026-10-16",
             "price": 214.13,
-            "priceIndex": 100.77,
-            "sectorIndex": 88.86,
+            "priceIndex": 103.24,
+            "sectorIndex": 93.0,
             "volume": 121252500
           },
           {
             "date": "2026-10-19",
             "price": 217.09,
-            "priceIndex": 102.16,
-            "sectorIndex": 90.39,
+            "priceIndex": 104.67,
+            "sectorIndex": 94.61,
             "volume": 98684700
           },
           {
             "date": "2026-10-20",
             "price": 216.47,
-            "priceIndex": 101.87,
-            "sectorIndex": 90.05,
+            "priceIndex": 104.37,
+            "sectorIndex": 94.25,
             "volume": 79609100
           },
           {
             "date": "2026-10-21",
             "price": 221.97,
-            "priceIndex": 104.46,
-            "sectorIndex": 91.91,
+            "priceIndex": 107.03,
+            "sectorIndex": 96.2,
             "volume": 87085700
           },
           {
             "date": "2026-10-22",
             "price": 212.21,
-            "priceIndex": 99.86,
-            "sectorIndex": 85.67,
+            "priceIndex": 102.32,
+            "sectorIndex": 89.67,
             "volume": 125407600
           },
           {
             "date": "2026-10-23",
             "price": 210.96,
-            "priceIndex": 99.28,
-            "sectorIndex": 86.12,
+            "priceIndex": 101.72,
+            "sectorIndex": 90.14,
             "volume": 80189800
           },
           {
             "date": "2026-10-26",
             "price": 216.0,
-            "priceIndex": 101.65,
-            "sectorIndex": 88.57,
+            "priceIndex": 104.15,
+            "sectorIndex": 92.71,
             "volume": 90829300
           },
           {
             "date": "2026-10-27",
             "price": 217.94,
-            "priceIndex": 102.56,
-            "sectorIndex": 92.04,
+            "priceIndex": 105.08,
+            "sectorIndex": 96.34,
             "volume": 84799700
           },
           {
             "date": "2026-10-28",
             "price": 215.38,
-            "priceIndex": 101.36,
-            "sectorIndex": 94.0,
+            "priceIndex": 103.85,
+            "sectorIndex": 98.39,
             "volume": 93030200
           },
           {
             "date": "2026-10-29",
             "price": 213.66,
-            "priceIndex": 100.55,
-            "sectorIndex": 92.54,
+            "priceIndex": 103.02,
+            "sectorIndex": 96.86,
             "volume": 77568100
           },
           {
             "date": "2026-10-30",
             "price": 204.64,
-            "priceIndex": 96.3,
-            "sectorIndex": 84.92,
+            "priceIndex": 98.67,
+            "sectorIndex": 88.88,
             "volume": 168386400
           },
           {
             "date": "2026-11-02",
             "price": 202.06,
-            "priceIndex": 95.09,
-            "sectorIndex": 81.7,
+            "priceIndex": 97.43,
+            "sectorIndex": 85.51,
             "volume": 119272200
           },
           {
             "date": "2026-11-03",
             "price": 206.69,
-            "priceIndex": 97.27,
-            "sectorIndex": 83.74,
+            "priceIndex": 99.66,
+            "sectorIndex": 87.65,
             "volume": 91943400
           },
           {
             "date": "2026-11-04",
             "price": 200.13,
-            "priceIndex": 94.18,
-            "sectorIndex": 81.12,
+            "priceIndex": 96.49,
+            "sectorIndex": 84.9,
             "volume": 149033300
           },
           {
             "date": "2026-11-05",
             "price": 181.6,
-            "priceIndex": 85.46,
-            "sectorIndex": 71.26,
+            "priceIndex": 87.56,
+            "sectorIndex": 74.59,
             "volume": 306127800
           },
           {
             "date": "2026-11-06",
             "price": 186.64,
-            "priceIndex": 87.83,
-            "sectorIndex": 73.76,
+            "priceIndex": 89.99,
+            "sectorIndex": 77.21,
             "volume": 180212300
           },
           {
             "date": "2026-11-09",
             "price": 178.67,
-            "priceIndex": 84.08,
-            "sectorIndex": 79.29,
+            "priceIndex": 86.15,
+            "sectorIndex": 82.99,
             "volume": 462719300
           },
           {
             "date": "2026-11-10",
             "price": 168.89,
-            "priceIndex": 79.48,
-            "sectorIndex": 79.2,
+            "priceIndex": 81.43,
+            "sectorIndex": 82.9,
             "volume": 429273200
           },
           {
             "date": "2026-11-11",
             "price": 173.73,
-            "priceIndex": 81.76,
-            "sectorIndex": 83.96,
+            "priceIndex": 83.77,
+            "sectorIndex": 87.88,
             "volume": 339214800
           },
           {
             "date": "2026-11-12",
             "price": 166.19,
-            "priceIndex": 78.21,
-            "sectorIndex": 83.74,
+            "priceIndex": 80.13,
+            "sectorIndex": 87.65,
             "volume": 747707600
           },
           {
             "date": "2026-11-13",
             "price": 162.85,
-            "priceIndex": 76.64,
-            "sectorIndex": 80.66,
+            "priceIndex": 78.52,
+            "sectorIndex": 84.43,
             "volume": 365796600
           },
           {
             "date": "2026-11-16",
             "price": 156.14,
-            "priceIndex": 73.48,
-            "sectorIndex": 76.3,
+            "priceIndex": 75.28,
+            "sectorIndex": 79.86,
             "volume": 333822100
           },
           {
             "date": "2026-11-17",
             "price": 155.46,
-            "priceIndex": 73.16,
-            "sectorIndex": 76.43,
+            "priceIndex": 74.96,
+            "sectorIndex": 80.0,
             "volume": 406985100
           },
           {
             "date": "2026-11-18",
             "price": 150.96,
-            "priceIndex": 71.04,
-            "sectorIndex": 76.64,
+            "priceIndex": 72.79,
+            "sectorIndex": 80.22,
             "volume": 349791400
           },
           {
             "date": "2026-11-19",
             "price": 145.98,
-            "priceIndex": 68.7,
-            "sectorIndex": 74.53,
+            "priceIndex": 70.39,
+            "sectorIndex": 78.01,
             "volume": 322940100
           },
           {
             "date": "2026-11-20",
             "price": 125.53,
-            "priceIndex": 59.07,
-            "sectorIndex": 66.67,
+            "priceIndex": 60.53,
+            "sectorIndex": 69.78,
             "volume": 633418400
           },
           {
             "date": "2026-11-23",
             "price": 165.05,
-            "priceIndex": 77.67,
-            "sectorIndex": 75.76,
+            "priceIndex": 79.58,
+            "sectorIndex": 79.3,
             "volume": 782593300
           },
           {
             "date": "2026-11-24",
             "price": 155.38,
-            "priceIndex": 73.12,
-            "sectorIndex": 69.49,
+            "priceIndex": 74.92,
+            "sectorIndex": 72.74,
             "volume": 386223600
           },
           {
             "date": "2026-11-25",
             "price": 149.3,
-            "priceIndex": 70.26,
-            "sectorIndex": 69.14,
+            "priceIndex": 71.99,
+            "sectorIndex": 72.37,
             "volume": 366571900
           },
           {
             "date": "2026-11-27",
             "price": 150.49,
-            "priceIndex": 70.82,
-            "sectorIndex": 72.44,
+            "priceIndex": 72.56,
+            "sectorIndex": 75.82,
             "volume": 185759600
           },
           {
             "date": "2026-11-30",
             "price": 152.55,
-            "priceIndex": 71.79,
-            "sectorIndex": 74.51,
+            "priceIndex": 73.55,
+            "sectorIndex": 77.99,
             "volume": 282858200
           },
           {
             "date": "2026-12-01",
             "price": 156.67,
-            "priceIndex": 73.73,
-            "sectorIndex": 78.26,
+            "priceIndex": 75.54,
+            "sectorIndex": 81.92,
             "volume": 233019800
           },
           {
             "date": "2026-12-02",
             "price": 151.72,
-            "priceIndex": 71.4,
-            "sectorIndex": 76.27,
+            "priceIndex": 73.15,
+            "sectorIndex": 79.83,
             "volume": 206435700
           },
           {
             "date": "2026-12-03",
             "price": 150.57,
-            "priceIndex": 70.86,
-            "sectorIndex": 79.58,
+            "priceIndex": 72.6,
+            "sectorIndex": 83.3,
             "volume": 265504100
+          },
+          {
+            "date": "2026-12-04",
+            "price": 138.81,
+            "priceIndex": 66.93,
+            "sectorIndex": 77.81,
+            "volume": 341870600
           }
         ],
         "score": 51.5,
@@ -13431,14 +13431,14 @@
           "targetLow": 130.0,
           "targetHigh": 369.0,
           "targetUpside": 72.3,
-          "return5d": -7.0,
-          "return20d": -30.6,
+          "return5d": -7.8,
+          "return20d": -23.6,
           "drawdown3m": -42.0,
           "targetRaises45d": 0,
           "targetCuts45d": 16,
           "analystCount": 58,
           "epsChange30d": 4.9,
-          "epsChange60d": 5.0,
+          "epsChange60d": 4.9,
           "revenueChange30d": 20.0,
           "revenueChange60d": 20.0
         },
@@ -13450,9 +13450,9 @@
             "eps": {
               "current": 2.87956,
               "value30dAgo": 2.74622,
-              "value60dAgo": 2.74222,
+              "value60dAgo": 2.74622,
               "change30d": 4.9,
-              "change60d": 5.0
+              "change60d": 4.9
             },
             "revenue": {
               "current": 130826074070.0,
@@ -13470,9 +13470,9 @@
               "eps": {
                 "current": 2.87956,
                 "value30dAgo": 2.74622,
-                "value60dAgo": 2.74222,
+                "value60dAgo": 2.74622,
                 "change30d": 4.9,
-                "change60d": 5.0
+                "change60d": 4.9
               },
               "revenue": {
                 "current": 130826074070.0,
@@ -13489,12 +13489,12 @@
               "eps": {
                 "current": 3.31593,
                 "value30dAgo": 3.20003,
-                "value60dAgo": 3.1726,
+                "value60dAgo": 3.20003,
                 "change30d": 3.6,
-                "change60d": 4.5
+                "change60d": 3.6
               },
               "revenue": {
-                "current": 147321789360.0,
+                "current": 147877243130.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
@@ -13508,7 +13508,7 @@
               "eps": {
                 "current": 9.65616,
                 "value30dAgo": 9.31242,
-                "value60dAgo": 9.30732,
+                "value60dAgo": 9.31242,
                 "change30d": 3.7,
                 "change60d": 3.7
               },
@@ -13532,7 +13532,7 @@
                 "change60d": 5.9
               },
               "revenue": {
-                "current": 724980056070.0,
+                "current": 727015232490.0,
                 "value30dAgo": null,
                 "value60dAgo": null,
                 "change30d": null,
