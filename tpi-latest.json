@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T01:46:16.569172+00:00",
+  "asOf": "2026-12-06T10:33:37.565438+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -193,16 +193,220 @@
       "value": 76.9
     }
   ],
-  "policyEvents": [],
-  "policyEventErrors": {
-    "tariff": "HTTP Error 503: ",
-    "technology": "HTTP Error 503: ",
-    "geopolitical": "HTTP Error 503: ",
-    "fiscal": "HTTP Error 503: "
-  },
+  "policyEvents": [
+    {
+      "id": "tariff",
+      "name": "关税与贸易",
+      "phase": "escalation",
+      "phaseCounts": {
+        "escalation": 6,
+        "softening": 2,
+        "execution": 0,
+        "monitoring": 0
+      },
+      "items": [
+        {
+          "title": "Trump says U.S. and Canada reached deal to delay 50% U.S. tariffs on Canadian imports - NPR",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSzhrd21rSldqYjJuV1lCdWxVbE8xWVhQM3pKRDltTDJrLWMtM09IUFFOR05LbllKd0VUblUxOTdwdHpTSjFIbktvTG9pVk5nT1JEMzl5RzRLMFhORC0zUDk5Nkx5aWlRUC1jc3dzWHo?oc=5",
+          "source": "NPR",
+          "publishedAt": "2026-08-19T07:00:00+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "Tariffs on Hold as Trump Claims Deal With Canada Is Near - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDQ4MzBmeUdBV0VLNnNTVXFKU3NkUVowYXZxVE5nNTJiYU9YT1dWOWRhdEg3ZG5NelNqSW55clZsb0lXbVdvOFQyVDdodGEzandYQ1BDUGZTbmc1eUU4c3pNUGlMUFc1b2Z1d0xQdGpEVHhzQnhNa1ZUdGNJZFREdVpyZmpkUQ?oc=5",
+          "source": "The New York Times",
+          "publishedAt": "2026-08-18T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "U.S. and Canada fall deeper into a trade war with new tariffs as talks collapse and blame is spread - PBS",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVDN2eGVOR2h1MFk2STNSRVdmUFpZNEJkNFh5OFQ3bXhHMTJvX3FSMFJDMHRYU2tTYWtRblBvVlk0bG91U1NFc1dkNUpraUU4RDlOLU40WlRhQWRHcTMzei10WXFObmxmUFc1UlNyamo4Rm9KLUsxdjBBd3UyNTQ4XzgtLTAweXhhbkVxbVpXdDJVR0NqWXcwRHJZSWEzT3cyV3NvZDBrME5RaHJhcmZGLU02d19LUGZSaGoxRE1KLTNRU1pnTEN30gHMAUFVX3lxTE9EQXNMVUNIbXptQi1QTkFCelkwdXo0aW91bHR1dGlzQWdjRDlZeTVwLTI2eU1qRUxaeUhOQkN2SzMxRThFR2MwUW1VUGV4X1NTaE5ZVEFZMWFZc2xCdmRLTUJNeWJ4aU1CaUUzcl9pLVd3M1VBU0lXN195TDI1UnBHWFBXeWZEWlRMNlE5WVpWREVtWXJmWFFEU2ZEQ1JUeXlsY09vcDkwNGR3b2pHMk5Wa1hlb281cFg2Zkt6VUJNeVRfR3FzOE91QXpWSQ?oc=5",
+          "source": "PBS",
+          "publishedAt": "2026-08-22T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Trump tariffs fallout: Lawsuit seeks $31bn in refunds for US Section 122 duties - Undercurrent News",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbDBwSXYtSDBMaGNCMXNiVm1QU0htVGlHU1FDVi1NVE5zai11TmpKc2hydkt1elpKVjZTOVhLNW56clZEZmNmRWtCb1hFYzdIWWdkOFFfeEZVUml0Vm1EaFllV1ZubjJrcUVuLVE5dkVVSEdG?oc=5",
+          "source": "Undercurrent News",
+          "publishedAt": "2026-08-11T07:00:00+00:00",
+          "phase": "escalation"
+        }
+      ],
+      "poolCategories": [
+        "半导体设备",
+        "半导体材料",
+        "先进封装",
+        "PCB与材料"
+      ],
+      "sourceName": "Google News RSS",
+      "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
+      "updatedAt": "2026-12-06T10:33:35.942237+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
+    },
+    {
+      "id": "technology",
+      "name": "科技与出口管制",
+      "phase": "softening",
+      "phaseCounts": {
+        "escalation": 0,
+        "softening": 1,
+        "execution": 0,
+        "monitoring": 7
+      },
+      "items": [
+        {
+          "title": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnVmbjM0bHZibjk0MmRiS1UyUVluNFk0Y1BOVVlmWXktaWR0bW14UUQyZzdHNkNXRGJhVHVZRTRuSXZ4UE90aVR0ZnlBYkRUZno3Wk1mQ1MtSE1tUkxLdmZDRFdKMzBqYUVDM1JFOGkzVXpMeEQyRXhXMXF2aDhTenp0S18xS1ZTc1Z2ZlVPZFRtOXlfVml4dDVBY2JlRzA?oc=5",
+          "source": "Newsweek",
+          "publishedAt": "2026-12-05T14:17:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Jensen Huang Admits Chinese Smuggling of AI Chips; Trump Says He 'May Withdraw Support' - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VFV4US1CU0xfbG1VdTZkSHZzWXVZMF9OaDJBVmZHeGpwdXdGV0FCNUhVTjJ1emhEbml3NnF2R1NtZGlnVVIzbkNUajVlSmVaQ2NMUTVWU1JvcXF1c2lteTc2ZnpUT0s1OTlLMngwajVXSFVoLUE?oc=5",
+          "source": "BigGo Finance",
+          "publishedAt": "2026-12-05T07:35:00+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "Trump Administration Moves to Close A.I. Chip Loophole Ahead of China Trip - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lsM1hzeXVWNWZKSmUtTlFNWnU5MlV4c2FfeEJPYkR2YjBFaGt6alJJd0JNZGh6ZHZDRDBsSnhXdnhhdWFkYkVPSjdHOXlEcXo3aXQxWmJRY1RQZVhJTWs0c3dGeWk2TzdBUE1PdVRmcTlzZGE0X1BHMnFnN1BCQWRtNW5YWkE?oc=5",
+          "source": "The New York Times",
+          "publishedAt": "2026-11-16T08:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
+          "source": "China Briefing",
+          "publishedAt": "2026-11-26T08:00:00+00:00",
+          "phase": "monitoring"
+        }
+      ],
+      "poolCategories": [
+        "AI算力与服务器",
+        "半导体与设备",
+        "ASIC与网络芯片",
+        "数据存储"
+      ],
+      "sourceName": "Google News RSS",
+      "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
+      "updatedAt": "2026-12-06T10:33:35.924792+00:00",
+      "phaseLabel": "软化/谈判",
+      "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
+    },
+    {
+      "id": "geopolitical",
+      "name": "军事与地缘",
+      "phase": "escalation",
+      "phaseCounts": {
+        "escalation": 5,
+        "softening": 3,
+        "execution": 0,
+        "monitoring": 0
+      },
+      "items": [
+        {
+          "title": "U.S. military strikes Iranian targets in first military action in a month - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3ZaTmR4OEVQWjVMZWRibUo2TGJTRDMtUVl6SmdLblprZlRsOXNPeTNvVmJRX2VUbU5JX3dCeXFfbUtqaExPa2pxZzByOEl4aDNNOThMajlXMnNHdFhFVlViTmIzTVZqMmh4RnVsMkdNTmV5ZGNVUThJYjZBRHpfdmFTY0QzYVpuUDdXUFl4c21VWDhvNWZib3NFbE00QQ?oc=5",
+          "source": "CBS News",
+          "publishedAt": "2026-08-30T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Trump signals shift to economic pressure on Iran over new military strikes - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUp2OWhnVmxOYkpZTTM5TEktOUY1REswc3Roc04zNDNKbDAwQl9ib2JhZ1QtbHY3UHJXc2JjVkNYam5WNVJPR1lNNnlmS3ZkX253WTJtRE9ESG1BdnVSanQxWk9MR2NDeG15dlpzaEZrTm1Rcnowc1RLRmlaSnNPVmJxRHBUU0M1RWlqNTlSYmtDbW1zRzVDZHNkSk5SR1RWMWFmeVVMUHBCNzlJeVZmXzEyeURfd015SmfSAb8BQVVfeXFMUFFkMFhlblVNbUtKdmNacEI5cHVJRjJJbW44VXFoQzkwNXozeEoxZHFIWHZ2aEllSGpEQkYwVXhQV210LUFsMUloaWFZVXlQdmJjcTBOb2JmdzlaWnVyQkcxSUd1eGFtMzRUaW1BaktraDBxcnJGZjNvSjBJSXpaMzJtLTBPcGgyaWE2ZHE1TkhkY19ZRXdqR1Vubk1JbVJJMDZ6d2w1dmwtVVZPb244OGtYeW1pRC1tN2p1b3BiZlU?oc=5",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-08-10T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "U.S. and Iran pause fighting, Trump dismisses concerns of dwindling stockpiles - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SzJtbzRPcjctRkx3Z0x3aGJUdm5zaEtkNExTLXYwczlGNUNxZ2V3VTZ4Wm9BOG1JUHdpM3licHFJVWU3d1RGRlE2bFlMN1NNSEFIQ3pPaS00TmpPcVdrODNaSFlWVDBSWTRqZTRn0gFzQVVfeXFMUDNxZFJCcW1MQVBXb3JrWWxhSFVLTVBOQlhFOVl3Nm9PT2xtLURudDkydFdsaUM5RmZUWUx3S1JpUjNCZkNTLU9EVWw0MWxCRlhvNWpQRGJscFE2bmZnNVRVUUJMOFIwRnJtX25RN2EtcWJMSQ?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-07-27T07:00:00+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "Trump says ceasefire ‘over’ after U.S., Iran trade attacks but that talks can continue - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjNtd1V3TWhyd0hDQzlLOGJQUlhobGw3VTlJYnp0a3Ayak9tdEIzSXFJekhiNXFiRnZjSEZxN1dFczZtUVRWM0REcnRCSDZnVW9aUkFpeDhRUWhlSnM2YTFzRXMzdTlielRWOU96c1BBaDIxSlFFbnVpazF4M01TUGxFY2RzSnVnQ21UV29YOFk4c3VIeDhTZ3JpX1VHcXhEb0ZlQ0x5SF9pYVdobzZ0dmdxQlRNZnc?oc=5",
+          "source": "NBC News",
+          "publishedAt": "2026-07-08T07:00:00+00:00",
+          "phase": "softening"
+        }
+      ],
+      "poolCategories": [
+        "太空与国防",
+        "国防军工",
+        "能源",
+        "能源与核电"
+      ],
+      "sourceName": "Google News RSS",
+      "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
+      "updatedAt": "2026-12-06T10:33:35.944978+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
+    },
+    {
+      "id": "fiscal",
+      "name": "财政、税收与产业补贴",
+      "phase": "escalation",
+      "phaseCounts": {
+        "escalation": 1,
+        "softening": 0,
+        "execution": 0,
+        "monitoring": 7
+      },
+      "items": [
+        {
+          "title": "Why Trump Is Throwing His Weight Behind a Hollywood Tax Credit - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUE41a3lwYTE2RjR3UUYwSGplLXBHdVJLYW5QVFllSWg1OTh0UXZCNE1pcXM2Yl9NSjdONjByYTB4dzRKUFZtUElkbDQ0T3ljR0xERzl0UE9jTFNPaTdrV0xfZDlVVF9uUE9iTzZDMHlqVVlyNkpPZzRLUGplaHJZWTMwMTlDbmVHNFQ2SG5fOUhUNWdPOUlQZWN1djJSY0dm?oc=5",
+          "source": "Time Magazine",
+          "publishedAt": "2026-11-16T08:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Trump Tax Law 2025: What Changed and How It Affects Your Taxes - Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMWNMMWpEVkt4bFBZdUZCNDNUOWg3UndTbnZzOElhN3hxS3B6UXEtUktIb2FLa3daSUxlNGE5QWRpcFlBZ1Nwc3pINERwSEd0cEZsSWpyaUZadnp4cHZRQkVVd0M?oc=5",
+          "source": "Kiplinger",
+          "publishedAt": "2026-11-13T08:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "7 Ways the Big Beautiful Bill Cuts Taxes for the Rich - Center for American Progress",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFpYMW1adDhrWkczcHljNDRKZVBqS1EyMDJsd1NRZk80eFdkeUY0TVhQcGNNWVBxMEk5WXRfTFhNOUwtbm1KS3F4amp4QnpCRkVkbDNaRXpQT0dGSHRGMXF3dzlOY2VWdmVpLWVZWWI0MFh1SHlvSGl4MlZXX3ZYY3lxV0Z5MmkzejVNa29JdDU2OVNYOVpuRXRBYw?oc=5",
+          "source": "Center for American Progress",
+          "publishedAt": "2025-11-20T08:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts - Center on Budget and Policy Priorities",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
+          "source": "Center on Budget and Policy Priorities",
+          "publishedAt": "2026-02-11T08:00:00+00:00",
+          "phase": "monitoring"
+        }
+      ],
+      "poolCategories": [
+        "数据中心基础设施",
+        "电力设备",
+        "能源与核电",
+        "半导体设备"
+      ],
+      "sourceName": "Google News RSS",
+      "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
+      "updatedAt": "2026-12-06T10:33:36.080682+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
+    }
+  ],
+  "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-06T01:46:16.567841+00:00",
+    "asOf": "2026-12-06T10:33:37.563038+00:00",
     "aggregateScore": 68.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -14363,12 +14567,7 @@
       "sourceUrl": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     }
   ],
-  "errors": {
-    "event_tariff": "HTTP Error 503: ",
-    "event_technology": "HTTP Error 503: ",
-    "event_fiscal": "HTTP Error 503: ",
-    "event_geopolitical": "HTTP Error 503: "
-  },
+  "errors": {},
   "method": {
     "weights": "民调25% / 标普20% / 美债15% / MOVE15% / VIX15% / CPI Nowcast10%",
     "marketRefresh": "5分钟缓存，跟随最近交易时点",
