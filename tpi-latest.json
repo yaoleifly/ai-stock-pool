@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T19:23:28.017984+00:00",
+  "asOf": "2026-12-06T01:46:16.569172+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -36,8 +36,8 @@
       "direction": "收益率上升增加压力",
       "interpretation": "融资成本越高，财政与市场承受力越弱。",
       "updatedAt": "2026-12-04T19:59:54+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -52,8 +52,8 @@
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
       "updatedAt": "2026-12-04T21:17:15+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/"
@@ -68,8 +68,8 @@
       "direction": "下跌增加压力",
       "interpretation": "股市回撤会强化政策反馈；上涨则释放压力。",
       "updatedAt": "2026-12-04T21:45:25+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -84,8 +84,8 @@
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
       "updatedAt": "2026-12-04T21:15:01+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -193,221 +193,17 @@
       "value": 76.9
     }
   ],
-  "policyEvents": [
-    {
-      "id": "tariff",
-      "name": "关税与贸易",
-      "phase": "escalation",
-      "phaseCounts": {
-        "escalation": 6,
-        "softening": 2,
-        "execution": 0,
-        "monitoring": 0
-      },
-      "items": [
-        {
-          "title": "Trump says U.S. and Canada reached deal to delay 50% U.S. tariffs on Canadian imports - NPR",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSzhrd21rSldqYjJuV1lCdWxVbE8xWVhQM3pKRDltTDJrLWMtM09IUFFOR05LbllKd0VUblUxOTdwdHpTSjFIbktvTG9pVk5nT1JEMzl5RzRLMFhORC0zUDk5Nkx5aWlRUC1jc3dzWHo?oc=5",
-          "source": "NPR",
-          "publishedAt": "2026-08-19T07:00:00+00:00",
-          "phase": "softening"
-        },
-        {
-          "title": "Tariffs on Hold as Trump Claims Deal With Canada Is Near - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDQ4MzBmeUdBV0VLNnNTVXFKU3NkUVowYXZxVE5nNTJiYU9YT1dWOWRhdEg3ZG5NelNqSW55clZsb0lXbVdvOFQyVDdodGEzandYQ1BDUGZTbmc1eUU4c3pNUGlMUFc1b2Z1d0xQdGpEVHhzQnhNa1ZUdGNJZFREdVpyZmpkUQ?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-08-18T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "U.S. and Canada fall deeper into a trade war with new tariffs as talks collapse and blame is spread - PBS",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVDN2eGVOR2h1MFk2STNSRVdmUFpZNEJkNFh5OFQ3bXhHMTJvX3FSMFJDMHRYU2tTYWtRblBvVlk0bG91U1NFc1dkNUpraUU4RDlOLU40WlRhQWRHcTMzei10WXFObmxmUFc1UlNyamo4Rm9KLUsxdjBBd3UyNTQ4XzgtLTAweXhhbkVxbVpXdDJVR0NqWXcwRHJZSWEzT3cyV3NvZDBrME5RaHJhcmZGLU02d19LUGZSaGoxRE1KLTNRU1pnTEN30gHMAUFVX3lxTE9EQXNMVUNIbXptQi1QTkFCelkwdXo0aW91bHR1dGlzQWdjRDlZeTVwLTI2eU1qRUxaeUhOQkN2SzMxRThFR2MwUW1VUGV4X1NTaE5ZVEFZMWFZc2xCdmRLTUJNeWJ4aU1CaUUzcl9pLVd3M1VBU0lXN195TDI1UnBHWFBXeWZEWlRMNlE5WVpWREVtWXJmWFFEU2ZEQ1JUeXlsY09vcDkwNGR3b2pHMk5Wa1hlb281cFg2Zkt6VUJNeVRfR3FzOE91QXpWSQ?oc=5",
-          "source": "PBS",
-          "publishedAt": "2026-08-22T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "Trump tariffs fallout: Lawsuit seeks $31bn in refunds for US Section 122 duties - Undercurrent News",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbDBwSXYtSDBMaGNCMXNiVm1QU0htVGlHU1FDVi1NVE5zai11TmpKc2hydkt1elpKVjZTOVhLNW56clZEZmNmRWtCb1hFYzdIWWdkOFFfeEZVUml0Vm1EaFllV1ZubjJrcUVuLVE5dkVVSEdG?oc=5",
-          "source": "Undercurrent News",
-          "publishedAt": "2026-08-11T07:00:00+00:00",
-          "phase": "escalation"
-        }
-      ],
-      "poolCategories": [
-        "半导体设备",
-        "半导体材料",
-        "先进封装",
-        "PCB与材料"
-      ],
-      "sourceName": "Google News RSS",
-      "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T19:23:27.032079+00:00",
-      "phaseLabel": "强硬升级",
-      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
-    },
-    {
-      "id": "technology",
-      "name": "科技与出口管制",
-      "phase": "softening",
-      "phaseCounts": {
-        "escalation": 0,
-        "softening": 2,
-        "execution": 0,
-        "monitoring": 6
-      },
-      "items": [
-        {
-          "title": "Jensen Huang Admits Chinese Smuggling of AI Chips; Trump Says He 'May Withdraw Support' - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VFV4US1CU0xfbG1VdTZkSHZzWXVZMF9OaDJBVmZHeGpwdXdGV0FCNUhVTjJ1emhEbml3NnF2R1NtZGlnVVIzbkNUajVlSmVaQ2NMUTVWU1JvcXF1c2lteTc2ZnpUT0s1OTlLMngwajVXSFVoLUE?oc=5",
-          "source": "BigGo Finance",
-          "publishedAt": "2026-12-05T07:35:00+00:00",
-          "phase": "softening"
-        },
-        {
-          "title": "Trump Administration Moves to Close A.I. Chip Loophole Ahead of China Trip - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lsM1hzeXVWNWZKSmUtTlFNWnU5MlV4c2FfeEJPYkR2YjBFaGt6alJJd0JNZGh6ZHZDRDBsSnhXdnhhdWFkYkVPSjdHOXlEcXo3aXQxWmJRY1RQZVhJTWs0c3dGeWk2TzdBUE1PdVRmcTlzZGE0X1BHMnFnN1BCQWRtNW5YWkE?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-11-16T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
-          "source": "China Briefing",
-          "publishedAt": "2026-11-26T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "The BR International Trade Report: November 2026 - Blank Rome LLP",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVdVSFduOHNDeWdxVmhPRUs2ZUF4alV2aVhiSG1tSnNRa1dWcXZnMEYtMnBxMm9hUF9KTmhlRWc4UGs3QVdqMGxKd1poZmVIYTFpTVUzTUdqZHJlbVhrSkRmU3VweWJkVDRHQ05QekJEZ09BMWdXR1N3YUxJTE1ET21HZzFEaG5kaU55UzVNNHQ2eG01?oc=5",
-          "source": "Blank Rome LLP",
-          "publishedAt": "2026-11-09T08:00:00+00:00",
-          "phase": "monitoring"
-        }
-      ],
-      "poolCategories": [
-        "AI算力与服务器",
-        "半导体与设备",
-        "ASIC与网络芯片",
-        "数据存储"
-      ],
-      "sourceName": "Google News RSS",
-      "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T19:23:26.891647+00:00",
-      "phaseLabel": "软化/谈判",
-      "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
-    },
-    {
-      "id": "geopolitical",
-      "name": "军事与地缘",
-      "phase": "escalation",
-      "phaseCounts": {
-        "escalation": 5,
-        "softening": 3,
-        "execution": 0,
-        "monitoring": 0
-      },
-      "items": [
-        {
-          "title": "U.S. military strikes Iranian targets in first military action in a month - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3ZaTmR4OEVQWjVMZWRibUo2TGJTRDMtUVl6SmdLblprZlRsOXNPeTNvVmJRX2VUbU5JX3dCeXFfbUtqaExPa2pxZzByOEl4aDNNOThMajlXMnNHdFhFVlViTmIzTVZqMmh4RnVsMkdNTmV5ZGNVUThJYjZBRHpfdmFTY0QzYVpuUDdXUFl4c21VWDhvNWZib3NFbE00QQ?oc=5",
-          "source": "CBS News",
-          "publishedAt": "2026-08-30T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "Trump signals shift to economic pressure on Iran over new military strikes - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUp2OWhnVmxOYkpZTTM5TEktOUY1REswc3Roc04zNDNKbDAwQl9ib2JhZ1QtbHY3UHJXc2JjVkNYam5WNVJPR1lNNnlmS3ZkX253WTJtRE9ESG1BdnVSanQxWk9MR2NDeG15dlpzaEZrTm1Rcnowc1RLRmlaSnNPVmJxRHBUU0M1RWlqNTlSYmtDbW1zRzVDZHNkSk5SR1RWMWFmeVVMUHBCNzlJeVZmXzEyeURfd015SmfSAb8BQVVfeXFMUFFkMFhlblVNbUtKdmNacEI5cHVJRjJJbW44VXFoQzkwNXozeEoxZHFIWHZ2aEllSGpEQkYwVXhQV210LUFsMUloaWFZVXlQdmJjcTBOb2JmdzlaWnVyQkcxSUd1eGFtMzRUaW1BaktraDBxcnJGZjNvSjBJSXpaMzJtLTBPcGgyaWE2ZHE1TkhkY19ZRXdqR1Vubk1JbVJJMDZ6d2w1dmwtVVZPb244OGtYeW1pRC1tN2p1b3BiZlU?oc=5",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-08-10T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "U.S. and Iran pause fighting, Trump dismisses concerns of dwindling stockpiles - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SzJtbzRPcjctRkx3Z0x3aGJUdm5zaEtkNExTLXYwczlGNUNxZ2V3VTZ4Wm9BOG1JUHdpM3licHFJVWU3d1RGRlE2bFlMN1NNSEFIQ3pPaS00TmpPcVdrODNaSFlWVDBSWTRqZTRn0gFzQVVfeXFMUDNxZFJCcW1MQVBXb3JrWWxhSFVLTVBOQlhFOVl3Nm9PT2xtLURudDkydFdsaUM5RmZUWUx3S1JpUjNCZkNTLU9EVWw0MWxCRlhvNWpQRGJscFE2bmZnNVRVUUJMOFIwRnJtX25RN2EtcWJMSQ?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-07-27T07:00:00+00:00",
-          "phase": "softening"
-        },
-        {
-          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
-          "source": "BBC",
-          "publishedAt": "2026-07-08T07:00:00+00:00",
-          "phase": "escalation"
-        }
-      ],
-      "poolCategories": [
-        "太空与国防",
-        "国防军工",
-        "能源",
-        "能源与核电"
-      ],
-      "sourceName": "Google News RSS",
-      "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T19:23:26.976336+00:00",
-      "phaseLabel": "强硬升级",
-      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
-    },
-    {
-      "id": "fiscal",
-      "name": "财政、税收与产业补贴",
-      "phase": "escalation",
-      "phaseCounts": {
-        "escalation": 1,
-        "softening": 0,
-        "execution": 0,
-        "monitoring": 7
-      },
-      "items": [
-        {
-          "title": "Why Trump Is Throwing His Weight Behind a Hollywood Tax Credit - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUE41a3lwYTE2RjR3UUYwSGplLXBHdVJLYW5QVFllSWg1OTh0UXZCNE1pcXM2Yl9NSjdONjByYTB4dzRKUFZtUElkbDQ0T3ljR0xERzl0UE9jTFNPaTdrV0xfZDlVVF9uUE9iTzZDMHlqVVlyNkpPZzRLUGplaHJZWTMwMTlDbmVHNFQ2SG5fOUhUNWdPOUlQZWN1djJSY0dm?oc=5",
-          "source": "Time Magazine",
-          "publishedAt": "2026-11-16T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Trump Tax Law 2025: What Changed and How It Affects Your Taxes - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMWNMMWpEVkt4bFBZdUZCNDNUOWg3UndTbnZzOElhN3hxS3B6UXEtUktIb2FLa3daSUxlNGE5QWRpcFlBZ1Nwc3pINERwSEd0cEZsSWpyaUZadnp4cHZRQkVVd0M?oc=5",
-          "source": "Kiplinger",
-          "publishedAt": "2026-11-13T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "7 Ways the Big Beautiful Bill Cuts Taxes for the Rich - Center for American Progress",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFpYMW1adDhrWkczcHljNDRKZVBqS1EyMDJsd1NRZk80eFdkeUY0TVhQcGNNWVBxMEk5WXRfTFhNOUwtbm1KS3F4amp4QnpCRkVkbDNaRXpQT0dGSHRGMXF3dzlOY2VWdmVpLWVZWWI0MFh1SHlvSGl4MlZXX3ZYY3lxV0Z5MmkzejVNa29JdDU2OVNYOVpuRXRBYw?oc=5",
-          "source": "Center for American Progress",
-          "publishedAt": "2025-11-20T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts - Center on Budget and Policy Priorities",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
-          "source": "Center on Budget and Policy Priorities",
-          "publishedAt": "2026-02-11T08:00:00+00:00",
-          "phase": "monitoring"
-        }
-      ],
-      "poolCategories": [
-        "数据中心基础设施",
-        "电力设备",
-        "能源与核电",
-        "半导体设备"
-      ],
-      "sourceName": "Google News RSS",
-      "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-05T19:23:27.056162+00:00",
-      "phaseLabel": "强硬升级",
-      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
-    }
-  ],
-  "policyEventErrors": {},
+  "policyEvents": [],
+  "policyEventErrors": {
+    "tariff": "HTTP Error 503: ",
+    "technology": "HTTP Error 503: ",
+    "geopolitical": "HTTP Error 503: ",
+    "fiscal": "HTTP Error 503: "
+  },
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-05T19:23:28.016761+00:00",
-    "aggregateScore": 69.1,
+    "asOf": "2026-12-06T01:46:16.567841+00:00",
+    "aggregateScore": 68.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
     "coverage": {
@@ -415,2400 +211,6 @@
       "requested": 6
     },
     "rows": [
-      {
-        "ticker": "AMD",
-        "company": "AMD",
-        "currentPrice": 451.14,
-        "updatedAt": "2026-12-04T21:00:01+00:00",
-        "sourceName": "Yahoo Finance Analysis + Market Data",
-        "sourceUrl": "https://finance.yahoo.com/quote/AMD/analysis/",
-        "earningsCalendar": {
-          "lastCallDate": "2026-11-03T22:00:00+00:00",
-          "nextCallDate": null,
-          "nextReportDate": "2027-02-02T21:00:00+00:00",
-          "nextDateEstimated": true
-        },
-        "earningsWindow": {
-          "status": "complete",
-          "eventDate": "2026-11-03",
-          "benchmark": "SOXX",
-          "day1": {
-            "stock": 1.0,
-            "sector": -3.1,
-            "excess": 4.1
-          },
-          "day5": {
-            "stock": 6.5,
-            "sector": -5.4,
-            "excess": 11.9
-          },
-          "day20": {
-            "stock": -5.4,
-            "sector": -8.9,
-            "excess": 3.5
-          },
-          "reactionVolumeRatio": 2.38,
-          "classification": "relative_strength",
-          "label": "财报后相对强势",
-          "explanation": "财报后跑赢SOXX，机构乐观仍有价格确认。"
-        },
-        "downgradeLag": {
-          "status": "cut_after_price",
-          "peakDate": "2026-10-06",
-          "breakDate": "2026-10-16",
-          "firstCutDate": "2026-11-04",
-          "lagDays": 19,
-          "label": "股价先跌，目标价晚19天才下调"
-        },
-        "targetEvents": [
-          {
-            "date": "2026-07-13T18:02:21+00:00",
-            "epoch": 1783965741,
-            "firm": "TD Cowen",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 675.0,
-            "priorTarget": 600.0
-          },
-          {
-            "date": "2026-07-14T11:15:24+00:00",
-            "epoch": 1784027724,
-            "firm": "Keybanc",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 725.0,
-            "priorTarget": 530.0
-          },
-          {
-            "date": "2026-07-14T13:51:46+00:00",
-            "epoch": 1784037106,
-            "firm": "B of A Securities",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 620.0,
-            "priorTarget": 550.0
-          },
-          {
-            "date": "2026-07-23T14:31:37+00:00",
-            "epoch": 1784817097,
-            "firm": "Benchmark",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 685.0,
-            "priorTarget": 485.0
-          },
-          {
-            "date": "2026-07-24T12:19:42+00:00",
-            "epoch": 1784895582,
-            "firm": "Rosenblatt",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 665.0,
-            "priorTarget": 665.0
-          },
-          {
-            "date": "2026-07-24T12:29:42+00:00",
-            "epoch": 1784896182,
-            "firm": "Cantor Fitzgerald",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 700.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-07-24T13:59:33+00:00",
-            "epoch": 1784901573,
-            "firm": "RBC Capital",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Sector Perform",
-            "fromGrade": "Sector Perform",
-            "currentTarget": 540.0,
-            "priorTarget": 540.0
-          },
-          {
-            "date": "2026-07-24T17:45:22+00:00",
-            "epoch": 1784915122,
-            "firm": "Roth Capital",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 650.0,
-            "priorTarget": 500.0
-          },
-          {
-            "date": "2026-07-25T00:53:19+00:00",
-            "epoch": 1784940799,
-            "firm": "Jefferies",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 640.0,
-            "priorTarget": 515.0
-          },
-          {
-            "date": "2026-07-25T01:20:12+00:00",
-            "epoch": 1784942412,
-            "firm": "UBS",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 730.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-07-27T13:05:20+00:00",
-            "epoch": 1785157520,
-            "firm": "Wedbush",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 600.0,
-            "priorTarget": 450.0
-          },
-          {
-            "date": "2026-07-27T17:52:28+00:00",
-            "epoch": 1785174748,
-            "firm": "Mizuho",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 625.0,
-            "priorTarget": 615.0
-          },
-          {
-            "date": "2026-07-30T18:27:09+00:00",
-            "epoch": 1785436029,
-            "firm": "Susquehanna",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Positive",
-            "fromGrade": "Positive",
-            "currentTarget": 500.0,
-            "priorTarget": 450.0
-          },
-          {
-            "date": "2026-08-05T10:45:57+00:00",
-            "epoch": 1785926757,
-            "firm": "Northland Capital Markets",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Market Perform",
-            "fromGrade": "Market Perform",
-            "currentTarget": 0.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-08-05T11:41:34+00:00",
-            "epoch": 1785930094,
-            "firm": "Keybanc",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 725.0,
-            "priorTarget": 725.0
-          },
-          {
-            "date": "2026-08-05T11:47:22+00:00",
-            "epoch": 1785930442,
-            "firm": "Barclays",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 665.0,
-            "priorTarget": 665.0
-          },
-          {
-            "date": "2026-08-05T12:01:54+00:00",
-            "epoch": 1785931314,
-            "firm": "Evercore ISI Group",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 579.0,
-            "priorTarget": 579.0
-          },
-          {
-            "date": "2026-08-05T13:10:48+00:00",
-            "epoch": 1785935448,
-            "firm": "Cantor Fitzgerald",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 700.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-08-05T13:35:30+00:00",
-            "epoch": 1785936930,
-            "firm": "Wedbush",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 600.0,
-            "priorTarget": 600.0
-          },
-          {
-            "date": "2026-08-05T15:31:07+00:00",
-            "epoch": 1785943867,
-            "firm": "RBC Capital",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Sector Perform",
-            "fromGrade": "Sector Perform",
-            "currentTarget": 540.0,
-            "priorTarget": 540.0
-          },
-          {
-            "date": "2026-08-05T15:40:00+00:00",
-            "epoch": 1785944400,
-            "firm": "Wells Fargo",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 700.0,
-            "priorTarget": 615.0
-          },
-          {
-            "date": "2026-08-05T17:56:30+00:00",
-            "epoch": 1785952590,
-            "firm": "Truist Securities",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 594.0,
-            "priorTarget": 478.0
-          },
-          {
-            "date": "2026-08-05T18:05:21+00:00",
-            "epoch": 1785953121,
-            "firm": "JP Morgan",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 550.0,
-            "priorTarget": 385.0
-          },
-          {
-            "date": "2026-08-05T18:34:18+00:00",
-            "epoch": 1785954858,
-            "firm": "Morgan Stanley",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Equal-Weight",
-            "fromGrade": "Equal-Weight",
-            "currentTarget": 465.0,
-            "priorTarget": 410.0
-          },
-          {
-            "date": "2026-08-05T22:07:57+00:00",
-            "epoch": 1785967677,
-            "firm": "DA Davidson",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 550.0,
-            "priorTarget": 425.0
-          },
-          {
-            "date": "2026-08-06T11:50:17+00:00",
-            "epoch": 1786017017,
-            "firm": "Rosenblatt",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 700.0,
-            "priorTarget": 665.0
-          },
-          {
-            "date": "2026-08-06T16:15:05+00:00",
-            "epoch": 1786032905,
-            "firm": "Argus Research",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 625.0,
-            "priorTarget": 450.0
-          },
-          {
-            "date": "2026-08-21T09:52:16+00:00",
-            "epoch": 1787305936,
-            "firm": "BMO Capital",
-            "type": "rating_change",
-            "label": "评级调整",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 550.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-08-25T09:53:23+00:00",
-            "epoch": 1787651603,
-            "firm": "Raymond James",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Strong Buy",
-            "fromGrade": "Outperform",
-            "currentTarget": 641.0,
-            "priorTarget": 565.0
-          },
-          {
-            "date": "2026-09-10T14:10:53+00:00",
-            "epoch": 1789049453,
-            "firm": "Piper Sandler",
-            "type": "rating_change",
-            "label": "评级调整",
-            "toGrade": "Overweight",
-            "fromGrade": "",
-            "currentTarget": 600.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-09-25T11:40:30+00:00",
-            "epoch": 1790336430,
-            "firm": "B of A Securities",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 720.0,
-            "priorTarget": 620.0
-          },
-          {
-            "date": "2026-09-29T12:16:19+00:00",
-            "epoch": 1790684179,
-            "firm": "Rosenblatt",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 700.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-09-29T13:37:31+00:00",
-            "epoch": 1790689051,
-            "firm": "StoneX",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 685.0,
-            "priorTarget": 685.0
-          },
-          {
-            "date": "2026-10-05T11:05:28+00:00",
-            "epoch": 1791198328,
-            "firm": "Stifel",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 700.0,
-            "priorTarget": 635.0
-          },
-          {
-            "date": "2026-10-06T12:51:20+00:00",
-            "epoch": 1791291080,
-            "firm": "Mizuho",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 705.0,
-            "priorTarget": 580.0
-          },
-          {
-            "date": "2026-10-06T18:00:15+00:00",
-            "epoch": 1791309615,
-            "firm": "Citigroup",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 800.0,
-            "priorTarget": 575.0
-          },
-          {
-            "date": "2026-10-20T12:36:25+00:00",
-            "epoch": 1792499785,
-            "firm": "Wedbush",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 600.0,
-            "priorTarget": 600.0
-          },
-          {
-            "date": "2026-10-21T12:41:06+00:00",
-            "epoch": 1792586466,
-            "firm": "Susquehanna",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Positive",
-            "fromGrade": "Positive",
-            "currentTarget": 620.0,
-            "priorTarget": 550.0
-          },
-          {
-            "date": "2026-10-28T12:19:01+00:00",
-            "epoch": 1793189941,
-            "firm": "Susquehanna",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Positive",
-            "fromGrade": "Positive",
-            "currentTarget": 650.0,
-            "priorTarget": 620.0
-          },
-          {
-            "date": "2026-11-02T17:26:20+00:00",
-            "epoch": 1793640380,
-            "firm": "Morgan Stanley",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Equal-Weight",
-            "fromGrade": "Equal-Weight",
-            "currentTarget": 510.0,
-            "priorTarget": 465.0
-          },
-          {
-            "date": "2026-11-04T11:28:13+00:00",
-            "epoch": 1793791693,
-            "firm": "B of A Securities",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 650.0,
-            "priorTarget": 720.0
-          },
-          {
-            "date": "2026-11-04T11:51:08+00:00",
-            "epoch": 1793793068,
-            "firm": "Stifel",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 725.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-11-04T11:58:28+00:00",
-            "epoch": 1793793508,
-            "firm": "Cantor Fitzgerald",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 700.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-11-04T12:26:36+00:00",
-            "epoch": 1793795196,
-            "firm": "Mizuho",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 610.0,
-            "priorTarget": 705.0
-          },
-          {
-            "date": "2026-11-04T12:41:56+00:00",
-            "epoch": 1793796116,
-            "firm": "Rosenblatt",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 700.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-11-04T13:19:08+00:00",
-            "epoch": 1793798348,
-            "firm": "Keybanc",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 725.0,
-            "priorTarget": 725.0
-          },
-          {
-            "date": "2026-11-04T13:28:59+00:00",
-            "epoch": 1793798939,
-            "firm": "DA Davidson",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 600.0,
-            "priorTarget": 550.0
-          },
-          {
-            "date": "2026-11-04T14:18:38+00:00",
-            "epoch": 1793801918,
-            "firm": "StoneX",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 685.0,
-            "priorTarget": 685.0
-          },
-          {
-            "date": "2026-11-04T14:33:59+00:00",
-            "epoch": 1793802839,
-            "firm": "Wedbush",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Outperform",
-            "fromGrade": "Outperform",
-            "currentTarget": 600.0,
-            "priorTarget": 600.0
-          },
-          {
-            "date": "2026-11-04T15:44:26+00:00",
-            "epoch": 1793807066,
-            "firm": "Truist Securities",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 605.0,
-            "priorTarget": 594.0
-          },
-          {
-            "date": "2026-11-04T16:02:01+00:00",
-            "epoch": 1793808121,
-            "firm": "RBC Capital",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Sector Perform",
-            "fromGrade": "Sector Perform",
-            "currentTarget": 540.0,
-            "priorTarget": 540.0
-          },
-          {
-            "date": "2026-11-04T16:44:49+00:00",
-            "epoch": 1793810689,
-            "firm": "Wells Fargo",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 650.0,
-            "priorTarget": 700.0
-          },
-          {
-            "date": "2026-11-04T17:06:25+00:00",
-            "epoch": 1793811985,
-            "firm": "Piper Sandler",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Overweight",
-            "fromGrade": "Overweight",
-            "currentTarget": 650.0,
-            "priorTarget": 600.0
-          },
-          {
-            "date": "2026-11-04T17:29:57+00:00",
-            "epoch": 1793813397,
-            "firm": "Morgan Stanley",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Equal-Weight",
-            "fromGrade": "Equal-Weight",
-            "currentTarget": 550.0,
-            "priorTarget": 510.0
-          },
-          {
-            "date": "2026-11-04T19:22:37+00:00",
-            "epoch": 1793820157,
-            "firm": "JP Morgan",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 575.0,
-            "priorTarget": 550.0
-          },
-          {
-            "date": "2026-11-04T22:46:32+00:00",
-            "epoch": 1793832392,
-            "firm": "UBS",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 700.0,
-            "priorTarget": 730.0
-          },
-          {
-            "date": "2026-11-09T10:17:51+00:00",
-            "epoch": 1794219471,
-            "firm": "Oppenheimer",
-            "type": "rating_change",
-            "label": "评级调整",
-            "toGrade": "Outperform",
-            "fromGrade": "Perform",
-            "currentTarget": 600.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-11-12T12:24:23+00:00",
-            "epoch": 1794486263,
-            "firm": "William Blair",
-            "type": "rating_change",
-            "label": "评级调整",
-            "toGrade": "Outperform",
-            "fromGrade": "Market Perform",
-            "currentTarget": 0.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-11-12T14:52:04+00:00",
-            "epoch": 1794495124,
-            "firm": "RBC Capital",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Sector Perform",
-            "fromGrade": "Sector Perform",
-            "currentTarget": 540.0,
-            "priorTarget": 540.0
-          },
-          {
-            "date": "2026-11-12T17:41:04+00:00",
-            "epoch": 1794505264,
-            "firm": "B of A Securities",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 700.0,
-            "priorTarget": 650.0
-          }
-        ],
-        "priceTimeline": [
-          {
-            "date": "2026-07-16",
-            "price": 500.94,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 27093700
-          },
-          {
-            "date": "2026-07-17",
-            "price": 495.76,
-            "priceIndex": 98.97,
-            "sectorIndex": 98.36,
-            "volume": 32115900
-          },
-          {
-            "date": "2026-07-20",
-            "price": 503.57,
-            "priceIndex": 100.53,
-            "sectorIndex": 98.8,
-            "volume": 23440700
-          },
-          {
-            "date": "2026-07-21",
-            "price": 544.43,
-            "priceIndex": 108.68,
-            "sectorIndex": 104.18,
-            "volume": 29045100
-          },
-          {
-            "date": "2026-07-22",
-            "price": 552.33,
-            "priceIndex": 110.26,
-            "sectorIndex": 104.72,
-            "volume": 24776700
-          },
-          {
-            "date": "2026-07-23",
-            "price": 539.69,
-            "priceIndex": 107.74,
-            "sectorIndex": 103.91,
-            "volume": 27155100
-          },
-          {
-            "date": "2026-07-24",
-            "price": 521.95,
-            "priceIndex": 104.19,
-            "sectorIndex": 99.34,
-            "volume": 27200700
-          },
-          {
-            "date": "2026-07-27",
-            "price": 494.95,
-            "priceIndex": 98.8,
-            "sectorIndex": 97.31,
-            "volume": 31800300
-          },
-          {
-            "date": "2026-07-28",
-            "price": 454.62,
-            "priceIndex": 90.75,
-            "sectorIndex": 92.64,
-            "volume": 36315500
-          },
-          {
-            "date": "2026-07-29",
-            "price": 429.56,
-            "priceIndex": 85.75,
-            "sectorIndex": 87.65,
-            "volume": 32304900
-          },
-          {
-            "date": "2026-07-30",
-            "price": 485.39,
-            "priceIndex": 96.9,
-            "sectorIndex": 95.1,
-            "volume": 36936600
-          },
-          {
-            "date": "2026-07-31",
-            "price": 476.15,
-            "priceIndex": 95.05,
-            "sectorIndex": 95.17,
-            "volume": 26615700
-          },
-          {
-            "date": "2026-08-03",
-            "price": 484.64,
-            "priceIndex": 96.75,
-            "sectorIndex": 95.7,
-            "volume": 24422300
-          },
-          {
-            "date": "2026-08-04",
-            "price": 518.58,
-            "priceIndex": 103.52,
-            "sectorIndex": 102.21,
-            "volume": 48463600
-          },
-          {
-            "date": "2026-08-05",
-            "price": 482.05,
-            "priceIndex": 96.23,
-            "sectorIndex": 100.04,
-            "volume": 49615800
-          },
-          {
-            "date": "2026-08-06",
-            "price": 489.28,
-            "priceIndex": 97.67,
-            "sectorIndex": 100.38,
-            "volume": 24675300
-          },
-          {
-            "date": "2026-08-07",
-            "price": 483.36,
-            "priceIndex": 96.49,
-            "sectorIndex": 102.41,
-            "volume": 26618800
-          },
-          {
-            "date": "2026-08-10",
-            "price": 469.56,
-            "priceIndex": 93.74,
-            "sectorIndex": 99.79,
-            "volume": 19656600
-          },
-          {
-            "date": "2026-08-11",
-            "price": 474.32,
-            "priceIndex": 94.69,
-            "sectorIndex": 100.7,
-            "volume": 18052500
-          },
-          {
-            "date": "2026-08-12",
-            "price": 482.93,
-            "priceIndex": 96.4,
-            "sectorIndex": 103.04,
-            "volume": 18628300
-          },
-          {
-            "date": "2026-08-13",
-            "price": 483.01,
-            "priceIndex": 96.42,
-            "sectorIndex": 103.82,
-            "volume": 18764900
-          },
-          {
-            "date": "2026-08-14",
-            "price": 514.39,
-            "priceIndex": 102.68,
-            "sectorIndex": 103.75,
-            "volume": 25570300
-          },
-          {
-            "date": "2026-08-17",
-            "price": 506.0,
-            "priceIndex": 101.01,
-            "sectorIndex": 105.39,
-            "volume": 20057600
-          },
-          {
-            "date": "2026-08-18",
-            "price": 484.39,
-            "priceIndex": 96.7,
-            "sectorIndex": 100.17,
-            "volume": 23721500
-          },
-          {
-            "date": "2026-08-19",
-            "price": 466.42,
-            "priceIndex": 93.11,
-            "sectorIndex": 97.96,
-            "volume": 19208400
-          },
-          {
-            "date": "2026-08-20",
-            "price": 469.46,
-            "priceIndex": 93.72,
-            "sectorIndex": 98.46,
-            "volume": 15178900
-          },
-          {
-            "date": "2026-08-21",
-            "price": 473.25,
-            "priceIndex": 94.47,
-            "sectorIndex": 98.03,
-            "volume": 14343900
-          },
-          {
-            "date": "2026-08-24",
-            "price": 456.75,
-            "priceIndex": 91.18,
-            "sectorIndex": 95.42,
-            "volume": 16602200
-          },
-          {
-            "date": "2026-08-25",
-            "price": 479.18,
-            "priceIndex": 95.66,
-            "sectorIndex": 96.9,
-            "volume": 19001400
-          },
-          {
-            "date": "2026-08-26",
-            "price": 480.93,
-            "priceIndex": 96.01,
-            "sectorIndex": 97.15,
-            "volume": 14348100
-          },
-          {
-            "date": "2026-08-27",
-            "price": 476.67,
-            "priceIndex": 95.16,
-            "sectorIndex": 99.04,
-            "volume": 16441800
-          },
-          {
-            "date": "2026-08-28",
-            "price": 465.58,
-            "priceIndex": 92.94,
-            "sectorIndex": 95.88,
-            "volume": 15373900
-          },
-          {
-            "date": "2026-08-31",
-            "price": 470.72,
-            "priceIndex": 93.97,
-            "sectorIndex": 96.33,
-            "volume": 12463000
-          },
-          {
-            "date": "2026-09-01",
-            "price": 459.61,
-            "priceIndex": 91.75,
-            "sectorIndex": 94.31,
-            "volume": 16212800
-          },
-          {
-            "date": "2026-09-02",
-            "price": 457.06,
-            "priceIndex": 91.24,
-            "sectorIndex": 94.52,
-            "volume": 11938800
-          },
-          {
-            "date": "2026-09-03",
-            "price": 456.16,
-            "priceIndex": 91.06,
-            "sectorIndex": 94.67,
-            "volume": 14868100
-          },
-          {
-            "date": "2026-09-04",
-            "price": 477.57,
-            "priceIndex": 95.33,
-            "sectorIndex": 97.99,
-            "volume": 19678700
-          },
-          {
-            "date": "2026-09-08",
-            "price": 505.74,
-            "priceIndex": 100.96,
-            "sectorIndex": 99.6,
-            "volume": 28166500
-          },
-          {
-            "date": "2026-09-09",
-            "price": 521.1,
-            "priceIndex": 104.02,
-            "sectorIndex": 100.28,
-            "volume": 22152400
-          },
-          {
-            "date": "2026-09-10",
-            "price": 503.6,
-            "priceIndex": 100.53,
-            "sectorIndex": 97.54,
-            "volume": 16005500
-          },
-          {
-            "date": "2026-09-11",
-            "price": 516.13,
-            "priceIndex": 103.03,
-            "sectorIndex": 99.35,
-            "volume": 19026200
-          },
-          {
-            "date": "2026-09-14",
-            "price": 493.41,
-            "priceIndex": 98.5,
-            "sectorIndex": 93.76,
-            "volume": 24810100
-          },
-          {
-            "date": "2026-09-15",
-            "price": 504.2,
-            "priceIndex": 100.65,
-            "sectorIndex": 94.03,
-            "volume": 17134000
-          },
-          {
-            "date": "2026-09-16",
-            "price": 512.5,
-            "priceIndex": 102.31,
-            "sectorIndex": 94.64,
-            "volume": 22317700
-          },
-          {
-            "date": "2026-09-17",
-            "price": 545.09,
-            "priceIndex": 108.81,
-            "sectorIndex": 97.85,
-            "volume": 28464700
-          },
-          {
-            "date": "2026-09-18",
-            "price": 559.82,
-            "priceIndex": 111.75,
-            "sectorIndex": 100.48,
-            "volume": 31867300
-          },
-          {
-            "date": "2026-09-21",
-            "price": 615.52,
-            "priceIndex": 122.87,
-            "sectorIndex": 105.44,
-            "volume": 44494300
-          },
-          {
-            "date": "2026-09-22",
-            "price": 623.77,
-            "priceIndex": 124.52,
-            "sectorIndex": 107.97,
-            "volume": 28282800
-          },
-          {
-            "date": "2026-09-23",
-            "price": 614.61,
-            "priceIndex": 122.69,
-            "sectorIndex": 106.64,
-            "volume": 16338200
-          },
-          {
-            "date": "2026-09-24",
-            "price": 629.26,
-            "priceIndex": 125.62,
-            "sectorIndex": 106.7,
-            "volume": 25318900
-          },
-          {
-            "date": "2026-09-25",
-            "price": 630.63,
-            "priceIndex": 125.89,
-            "sectorIndex": 107.95,
-            "volume": 17632100
-          },
-          {
-            "date": "2026-09-28",
-            "price": 607.87,
-            "priceIndex": 121.35,
-            "sectorIndex": 105.71,
-            "volume": 22124100
-          },
-          {
-            "date": "2026-09-29",
-            "price": 607.57,
-            "priceIndex": 121.29,
-            "sectorIndex": 106.96,
-            "volume": 16513900
-          },
-          {
-            "date": "2026-09-30",
-            "price": 611.76,
-            "priceIndex": 122.12,
-            "sectorIndex": 107.19,
-            "volume": 16749100
-          },
-          {
-            "date": "2026-10-01",
-            "price": 615.73,
-            "priceIndex": 122.91,
-            "sectorIndex": 108.64,
-            "volume": 17134500
-          },
-          {
-            "date": "2026-10-02",
-            "price": 633.91,
-            "priceIndex": 126.54,
-            "sectorIndex": 111.01,
-            "volume": 19865300
-          },
-          {
-            "date": "2026-10-05",
-            "price": 631.75,
-            "priceIndex": 126.11,
-            "sectorIndex": 111.12,
-            "volume": 13717500
-          },
-          {
-            "date": "2026-10-06",
-            "price": 649.42,
-            "priceIndex": 129.64,
-            "sectorIndex": 111.11,
-            "volume": 24245900
-          },
-          {
-            "date": "2026-10-07",
-            "price": 645.86,
-            "priceIndex": 128.93,
-            "sectorIndex": 109.86,
-            "volume": 18561100
-          },
-          {
-            "date": "2026-10-08",
-            "price": 620.68,
-            "priceIndex": 123.9,
-            "sectorIndex": 106.18,
-            "volume": 23488200
-          },
-          {
-            "date": "2026-10-09",
-            "price": 608.1,
-            "priceIndex": 121.39,
-            "sectorIndex": 105.45,
-            "volume": 13733300
-          },
-          {
-            "date": "2026-10-12",
-            "price": 594.24,
-            "priceIndex": 118.62,
-            "sectorIndex": 102.7,
-            "volume": 15379900
-          },
-          {
-            "date": "2026-10-13",
-            "price": 605.53,
-            "priceIndex": 120.88,
-            "sectorIndex": 102.53,
-            "volume": 17932700
-          },
-          {
-            "date": "2026-10-14",
-            "price": 570.82,
-            "priceIndex": 113.95,
-            "sectorIndex": 97.91,
-            "volume": 22319500
-          },
-          {
-            "date": "2026-10-15",
-            "price": 562.23,
-            "priceIndex": 112.23,
-            "sectorIndex": 97.02,
-            "volume": 28834600
-          },
-          {
-            "date": "2026-10-16",
-            "price": 528.75,
-            "priceIndex": 105.55,
-            "sectorIndex": 93.0,
-            "volume": 22575500
-          },
-          {
-            "date": "2026-10-19",
-            "price": 538.05,
-            "priceIndex": 107.41,
-            "sectorIndex": 94.61,
-            "volume": 20199700
-          },
-          {
-            "date": "2026-10-20",
-            "price": 534.74,
-            "priceIndex": 106.75,
-            "sectorIndex": 94.25,
-            "volume": 15187000
-          },
-          {
-            "date": "2026-10-21",
-            "price": 552.72,
-            "priceIndex": 110.34,
-            "sectorIndex": 96.2,
-            "volume": 17998600
-          },
-          {
-            "date": "2026-10-22",
-            "price": 507.93,
-            "priceIndex": 101.4,
-            "sectorIndex": 89.67,
-            "volume": 28007400
-          },
-          {
-            "date": "2026-10-23",
-            "price": 516.79,
-            "priceIndex": 103.16,
-            "sectorIndex": 90.14,
-            "volume": 15177900
-          },
-          {
-            "date": "2026-10-26",
-            "price": 531.28,
-            "priceIndex": 106.06,
-            "sectorIndex": 92.71,
-            "volume": 16796800
-          },
-          {
-            "date": "2026-10-27",
-            "price": 560.26,
-            "priceIndex": 111.84,
-            "sectorIndex": 96.34,
-            "volume": 20599900
-          },
-          {
-            "date": "2026-10-28",
-            "price": 578.44,
-            "priceIndex": 115.47,
-            "sectorIndex": 98.39,
-            "volume": 18848600
-          },
-          {
-            "date": "2026-10-29",
-            "price": 566.42,
-            "priceIndex": 113.07,
-            "sectorIndex": 96.86,
-            "volume": 16873300
-          },
-          {
-            "date": "2026-10-30",
-            "price": 504.8,
-            "priceIndex": 100.77,
-            "sectorIndex": 88.88,
-            "volume": 39697500
-          },
-          {
-            "date": "2026-11-02",
-            "price": 466.84,
-            "priceIndex": 93.19,
-            "sectorIndex": 85.51,
-            "volume": 32141000
-          },
-          {
-            "date": "2026-11-03",
-            "price": 483.9,
-            "priceIndex": 96.6,
-            "sectorIndex": 87.65,
-            "volume": 35255100
-          },
-          {
-            "date": "2026-11-04",
-            "price": 488.78,
-            "priceIndex": 97.57,
-            "sectorIndex": 84.9,
-            "volume": 50984800
-          },
-          {
-            "date": "2026-11-05",
-            "price": 404.4,
-            "priceIndex": 80.73,
-            "sectorIndex": 74.59,
-            "volume": 71237400
-          },
-          {
-            "date": "2026-11-06",
-            "price": 449.04,
-            "priceIndex": 89.64,
-            "sectorIndex": 77.21,
-            "volume": 45759800
-          },
-          {
-            "date": "2026-11-09",
-            "price": 508.58,
-            "priceIndex": 101.53,
-            "sectorIndex": 82.99,
-            "volume": 51261000
-          },
-          {
-            "date": "2026-11-10",
-            "price": 515.21,
-            "priceIndex": 102.85,
-            "sectorIndex": 82.9,
-            "volume": 47159100
-          },
-          {
-            "date": "2026-11-11",
-            "price": 552.9,
-            "priceIndex": 110.37,
-            "sectorIndex": 87.88,
-            "volume": 45872800
-          },
-          {
-            "date": "2026-11-12",
-            "price": 585.3,
-            "priceIndex": 116.84,
-            "sectorIndex": 87.65,
-            "volume": 55411500
-          },
-          {
-            "date": "2026-11-13",
-            "price": 534.06,
-            "priceIndex": 106.61,
-            "sectorIndex": 84.43,
-            "volume": 49387600
-          },
-          {
-            "date": "2026-11-16",
-            "price": 504.28,
-            "priceIndex": 100.67,
-            "sectorIndex": 79.86,
-            "volume": 37115600
-          },
-          {
-            "date": "2026-11-17",
-            "price": 503.41,
-            "priceIndex": 100.49,
-            "sectorIndex": 80.0,
-            "volume": 36294700
-          },
-          {
-            "date": "2026-11-18",
-            "price": 530.14,
-            "priceIndex": 105.83,
-            "sectorIndex": 80.22,
-            "volume": 34028600
-          },
-          {
-            "date": "2026-11-19",
-            "price": 489.19,
-            "priceIndex": 97.65,
-            "sectorIndex": 78.01,
-            "volume": 71660700
-          },
-          {
-            "date": "2026-11-20",
-            "price": 424.39,
-            "priceIndex": 84.72,
-            "sectorIndex": 69.78,
-            "volume": 70280900
-          },
-          {
-            "date": "2026-11-23",
-            "price": 453.46,
-            "priceIndex": 90.52,
-            "sectorIndex": 79.3,
-            "volume": 54000600
-          },
-          {
-            "date": "2026-11-24",
-            "price": 413.27,
-            "priceIndex": 82.5,
-            "sectorIndex": 72.74,
-            "volume": 46230400
-          },
-          {
-            "date": "2026-11-25",
-            "price": 406.03,
-            "priceIndex": 81.05,
-            "sectorIndex": 72.37,
-            "volume": 51632000
-          },
-          {
-            "date": "2026-11-27",
-            "price": 424.54,
-            "priceIndex": 84.75,
-            "sectorIndex": 75.82,
-            "volume": 22329200
-          },
-          {
-            "date": "2026-11-30",
-            "price": 427.78,
-            "priceIndex": 85.4,
-            "sectorIndex": 77.99,
-            "volume": 28664100
-          },
-          {
-            "date": "2026-12-01",
-            "price": 463.7,
-            "priceIndex": 92.57,
-            "sectorIndex": 81.92,
-            "volume": 29855700
-          },
-          {
-            "date": "2026-12-02",
-            "price": 457.75,
-            "priceIndex": 91.38,
-            "sectorIndex": 79.83,
-            "volume": 23123900
-          },
-          {
-            "date": "2026-12-03",
-            "price": 490.43,
-            "priceIndex": 97.9,
-            "sectorIndex": 83.3,
-            "volume": 28221400
-          },
-          {
-            "date": "2026-12-04",
-            "price": 451.14,
-            "priceIndex": 90.06,
-            "sectorIndex": 77.81,
-            "volume": 34571500
-          }
-        ],
-        "score": 78.9,
-        "zone": "distribution_risk",
-        "label": "派发风险",
-        "evidence": [
-          "买入评级高度一致",
-          "目标价隐含空间偏乐观",
-          "股价走弱但评级尚未松动"
-        ],
-        "metrics": {
-          "bullishShare": 88.9,
-          "bullishShare3mAgo": 80.4,
-          "targetMean": 646.82,
-          "targetMedian": 650.0,
-          "targetLow": 500.0,
-          "targetHigh": 1250.0,
-          "targetUpside": 43.4,
-          "return5d": 6.3,
-          "return20d": 11.6,
-          "drawdown3m": -30.5,
-          "targetRaises45d": 9,
-          "targetCuts45d": 4,
-          "analystCount": 49,
-          "epsChange30d": 10.5,
-          "epsChange60d": 10.6,
-          "revenueChange30d": 4.3,
-          "revenueChange60d": 30.6
-        },
-        "expectations": {
-          "primaryPeriod": "0q",
-          "primary": {
-            "period": "0q",
-            "endDate": "2026-12-31",
-            "eps": {
-              "current": 2.93078,
-              "value30dAgo": 2.65307,
-              "value60dAgo": 2.64876,
-              "change30d": 10.5,
-              "change60d": 10.6
-            },
-            "revenue": {
-              "current": 17056738549.0,
-              "value30dAgo": 16356599390.0,
-              "value60dAgo": 13058084460.0,
-              "change30d": 4.3,
-              "change60d": 30.6,
-              "historyStatus": "ready"
-            }
-          },
-          "periods": [
-            {
-              "period": "0q",
-              "endDate": "2026-12-31",
-              "eps": {
-                "current": 2.93078,
-                "value30dAgo": 2.65307,
-                "value60dAgo": 2.64876,
-                "change30d": 10.5,
-                "change60d": 10.6
-              },
-              "revenue": {
-                "current": 17056738549.0,
-                "value30dAgo": 16356599390.0,
-                "value60dAgo": 13058084460.0,
-                "change30d": 4.3,
-                "change60d": 30.6,
-                "historyStatus": "ready"
-              }
-            },
-            {
-              "period": "+1q",
-              "endDate": "2027-03-31",
-              "eps": {
-                "current": 3.30481,
-                "value30dAgo": 3.0086,
-                "value60dAgo": 2.95575,
-                "change30d": 9.8,
-                "change60d": 11.8
-              },
-              "revenue": {
-                "current": 19095846480.0,
-                "value30dAgo": null,
-                "value60dAgo": null,
-                "change30d": null,
-                "change60d": null,
-                "historyStatus": "collecting"
-              }
-            },
-            {
-              "period": "0y",
-              "endDate": "2026-12-31",
-              "eps": {
-                "current": 8.08682,
-                "value30dAgo": 7.58211,
-                "value60dAgo": 7.59964,
-                "change30d": 6.7,
-                "change60d": 6.4
-              },
-              "revenue": {
-                "current": 52234356790.0,
-                "value30dAgo": null,
-                "value60dAgo": null,
-                "change30d": null,
-                "change60d": null,
-                "historyStatus": "collecting"
-              }
-            },
-            {
-              "period": "+1y",
-              "endDate": "2027-12-31",
-              "eps": {
-                "current": 17.60615,
-                "value30dAgo": 15.95855,
-                "value60dAgo": 15.58329,
-                "change30d": 10.3,
-                "change60d": 13.0
-              },
-              "revenue": {
-                "current": 95767106830.0,
-                "value30dAgo": null,
-                "value60dAgo": null,
-                "change30d": null,
-                "change60d": null,
-                "historyStatus": "collecting"
-              }
-            }
-          ],
-          "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
-        },
-        "scoreChange7d": -3.9,
-        "historyStatus": {
-          "points": 60,
-          "firstDate": "2026-08-04",
-          "lastDate": "2026-12-04",
-          "revenue30dReady": true,
-          "revenue60dReady": true
-        },
-        "dailyHistory": [
-          {
-            "date": "2026-08-04",
-            "ticker": "AMD",
-            "score": 50.0,
-            "zone": "watch",
-            "currentPrice": 524.42,
-            "targetMean": 579.11,
-            "targetMedian": 600.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.6107,
-            "revenueEstimate": 11305415290.0,
-            "targetRaises45d": 15,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-07",
-            "ticker": "AMD",
-            "score": 57.7,
-            "zone": "watch",
-            "currentPrice": 489.28,
-            "targetMean": 579.11,
-            "targetMedian": 600.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.85947,
-            "revenueEstimate": 12513776650.0,
-            "targetRaises45d": 21,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-10",
-            "ticker": "AMD",
-            "score": 64.4,
-            "zone": "crowded",
-            "currentPrice": 477.81,
-            "targetMean": 613.33,
-            "targetMedian": 615.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 21,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-11",
-            "ticker": "AMD",
-            "score": 66.5,
-            "zone": "crowded",
-            "currentPrice": 469.56,
-            "targetMean": 613.33,
-            "targetMedian": 615.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 21,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-12",
-            "ticker": "AMD",
-            "score": 68.2,
-            "zone": "crowded",
-            "currentPrice": 474.32,
-            "targetMean": 613.33,
-            "targetMedian": 615.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 21,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-13",
-            "ticker": "AMD",
-            "score": 63.2,
-            "zone": "crowded",
-            "currentPrice": 482.93,
-            "targetMean": 613.33,
-            "targetMedian": 615.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 21,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-14",
-            "ticker": "AMD",
-            "score": 63.2,
-            "zone": "crowded",
-            "currentPrice": 483.01,
-            "targetMean": 613.33,
-            "targetMedian": 615.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 20,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-17",
-            "ticker": "AMD",
-            "score": 56.6,
-            "zone": "watch",
-            "currentPrice": 512.33,
-            "targetMean": 612.84,
-            "targetMedian": 610.0,
-            "bullishShare": 80.8,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 19,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-20",
-            "ticker": "AMD",
-            "score": 68.6,
-            "zone": "crowded",
-            "currentPrice": 466.42,
-            "targetMean": 612.84,
-            "targetMedian": 610.0,
-            "bullishShare": 80.8,
-            "epsEstimate": 1.92529,
-            "revenueEstimate": 12992722440.0,
-            "targetRaises45d": 19,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-22",
-            "ticker": "AMD",
-            "score": 68.0,
-            "zone": "crowded",
-            "currentPrice": 473.25,
-            "targetMean": 614.43,
-            "targetMedian": 610.0,
-            "bullishShare": 80.8,
-            "epsEstimate": 1.92568,
-            "revenueEstimate": 12995229740.0,
-            "targetRaises45d": 18,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-24",
-            "ticker": "AMD",
-            "score": 68.2,
-            "zone": "crowded",
-            "currentPrice": 473.25,
-            "targetMean": 613.09,
-            "targetMedian": 605.0,
-            "bullishShare": 81.1,
-            "epsEstimate": 1.92604,
-            "revenueEstimate": 12995967440.0,
-            "targetRaises45d": 18,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-25",
-            "ticker": "AMD",
-            "score": 73.4,
-            "zone": "crowded",
-            "currentPrice": 456.75,
-            "targetMean": 613.09,
-            "targetMedian": 605.0,
-            "bullishShare": 81.1,
-            "epsEstimate": 1.92604,
-            "revenueEstimate": 12995967440.0,
-            "targetRaises45d": 17,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-26",
-            "ticker": "AMD",
-            "score": 64.7,
-            "zone": "crowded",
-            "currentPrice": 479.18,
-            "targetMean": 613.09,
-            "targetMedian": 605.0,
-            "bullishShare": 81.1,
-            "epsEstimate": 1.92604,
-            "revenueEstimate": 12995967440.0,
-            "targetRaises45d": 18,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-27",
-            "ticker": "AMD",
-            "score": 63.1,
-            "zone": "crowded",
-            "currentPrice": 480.93,
-            "targetMean": 613.84,
-            "targetMedian": 610.0,
-            "bullishShare": 79.6,
-            "epsEstimate": 1.92527,
-            "revenueEstimate": 12992598210.0,
-            "targetRaises45d": 18,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-09-04",
-            "ticker": "AMD",
-            "score": 69.3,
-            "zone": "crowded",
-            "currentPrice": 456.16,
-            "targetMean": 613.84,
-            "targetMedian": 610.0,
-            "bullishShare": 79.6,
-            "epsEstimate": 1.92527,
-            "revenueEstimate": 12992598210.0,
-            "targetRaises45d": 15,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-09-25",
-            "ticker": "AMD",
-            "score": 41.4,
-            "zone": "watch",
-            "currentPrice": 629.26,
-            "targetMean": 616.51,
-            "targetMedian": 616.0,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92579,
-            "revenueEstimate": 12997554620.0,
-            "targetRaises45d": 1,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-05",
-            "ticker": "AMD",
-            "score": 41.6,
-            "zone": "watch",
-            "currentPrice": 631.71,
-            "targetMean": 622.01,
-            "targetMedian": 616.0,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92938,
-            "revenueEstimate": 13060086750.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-06",
-            "ticker": "AMD",
-            "score": 41.4,
-            "zone": "watch",
-            "currentPrice": 656.14,
-            "targetMean": 629.21,
-            "targetMedian": 620.0,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-07",
-            "ticker": "AMD",
-            "score": 41.9,
-            "zone": "watch",
-            "currentPrice": 643.23,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-08",
-            "ticker": "AMD",
-            "score": 42.8,
-            "zone": "watch",
-            "currentPrice": 632.41,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-09",
-            "ticker": "AMD",
-            "score": 46.7,
-            "zone": "watch",
-            "currentPrice": 611.19,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-12",
-            "ticker": "AMD",
-            "score": 52.6,
-            "zone": "watch",
-            "currentPrice": 590.48,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-13",
-            "ticker": "AMD",
-            "score": 52.9,
-            "zone": "watch",
-            "currentPrice": 600.88,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-14",
-            "ticker": "AMD",
-            "score": 61.5,
-            "zone": "crowded",
-            "currentPrice": 572.91,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.92939,
-            "revenueEstimate": 13058084460.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-15",
-            "ticker": "AMD",
-            "score": 68.2,
-            "zone": "crowded",
-            "currentPrice": 539.19,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93339,
-            "revenueEstimate": 13072358150.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-16",
-            "ticker": "AMD",
-            "score": 64.1,
-            "zone": "crowded",
-            "currentPrice": 542.96,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93339,
-            "revenueEstimate": 13072358150.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-19",
-            "ticker": "AMD",
-            "score": 58.8,
-            "zone": "watch",
-            "currentPrice": 547.53,
-            "targetMean": 627.65,
-            "targetMedian": 631.0,
-            "bullishShare": 80.4,
-            "epsEstimate": 1.93339,
-            "revenueEstimate": 13072358150.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-20",
-            "ticker": "AMD",
-            "score": 64.2,
-            "zone": "crowded",
-            "currentPrice": 541.37,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93439,
-            "revenueEstimate": 13077900250.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-21",
-            "ticker": "AMD",
-            "score": 56.3,
-            "zone": "watch",
-            "currentPrice": 546.42,
-            "targetMean": 636.21,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93464,
-            "revenueEstimate": 13077889730.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-22",
-            "ticker": "AMD",
-            "score": 64.7,
-            "zone": "crowded",
-            "currentPrice": 518.15,
-            "targetMean": 637.61,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93464,
-            "revenueEstimate": 13077889730.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-23",
-            "ticker": "AMD",
-            "score": 65.3,
-            "zone": "crowded",
-            "currentPrice": 516.4,
-            "targetMean": 637.61,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93464,
-            "revenueEstimate": 13077889730.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-26",
-            "ticker": "AMD",
-            "score": 60.1,
-            "zone": "crowded",
-            "currentPrice": 528.83,
-            "targetMean": 637.61,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93464,
-            "revenueEstimate": 13077889730.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-27",
-            "ticker": "AMD",
-            "score": 54.6,
-            "zone": "watch",
-            "currentPrice": 555.54,
-            "targetMean": 637.61,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93464,
-            "revenueEstimate": 13077889730.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-28",
-            "ticker": "AMD",
-            "score": 52.4,
-            "zone": "watch",
-            "currentPrice": 567.0,
-            "targetMean": 637.61,
-            "targetMedian": 635.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93464,
-            "revenueEstimate": 13077889730.0,
-            "targetRaises45d": 6,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-29",
-            "ticker": "AMD",
-            "score": 51.4,
-            "zone": "watch",
-            "currentPrice": 573.37,
-            "targetMean": 640.21,
-            "targetMedian": 640.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93659,
-            "revenueEstimate": 13083021310.0,
-            "targetRaises45d": 6,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-30",
-            "ticker": "AMD",
-            "score": 67.2,
-            "zone": "crowded",
-            "currentPrice": 511.37,
-            "targetMean": 640.21,
-            "targetMedian": 640.5,
-            "bullishShare": 80.0,
-            "epsEstimate": 1.93659,
-            "revenueEstimate": 13083021310.0,
-            "targetRaises45d": 6,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-02",
-            "ticker": "AMD",
-            "score": 79.4,
-            "zone": "distribution_risk",
-            "currentPrice": 472.35,
-            "targetMean": 645.82,
-            "targetMedian": 641.0,
-            "bullishShare": 81.5,
-            "epsEstimate": 1.93863,
-            "revenueEstimate": 13092087100.0,
-            "targetRaises45d": 7,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-03",
-            "ticker": "AMD",
-            "score": 76.3,
-            "zone": "distribution_risk",
-            "currentPrice": 490.74,
-            "targetMean": 649.38,
-            "targetMedian": 640.5,
-            "bullishShare": 81.1,
-            "epsEstimate": 1.94491,
-            "revenueEstimate": 13093900260.0,
-            "targetRaises45d": 7,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-04",
-            "ticker": "AMD",
-            "score": 76.2,
-            "zone": "distribution_risk",
-            "currentPrice": 486.58,
-            "targetMean": 648.24,
-            "targetMedian": 640.5,
-            "bullishShare": 81.1,
-            "epsEstimate": 2.94829,
-            "revenueEstimate": 16356599390.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 2
-          },
-          {
-            "date": "2026-11-05",
-            "ticker": "AMD",
-            "score": 78.7,
-            "zone": "distribution_risk",
-            "currentPrice": 418.31,
-            "targetMean": 648.24,
-            "targetMedian": 640.5,
-            "bullishShare": 81.1,
-            "epsEstimate": 2.94829,
-            "revenueEstimate": 16356599390.0,
-            "targetRaises45d": 13,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-06",
-            "ticker": "AMD",
-            "score": 77.7,
-            "zone": "distribution_risk",
-            "currentPrice": 442.63,
-            "targetMean": 648.24,
-            "targetMedian": 640.5,
-            "bullishShare": 81.1,
-            "epsEstimate": 2.93982,
-            "revenueEstimate": 16356599390.0,
-            "targetRaises45d": 13,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-09",
-            "ticker": "AMD",
-            "score": 67.4,
-            "zone": "crowded",
-            "currentPrice": 509.59,
-            "targetMean": 658.53,
-            "targetMedian": 650.0,
-            "bullishShare": 86.8,
-            "epsEstimate": 2.92891,
-            "revenueEstimate": 17056045360.0,
-            "targetRaises45d": 12,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-10",
-            "ticker": "AMD",
-            "score": 66.2,
-            "zone": "crowded",
-            "currentPrice": 508.69,
-            "targetMean": 657.49,
-            "targetMedian": 650.0,
-            "bullishShare": 84.9,
-            "epsEstimate": 2.92736,
-            "revenueEstimate": 17055182990.0,
-            "targetRaises45d": 12,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-11",
-            "ticker": "AMD",
-            "score": 55.7,
-            "zone": "watch",
-            "currentPrice": 556.2,
-            "targetMean": 657.49,
-            "targetMedian": 650.0,
-            "bullishShare": 84.9,
-            "epsEstimate": 2.92736,
-            "revenueEstimate": 17055182990.0,
-            "targetRaises45d": 12,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-12",
-            "ticker": "AMD",
-            "score": 51.6,
-            "zone": "watch",
-            "currentPrice": 577.62,
-            "targetMean": 658.53,
-            "targetMedian": 650.0,
-            "bullishShare": 84.9,
-            "epsEstimate": 2.92736,
-            "revenueEstimate": 17055182990.0,
-            "targetRaises45d": 12,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-13",
-            "ticker": "AMD",
-            "score": 63.7,
-            "zone": "crowded",
-            "currentPrice": 528.18,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 87.0,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055313180.0,
-            "targetRaises45d": 13,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-16",
-            "ticker": "AMD",
-            "score": 68.6,
-            "zone": "crowded",
-            "currentPrice": 506.18,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 87.0,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055313180.0,
-            "targetRaises45d": 13,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-17",
-            "ticker": "AMD",
-            "score": 71.5,
-            "zone": "crowded",
-            "currentPrice": 493.66,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 87.0,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055205070.0,
-            "targetRaises45d": 13,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-18",
-            "ticker": "AMD",
-            "score": 66.1,
-            "zone": "crowded",
-            "currentPrice": 517.43,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 87.0,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055205070.0,
-            "targetRaises45d": 13,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-19",
-            "ticker": "AMD",
-            "score": 81.7,
-            "zone": "distribution_risk",
-            "currentPrice": 480.51,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 87.0,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055205070.0,
-            "targetRaises45d": 12,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-20",
-            "ticker": "AMD",
-            "score": 83.1,
-            "zone": "distribution_risk",
-            "currentPrice": 432.97,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 87.0,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055205070.0,
-            "targetRaises45d": 11,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-23",
-            "ticker": "AMD",
-            "score": 79.2,
-            "zone": "distribution_risk",
-            "currentPrice": 453.46,
-            "targetMean": 657.74,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055205070.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-24",
-            "ticker": "AMD",
-            "score": 84.3,
-            "zone": "distribution_risk",
-            "currentPrice": 411.33,
-            "targetMean": 656.21,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.92794,
-            "revenueEstimate": 17055205070.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-25",
-            "ticker": "AMD",
-            "score": 84.3,
-            "zone": "distribution_risk",
-            "currentPrice": 404.84,
-            "targetMean": 649.89,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-26",
-            "ticker": "AMD",
-            "score": 84.3,
-            "zone": "distribution_risk",
-            "currentPrice": 406.03,
-            "targetMean": 649.89,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-27",
-            "ticker": "AMD",
-            "score": 82.8,
-            "zone": "distribution_risk",
-            "currentPrice": 424.54,
-            "targetMean": 649.89,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-11-30",
-            "ticker": "AMD",
-            "score": 81.3,
-            "zone": "distribution_risk",
-            "currentPrice": 427.78,
-            "targetMean": 646.82,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-12-02",
-            "ticker": "AMD",
-            "score": 78.1,
-            "zone": "distribution_risk",
-            "currentPrice": 463.7,
-            "targetMean": 646.82,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-12-03",
-            "ticker": "AMD",
-            "score": 71.6,
-            "zone": "crowded",
-            "currentPrice": 490.31,
-            "targetMean": 646.82,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          },
-          {
-            "date": "2026-12-04",
-            "ticker": "AMD",
-            "score": 79.5,
-            "zone": "distribution_risk",
-            "currentPrice": 448.94,
-            "targetMean": 646.82,
-            "targetMedian": 650.0,
-            "bullishShare": 88.9,
-            "epsEstimate": 2.93078,
-            "revenueEstimate": 17056738549.0,
-            "targetRaises45d": 10,
-            "targetCuts45d": 4
-          }
-        ],
-        "expectationDivergence": {
-          "status": "clear",
-          "label": "盈利预期未与目标价形成负向背离",
-          "epsDown": false,
-          "revenueDown": false
-        }
-      },
       {
         "ticker": "AVGO",
         "company": "Broadcom",
@@ -5207,8 +2609,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 52,
-          "label": "股价已先跌52天，机构尚未下调"
+          "waitingDays": 53,
+          "label": "股价已先跌53天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -7560,6 +4962,2400 @@
         }
       },
       {
+        "ticker": "AMD",
+        "company": "AMD",
+        "currentPrice": 451.14,
+        "updatedAt": "2026-12-04T21:00:01+00:00",
+        "sourceName": "Yahoo Finance Analysis + Market Data",
+        "sourceUrl": "https://finance.yahoo.com/quote/AMD/analysis/",
+        "earningsCalendar": {
+          "lastCallDate": "2026-11-03T22:00:00+00:00",
+          "nextCallDate": null,
+          "nextReportDate": "2027-02-02T21:00:00+00:00",
+          "nextDateEstimated": true
+        },
+        "earningsWindow": {
+          "status": "complete",
+          "eventDate": "2026-11-03",
+          "benchmark": "SOXX",
+          "day1": {
+            "stock": 1.0,
+            "sector": -3.1,
+            "excess": 4.1
+          },
+          "day5": {
+            "stock": 6.5,
+            "sector": -5.4,
+            "excess": 11.9
+          },
+          "day20": {
+            "stock": -5.4,
+            "sector": -8.9,
+            "excess": 3.5
+          },
+          "reactionVolumeRatio": 2.38,
+          "classification": "relative_strength",
+          "label": "财报后相对强势",
+          "explanation": "财报后跑赢SOXX，机构乐观仍有价格确认。"
+        },
+        "downgradeLag": {
+          "status": "cut_after_price",
+          "peakDate": "2026-10-06",
+          "breakDate": "2026-10-16",
+          "firstCutDate": "2026-11-04",
+          "lagDays": 19,
+          "label": "股价先跌，目标价晚19天才下调"
+        },
+        "targetEvents": [
+          {
+            "date": "2026-07-13T18:02:21+00:00",
+            "epoch": 1783965741,
+            "firm": "TD Cowen",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 675.0,
+            "priorTarget": 600.0
+          },
+          {
+            "date": "2026-07-14T11:15:24+00:00",
+            "epoch": 1784027724,
+            "firm": "Keybanc",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 725.0,
+            "priorTarget": 530.0
+          },
+          {
+            "date": "2026-07-14T13:51:46+00:00",
+            "epoch": 1784037106,
+            "firm": "B of A Securities",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 620.0,
+            "priorTarget": 550.0
+          },
+          {
+            "date": "2026-07-23T14:31:37+00:00",
+            "epoch": 1784817097,
+            "firm": "Benchmark",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 685.0,
+            "priorTarget": 485.0
+          },
+          {
+            "date": "2026-07-24T12:19:42+00:00",
+            "epoch": 1784895582,
+            "firm": "Rosenblatt",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 665.0,
+            "priorTarget": 665.0
+          },
+          {
+            "date": "2026-07-24T12:29:42+00:00",
+            "epoch": 1784896182,
+            "firm": "Cantor Fitzgerald",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 700.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-07-24T13:59:33+00:00",
+            "epoch": 1784901573,
+            "firm": "RBC Capital",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Sector Perform",
+            "fromGrade": "Sector Perform",
+            "currentTarget": 540.0,
+            "priorTarget": 540.0
+          },
+          {
+            "date": "2026-07-24T17:45:22+00:00",
+            "epoch": 1784915122,
+            "firm": "Roth Capital",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 650.0,
+            "priorTarget": 500.0
+          },
+          {
+            "date": "2026-07-25T00:53:19+00:00",
+            "epoch": 1784940799,
+            "firm": "Jefferies",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 640.0,
+            "priorTarget": 515.0
+          },
+          {
+            "date": "2026-07-25T01:20:12+00:00",
+            "epoch": 1784942412,
+            "firm": "UBS",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 730.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-07-27T13:05:20+00:00",
+            "epoch": 1785157520,
+            "firm": "Wedbush",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 600.0,
+            "priorTarget": 450.0
+          },
+          {
+            "date": "2026-07-27T17:52:28+00:00",
+            "epoch": 1785174748,
+            "firm": "Mizuho",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 625.0,
+            "priorTarget": 615.0
+          },
+          {
+            "date": "2026-07-30T18:27:09+00:00",
+            "epoch": 1785436029,
+            "firm": "Susquehanna",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Positive",
+            "fromGrade": "Positive",
+            "currentTarget": 500.0,
+            "priorTarget": 450.0
+          },
+          {
+            "date": "2026-08-05T10:45:57+00:00",
+            "epoch": 1785926757,
+            "firm": "Northland Capital Markets",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Market Perform",
+            "fromGrade": "Market Perform",
+            "currentTarget": 0.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-08-05T11:41:34+00:00",
+            "epoch": 1785930094,
+            "firm": "Keybanc",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 725.0,
+            "priorTarget": 725.0
+          },
+          {
+            "date": "2026-08-05T11:47:22+00:00",
+            "epoch": 1785930442,
+            "firm": "Barclays",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 665.0,
+            "priorTarget": 665.0
+          },
+          {
+            "date": "2026-08-05T12:01:54+00:00",
+            "epoch": 1785931314,
+            "firm": "Evercore ISI Group",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 579.0,
+            "priorTarget": 579.0
+          },
+          {
+            "date": "2026-08-05T13:10:48+00:00",
+            "epoch": 1785935448,
+            "firm": "Cantor Fitzgerald",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 700.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-08-05T13:35:30+00:00",
+            "epoch": 1785936930,
+            "firm": "Wedbush",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 600.0,
+            "priorTarget": 600.0
+          },
+          {
+            "date": "2026-08-05T15:31:07+00:00",
+            "epoch": 1785943867,
+            "firm": "RBC Capital",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Sector Perform",
+            "fromGrade": "Sector Perform",
+            "currentTarget": 540.0,
+            "priorTarget": 540.0
+          },
+          {
+            "date": "2026-08-05T15:40:00+00:00",
+            "epoch": 1785944400,
+            "firm": "Wells Fargo",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 700.0,
+            "priorTarget": 615.0
+          },
+          {
+            "date": "2026-08-05T17:56:30+00:00",
+            "epoch": 1785952590,
+            "firm": "Truist Securities",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 594.0,
+            "priorTarget": 478.0
+          },
+          {
+            "date": "2026-08-05T18:05:21+00:00",
+            "epoch": 1785953121,
+            "firm": "JP Morgan",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 550.0,
+            "priorTarget": 385.0
+          },
+          {
+            "date": "2026-08-05T18:34:18+00:00",
+            "epoch": 1785954858,
+            "firm": "Morgan Stanley",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Equal-Weight",
+            "fromGrade": "Equal-Weight",
+            "currentTarget": 465.0,
+            "priorTarget": 410.0
+          },
+          {
+            "date": "2026-08-05T22:07:57+00:00",
+            "epoch": 1785967677,
+            "firm": "DA Davidson",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 550.0,
+            "priorTarget": 425.0
+          },
+          {
+            "date": "2026-08-06T11:50:17+00:00",
+            "epoch": 1786017017,
+            "firm": "Rosenblatt",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 700.0,
+            "priorTarget": 665.0
+          },
+          {
+            "date": "2026-08-06T16:15:05+00:00",
+            "epoch": 1786032905,
+            "firm": "Argus Research",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 625.0,
+            "priorTarget": 450.0
+          },
+          {
+            "date": "2026-08-21T09:52:16+00:00",
+            "epoch": 1787305936,
+            "firm": "BMO Capital",
+            "type": "rating_change",
+            "label": "评级调整",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 550.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-08-25T09:53:23+00:00",
+            "epoch": 1787651603,
+            "firm": "Raymond James",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Strong Buy",
+            "fromGrade": "Outperform",
+            "currentTarget": 641.0,
+            "priorTarget": 565.0
+          },
+          {
+            "date": "2026-09-10T14:10:53+00:00",
+            "epoch": 1789049453,
+            "firm": "Piper Sandler",
+            "type": "rating_change",
+            "label": "评级调整",
+            "toGrade": "Overweight",
+            "fromGrade": "",
+            "currentTarget": 600.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-09-25T11:40:30+00:00",
+            "epoch": 1790336430,
+            "firm": "B of A Securities",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 720.0,
+            "priorTarget": 620.0
+          },
+          {
+            "date": "2026-09-29T12:16:19+00:00",
+            "epoch": 1790684179,
+            "firm": "Rosenblatt",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 700.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-09-29T13:37:31+00:00",
+            "epoch": 1790689051,
+            "firm": "StoneX",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 685.0,
+            "priorTarget": 685.0
+          },
+          {
+            "date": "2026-10-05T11:05:28+00:00",
+            "epoch": 1791198328,
+            "firm": "Stifel",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 700.0,
+            "priorTarget": 635.0
+          },
+          {
+            "date": "2026-10-06T12:51:20+00:00",
+            "epoch": 1791291080,
+            "firm": "Mizuho",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 705.0,
+            "priorTarget": 580.0
+          },
+          {
+            "date": "2026-10-06T18:00:15+00:00",
+            "epoch": 1791309615,
+            "firm": "Citigroup",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 800.0,
+            "priorTarget": 575.0
+          },
+          {
+            "date": "2026-10-20T12:36:25+00:00",
+            "epoch": 1792499785,
+            "firm": "Wedbush",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 600.0,
+            "priorTarget": 600.0
+          },
+          {
+            "date": "2026-10-21T12:41:06+00:00",
+            "epoch": 1792586466,
+            "firm": "Susquehanna",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Positive",
+            "fromGrade": "Positive",
+            "currentTarget": 620.0,
+            "priorTarget": 550.0
+          },
+          {
+            "date": "2026-10-28T12:19:01+00:00",
+            "epoch": 1793189941,
+            "firm": "Susquehanna",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Positive",
+            "fromGrade": "Positive",
+            "currentTarget": 650.0,
+            "priorTarget": 620.0
+          },
+          {
+            "date": "2026-11-02T17:26:20+00:00",
+            "epoch": 1793640380,
+            "firm": "Morgan Stanley",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Equal-Weight",
+            "fromGrade": "Equal-Weight",
+            "currentTarget": 510.0,
+            "priorTarget": 465.0
+          },
+          {
+            "date": "2026-11-04T11:28:13+00:00",
+            "epoch": 1793791693,
+            "firm": "B of A Securities",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 650.0,
+            "priorTarget": 720.0
+          },
+          {
+            "date": "2026-11-04T11:51:08+00:00",
+            "epoch": 1793793068,
+            "firm": "Stifel",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 725.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-11-04T11:58:28+00:00",
+            "epoch": 1793793508,
+            "firm": "Cantor Fitzgerald",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 700.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-11-04T12:26:36+00:00",
+            "epoch": 1793795196,
+            "firm": "Mizuho",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 610.0,
+            "priorTarget": 705.0
+          },
+          {
+            "date": "2026-11-04T12:41:56+00:00",
+            "epoch": 1793796116,
+            "firm": "Rosenblatt",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 700.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-11-04T13:19:08+00:00",
+            "epoch": 1793798348,
+            "firm": "Keybanc",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 725.0,
+            "priorTarget": 725.0
+          },
+          {
+            "date": "2026-11-04T13:28:59+00:00",
+            "epoch": 1793798939,
+            "firm": "DA Davidson",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 600.0,
+            "priorTarget": 550.0
+          },
+          {
+            "date": "2026-11-04T14:18:38+00:00",
+            "epoch": 1793801918,
+            "firm": "StoneX",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 685.0,
+            "priorTarget": 685.0
+          },
+          {
+            "date": "2026-11-04T14:33:59+00:00",
+            "epoch": 1793802839,
+            "firm": "Wedbush",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Outperform",
+            "fromGrade": "Outperform",
+            "currentTarget": 600.0,
+            "priorTarget": 600.0
+          },
+          {
+            "date": "2026-11-04T15:44:26+00:00",
+            "epoch": 1793807066,
+            "firm": "Truist Securities",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 605.0,
+            "priorTarget": 594.0
+          },
+          {
+            "date": "2026-11-04T16:02:01+00:00",
+            "epoch": 1793808121,
+            "firm": "RBC Capital",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Sector Perform",
+            "fromGrade": "Sector Perform",
+            "currentTarget": 540.0,
+            "priorTarget": 540.0
+          },
+          {
+            "date": "2026-11-04T16:44:49+00:00",
+            "epoch": 1793810689,
+            "firm": "Wells Fargo",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 650.0,
+            "priorTarget": 700.0
+          },
+          {
+            "date": "2026-11-04T17:06:25+00:00",
+            "epoch": 1793811985,
+            "firm": "Piper Sandler",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Overweight",
+            "fromGrade": "Overweight",
+            "currentTarget": 650.0,
+            "priorTarget": 600.0
+          },
+          {
+            "date": "2026-11-04T17:29:57+00:00",
+            "epoch": 1793813397,
+            "firm": "Morgan Stanley",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Equal-Weight",
+            "fromGrade": "Equal-Weight",
+            "currentTarget": 550.0,
+            "priorTarget": 510.0
+          },
+          {
+            "date": "2026-11-04T19:22:37+00:00",
+            "epoch": 1793820157,
+            "firm": "JP Morgan",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 575.0,
+            "priorTarget": 550.0
+          },
+          {
+            "date": "2026-11-04T22:46:32+00:00",
+            "epoch": 1793832392,
+            "firm": "UBS",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 700.0,
+            "priorTarget": 730.0
+          },
+          {
+            "date": "2026-11-09T10:17:51+00:00",
+            "epoch": 1794219471,
+            "firm": "Oppenheimer",
+            "type": "rating_change",
+            "label": "评级调整",
+            "toGrade": "Outperform",
+            "fromGrade": "Perform",
+            "currentTarget": 600.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-11-12T12:24:23+00:00",
+            "epoch": 1794486263,
+            "firm": "William Blair",
+            "type": "rating_change",
+            "label": "评级调整",
+            "toGrade": "Outperform",
+            "fromGrade": "Market Perform",
+            "currentTarget": 0.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-11-12T14:52:04+00:00",
+            "epoch": 1794495124,
+            "firm": "RBC Capital",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Sector Perform",
+            "fromGrade": "Sector Perform",
+            "currentTarget": 540.0,
+            "priorTarget": 540.0
+          },
+          {
+            "date": "2026-11-12T17:41:04+00:00",
+            "epoch": 1794505264,
+            "firm": "B of A Securities",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 700.0,
+            "priorTarget": 650.0
+          }
+        ],
+        "priceTimeline": [
+          {
+            "date": "2026-07-16",
+            "price": 500.94,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
+            "volume": 27093700
+          },
+          {
+            "date": "2026-07-17",
+            "price": 495.76,
+            "priceIndex": 98.97,
+            "sectorIndex": 98.36,
+            "volume": 32115900
+          },
+          {
+            "date": "2026-07-20",
+            "price": 503.57,
+            "priceIndex": 100.53,
+            "sectorIndex": 98.8,
+            "volume": 23440700
+          },
+          {
+            "date": "2026-07-21",
+            "price": 544.43,
+            "priceIndex": 108.68,
+            "sectorIndex": 104.18,
+            "volume": 29045100
+          },
+          {
+            "date": "2026-07-22",
+            "price": 552.33,
+            "priceIndex": 110.26,
+            "sectorIndex": 104.72,
+            "volume": 24776700
+          },
+          {
+            "date": "2026-07-23",
+            "price": 539.69,
+            "priceIndex": 107.74,
+            "sectorIndex": 103.91,
+            "volume": 27155100
+          },
+          {
+            "date": "2026-07-24",
+            "price": 521.95,
+            "priceIndex": 104.19,
+            "sectorIndex": 99.34,
+            "volume": 27200700
+          },
+          {
+            "date": "2026-07-27",
+            "price": 494.95,
+            "priceIndex": 98.8,
+            "sectorIndex": 97.31,
+            "volume": 31800300
+          },
+          {
+            "date": "2026-07-28",
+            "price": 454.62,
+            "priceIndex": 90.75,
+            "sectorIndex": 92.64,
+            "volume": 36315500
+          },
+          {
+            "date": "2026-07-29",
+            "price": 429.56,
+            "priceIndex": 85.75,
+            "sectorIndex": 87.65,
+            "volume": 32304900
+          },
+          {
+            "date": "2026-07-30",
+            "price": 485.39,
+            "priceIndex": 96.9,
+            "sectorIndex": 95.1,
+            "volume": 36936600
+          },
+          {
+            "date": "2026-07-31",
+            "price": 476.15,
+            "priceIndex": 95.05,
+            "sectorIndex": 95.17,
+            "volume": 26615700
+          },
+          {
+            "date": "2026-08-03",
+            "price": 484.64,
+            "priceIndex": 96.75,
+            "sectorIndex": 95.7,
+            "volume": 24422300
+          },
+          {
+            "date": "2026-08-04",
+            "price": 518.58,
+            "priceIndex": 103.52,
+            "sectorIndex": 102.21,
+            "volume": 48463600
+          },
+          {
+            "date": "2026-08-05",
+            "price": 482.05,
+            "priceIndex": 96.23,
+            "sectorIndex": 100.04,
+            "volume": 49615800
+          },
+          {
+            "date": "2026-08-06",
+            "price": 489.28,
+            "priceIndex": 97.67,
+            "sectorIndex": 100.38,
+            "volume": 24675300
+          },
+          {
+            "date": "2026-08-07",
+            "price": 483.36,
+            "priceIndex": 96.49,
+            "sectorIndex": 102.41,
+            "volume": 26618800
+          },
+          {
+            "date": "2026-08-10",
+            "price": 469.56,
+            "priceIndex": 93.74,
+            "sectorIndex": 99.79,
+            "volume": 19656600
+          },
+          {
+            "date": "2026-08-11",
+            "price": 474.32,
+            "priceIndex": 94.69,
+            "sectorIndex": 100.7,
+            "volume": 18052500
+          },
+          {
+            "date": "2026-08-12",
+            "price": 482.93,
+            "priceIndex": 96.4,
+            "sectorIndex": 103.04,
+            "volume": 18628300
+          },
+          {
+            "date": "2026-08-13",
+            "price": 483.01,
+            "priceIndex": 96.42,
+            "sectorIndex": 103.82,
+            "volume": 18764900
+          },
+          {
+            "date": "2026-08-14",
+            "price": 514.39,
+            "priceIndex": 102.68,
+            "sectorIndex": 103.75,
+            "volume": 25570300
+          },
+          {
+            "date": "2026-08-17",
+            "price": 506.0,
+            "priceIndex": 101.01,
+            "sectorIndex": 105.39,
+            "volume": 20057600
+          },
+          {
+            "date": "2026-08-18",
+            "price": 484.39,
+            "priceIndex": 96.7,
+            "sectorIndex": 100.17,
+            "volume": 23721500
+          },
+          {
+            "date": "2026-08-19",
+            "price": 466.42,
+            "priceIndex": 93.11,
+            "sectorIndex": 97.96,
+            "volume": 19208400
+          },
+          {
+            "date": "2026-08-20",
+            "price": 469.46,
+            "priceIndex": 93.72,
+            "sectorIndex": 98.46,
+            "volume": 15178900
+          },
+          {
+            "date": "2026-08-21",
+            "price": 473.25,
+            "priceIndex": 94.47,
+            "sectorIndex": 98.03,
+            "volume": 14343900
+          },
+          {
+            "date": "2026-08-24",
+            "price": 456.75,
+            "priceIndex": 91.18,
+            "sectorIndex": 95.42,
+            "volume": 16602200
+          },
+          {
+            "date": "2026-08-25",
+            "price": 479.18,
+            "priceIndex": 95.66,
+            "sectorIndex": 96.9,
+            "volume": 19001400
+          },
+          {
+            "date": "2026-08-26",
+            "price": 480.93,
+            "priceIndex": 96.01,
+            "sectorIndex": 97.15,
+            "volume": 14348100
+          },
+          {
+            "date": "2026-08-27",
+            "price": 476.67,
+            "priceIndex": 95.16,
+            "sectorIndex": 99.04,
+            "volume": 16441800
+          },
+          {
+            "date": "2026-08-28",
+            "price": 465.58,
+            "priceIndex": 92.94,
+            "sectorIndex": 95.88,
+            "volume": 15373900
+          },
+          {
+            "date": "2026-08-31",
+            "price": 470.72,
+            "priceIndex": 93.97,
+            "sectorIndex": 96.33,
+            "volume": 12463000
+          },
+          {
+            "date": "2026-09-01",
+            "price": 459.61,
+            "priceIndex": 91.75,
+            "sectorIndex": 94.31,
+            "volume": 16212800
+          },
+          {
+            "date": "2026-09-02",
+            "price": 457.06,
+            "priceIndex": 91.24,
+            "sectorIndex": 94.52,
+            "volume": 11938800
+          },
+          {
+            "date": "2026-09-03",
+            "price": 456.16,
+            "priceIndex": 91.06,
+            "sectorIndex": 94.67,
+            "volume": 14868100
+          },
+          {
+            "date": "2026-09-04",
+            "price": 477.57,
+            "priceIndex": 95.33,
+            "sectorIndex": 97.99,
+            "volume": 19678700
+          },
+          {
+            "date": "2026-09-08",
+            "price": 505.74,
+            "priceIndex": 100.96,
+            "sectorIndex": 99.6,
+            "volume": 28166500
+          },
+          {
+            "date": "2026-09-09",
+            "price": 521.1,
+            "priceIndex": 104.02,
+            "sectorIndex": 100.28,
+            "volume": 22152400
+          },
+          {
+            "date": "2026-09-10",
+            "price": 503.6,
+            "priceIndex": 100.53,
+            "sectorIndex": 97.54,
+            "volume": 16005500
+          },
+          {
+            "date": "2026-09-11",
+            "price": 516.13,
+            "priceIndex": 103.03,
+            "sectorIndex": 99.35,
+            "volume": 19026200
+          },
+          {
+            "date": "2026-09-14",
+            "price": 493.41,
+            "priceIndex": 98.5,
+            "sectorIndex": 93.76,
+            "volume": 24810100
+          },
+          {
+            "date": "2026-09-15",
+            "price": 504.2,
+            "priceIndex": 100.65,
+            "sectorIndex": 94.03,
+            "volume": 17134000
+          },
+          {
+            "date": "2026-09-16",
+            "price": 512.5,
+            "priceIndex": 102.31,
+            "sectorIndex": 94.64,
+            "volume": 22317700
+          },
+          {
+            "date": "2026-09-17",
+            "price": 545.09,
+            "priceIndex": 108.81,
+            "sectorIndex": 97.85,
+            "volume": 28464700
+          },
+          {
+            "date": "2026-09-18",
+            "price": 559.82,
+            "priceIndex": 111.75,
+            "sectorIndex": 100.48,
+            "volume": 31867300
+          },
+          {
+            "date": "2026-09-21",
+            "price": 615.52,
+            "priceIndex": 122.87,
+            "sectorIndex": 105.44,
+            "volume": 44494300
+          },
+          {
+            "date": "2026-09-22",
+            "price": 623.77,
+            "priceIndex": 124.52,
+            "sectorIndex": 107.97,
+            "volume": 28282800
+          },
+          {
+            "date": "2026-09-23",
+            "price": 614.61,
+            "priceIndex": 122.69,
+            "sectorIndex": 106.64,
+            "volume": 16338200
+          },
+          {
+            "date": "2026-09-24",
+            "price": 629.26,
+            "priceIndex": 125.62,
+            "sectorIndex": 106.7,
+            "volume": 25318900
+          },
+          {
+            "date": "2026-09-25",
+            "price": 630.63,
+            "priceIndex": 125.89,
+            "sectorIndex": 107.95,
+            "volume": 17632100
+          },
+          {
+            "date": "2026-09-28",
+            "price": 607.87,
+            "priceIndex": 121.35,
+            "sectorIndex": 105.71,
+            "volume": 22124100
+          },
+          {
+            "date": "2026-09-29",
+            "price": 607.57,
+            "priceIndex": 121.29,
+            "sectorIndex": 106.96,
+            "volume": 16513900
+          },
+          {
+            "date": "2026-09-30",
+            "price": 611.76,
+            "priceIndex": 122.12,
+            "sectorIndex": 107.19,
+            "volume": 16749100
+          },
+          {
+            "date": "2026-10-01",
+            "price": 615.73,
+            "priceIndex": 122.91,
+            "sectorIndex": 108.64,
+            "volume": 17134500
+          },
+          {
+            "date": "2026-10-02",
+            "price": 633.91,
+            "priceIndex": 126.54,
+            "sectorIndex": 111.01,
+            "volume": 19865300
+          },
+          {
+            "date": "2026-10-05",
+            "price": 631.75,
+            "priceIndex": 126.11,
+            "sectorIndex": 111.12,
+            "volume": 13717500
+          },
+          {
+            "date": "2026-10-06",
+            "price": 649.42,
+            "priceIndex": 129.64,
+            "sectorIndex": 111.11,
+            "volume": 24245900
+          },
+          {
+            "date": "2026-10-07",
+            "price": 645.86,
+            "priceIndex": 128.93,
+            "sectorIndex": 109.86,
+            "volume": 18561100
+          },
+          {
+            "date": "2026-10-08",
+            "price": 620.68,
+            "priceIndex": 123.9,
+            "sectorIndex": 106.18,
+            "volume": 23488200
+          },
+          {
+            "date": "2026-10-09",
+            "price": 608.1,
+            "priceIndex": 121.39,
+            "sectorIndex": 105.45,
+            "volume": 13733300
+          },
+          {
+            "date": "2026-10-12",
+            "price": 594.24,
+            "priceIndex": 118.62,
+            "sectorIndex": 102.7,
+            "volume": 15379900
+          },
+          {
+            "date": "2026-10-13",
+            "price": 605.53,
+            "priceIndex": 120.88,
+            "sectorIndex": 102.53,
+            "volume": 17932700
+          },
+          {
+            "date": "2026-10-14",
+            "price": 570.82,
+            "priceIndex": 113.95,
+            "sectorIndex": 97.91,
+            "volume": 22319500
+          },
+          {
+            "date": "2026-10-15",
+            "price": 562.23,
+            "priceIndex": 112.23,
+            "sectorIndex": 97.02,
+            "volume": 28834600
+          },
+          {
+            "date": "2026-10-16",
+            "price": 528.75,
+            "priceIndex": 105.55,
+            "sectorIndex": 93.0,
+            "volume": 22575500
+          },
+          {
+            "date": "2026-10-19",
+            "price": 538.05,
+            "priceIndex": 107.41,
+            "sectorIndex": 94.61,
+            "volume": 20199700
+          },
+          {
+            "date": "2026-10-20",
+            "price": 534.74,
+            "priceIndex": 106.75,
+            "sectorIndex": 94.25,
+            "volume": 15187000
+          },
+          {
+            "date": "2026-10-21",
+            "price": 552.72,
+            "priceIndex": 110.34,
+            "sectorIndex": 96.2,
+            "volume": 17998600
+          },
+          {
+            "date": "2026-10-22",
+            "price": 507.93,
+            "priceIndex": 101.4,
+            "sectorIndex": 89.67,
+            "volume": 28007400
+          },
+          {
+            "date": "2026-10-23",
+            "price": 516.79,
+            "priceIndex": 103.16,
+            "sectorIndex": 90.14,
+            "volume": 15177900
+          },
+          {
+            "date": "2026-10-26",
+            "price": 531.28,
+            "priceIndex": 106.06,
+            "sectorIndex": 92.71,
+            "volume": 16796800
+          },
+          {
+            "date": "2026-10-27",
+            "price": 560.26,
+            "priceIndex": 111.84,
+            "sectorIndex": 96.34,
+            "volume": 20599900
+          },
+          {
+            "date": "2026-10-28",
+            "price": 578.44,
+            "priceIndex": 115.47,
+            "sectorIndex": 98.39,
+            "volume": 18848600
+          },
+          {
+            "date": "2026-10-29",
+            "price": 566.42,
+            "priceIndex": 113.07,
+            "sectorIndex": 96.86,
+            "volume": 16873300
+          },
+          {
+            "date": "2026-10-30",
+            "price": 504.8,
+            "priceIndex": 100.77,
+            "sectorIndex": 88.88,
+            "volume": 39697500
+          },
+          {
+            "date": "2026-11-02",
+            "price": 466.84,
+            "priceIndex": 93.19,
+            "sectorIndex": 85.51,
+            "volume": 32141000
+          },
+          {
+            "date": "2026-11-03",
+            "price": 483.9,
+            "priceIndex": 96.6,
+            "sectorIndex": 87.65,
+            "volume": 35255100
+          },
+          {
+            "date": "2026-11-04",
+            "price": 488.78,
+            "priceIndex": 97.57,
+            "sectorIndex": 84.9,
+            "volume": 50984800
+          },
+          {
+            "date": "2026-11-05",
+            "price": 404.4,
+            "priceIndex": 80.73,
+            "sectorIndex": 74.59,
+            "volume": 71237400
+          },
+          {
+            "date": "2026-11-06",
+            "price": 449.04,
+            "priceIndex": 89.64,
+            "sectorIndex": 77.21,
+            "volume": 45759800
+          },
+          {
+            "date": "2026-11-09",
+            "price": 508.58,
+            "priceIndex": 101.53,
+            "sectorIndex": 82.99,
+            "volume": 51261000
+          },
+          {
+            "date": "2026-11-10",
+            "price": 515.21,
+            "priceIndex": 102.85,
+            "sectorIndex": 82.9,
+            "volume": 47159100
+          },
+          {
+            "date": "2026-11-11",
+            "price": 552.9,
+            "priceIndex": 110.37,
+            "sectorIndex": 87.88,
+            "volume": 45872800
+          },
+          {
+            "date": "2026-11-12",
+            "price": 585.3,
+            "priceIndex": 116.84,
+            "sectorIndex": 87.65,
+            "volume": 55411500
+          },
+          {
+            "date": "2026-11-13",
+            "price": 534.06,
+            "priceIndex": 106.61,
+            "sectorIndex": 84.43,
+            "volume": 49387600
+          },
+          {
+            "date": "2026-11-16",
+            "price": 504.28,
+            "priceIndex": 100.67,
+            "sectorIndex": 79.86,
+            "volume": 37115600
+          },
+          {
+            "date": "2026-11-17",
+            "price": 503.41,
+            "priceIndex": 100.49,
+            "sectorIndex": 80.0,
+            "volume": 36294700
+          },
+          {
+            "date": "2026-11-18",
+            "price": 530.14,
+            "priceIndex": 105.83,
+            "sectorIndex": 80.22,
+            "volume": 34028600
+          },
+          {
+            "date": "2026-11-19",
+            "price": 489.19,
+            "priceIndex": 97.65,
+            "sectorIndex": 78.01,
+            "volume": 71660700
+          },
+          {
+            "date": "2026-11-20",
+            "price": 424.39,
+            "priceIndex": 84.72,
+            "sectorIndex": 69.78,
+            "volume": 70280900
+          },
+          {
+            "date": "2026-11-23",
+            "price": 453.46,
+            "priceIndex": 90.52,
+            "sectorIndex": 79.3,
+            "volume": 54000600
+          },
+          {
+            "date": "2026-11-24",
+            "price": 413.27,
+            "priceIndex": 82.5,
+            "sectorIndex": 72.74,
+            "volume": 46230400
+          },
+          {
+            "date": "2026-11-25",
+            "price": 406.03,
+            "priceIndex": 81.05,
+            "sectorIndex": 72.37,
+            "volume": 51632000
+          },
+          {
+            "date": "2026-11-27",
+            "price": 424.54,
+            "priceIndex": 84.75,
+            "sectorIndex": 75.82,
+            "volume": 22329200
+          },
+          {
+            "date": "2026-11-30",
+            "price": 427.78,
+            "priceIndex": 85.4,
+            "sectorIndex": 77.99,
+            "volume": 28664100
+          },
+          {
+            "date": "2026-12-01",
+            "price": 463.7,
+            "priceIndex": 92.57,
+            "sectorIndex": 81.92,
+            "volume": 29855700
+          },
+          {
+            "date": "2026-12-02",
+            "price": 457.75,
+            "priceIndex": 91.38,
+            "sectorIndex": 79.83,
+            "volume": 23123900
+          },
+          {
+            "date": "2026-12-03",
+            "price": 490.43,
+            "priceIndex": 97.9,
+            "sectorIndex": 83.3,
+            "volume": 28221400
+          },
+          {
+            "date": "2026-12-04",
+            "price": 451.14,
+            "priceIndex": 90.06,
+            "sectorIndex": 77.81,
+            "volume": 34571500
+          }
+        ],
+        "score": 77.3,
+        "zone": "distribution_risk",
+        "label": "派发风险",
+        "evidence": [
+          "买入评级高度一致",
+          "目标价隐含空间偏乐观",
+          "股价走弱但评级尚未松动"
+        ],
+        "metrics": {
+          "bullishShare": 87.0,
+          "bullishShare3mAgo": 80.4,
+          "targetMean": 646.82,
+          "targetMedian": 650.0,
+          "targetLow": 500.0,
+          "targetHigh": 1250.0,
+          "targetUpside": 43.4,
+          "return5d": 6.3,
+          "return20d": 11.6,
+          "drawdown3m": -30.5,
+          "targetRaises45d": 9,
+          "targetCuts45d": 4,
+          "analystCount": 49,
+          "epsChange30d": 10.5,
+          "epsChange60d": 10.6,
+          "revenueChange30d": 4.3,
+          "revenueChange60d": 30.6
+        },
+        "expectations": {
+          "primaryPeriod": "0q",
+          "primary": {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": {
+              "current": 2.93078,
+              "value30dAgo": 2.65307,
+              "value60dAgo": 2.64876,
+              "change30d": 10.5,
+              "change60d": 10.6
+            },
+            "revenue": {
+              "current": 17056738549.0,
+              "value30dAgo": 16356599390.0,
+              "value60dAgo": 13058084460.0,
+              "change30d": 4.3,
+              "change60d": 30.6,
+              "historyStatus": "ready"
+            }
+          },
+          "periods": [
+            {
+              "period": "0q",
+              "endDate": "2026-12-31",
+              "eps": {
+                "current": 2.93078,
+                "value30dAgo": 2.65307,
+                "value60dAgo": 2.64876,
+                "change30d": 10.5,
+                "change60d": 10.6
+              },
+              "revenue": {
+                "current": 17056738549.0,
+                "value30dAgo": 16356599390.0,
+                "value60dAgo": 13058084460.0,
+                "change30d": 4.3,
+                "change60d": 30.6,
+                "historyStatus": "ready"
+              }
+            },
+            {
+              "period": "+1q",
+              "endDate": "2027-03-31",
+              "eps": {
+                "current": 3.30481,
+                "value30dAgo": 3.0086,
+                "value60dAgo": 2.95575,
+                "change30d": 9.8,
+                "change60d": 11.8
+              },
+              "revenue": {
+                "current": 19095846480.0,
+                "value30dAgo": null,
+                "value60dAgo": null,
+                "change30d": null,
+                "change60d": null,
+                "historyStatus": "collecting"
+              }
+            },
+            {
+              "period": "0y",
+              "endDate": "2026-12-31",
+              "eps": {
+                "current": 8.08682,
+                "value30dAgo": 8.08643,
+                "value60dAgo": 7.61007,
+                "change30d": 0.0,
+                "change60d": 6.3
+              },
+              "revenue": {
+                "current": 52234356790.0,
+                "value30dAgo": null,
+                "value60dAgo": null,
+                "change30d": null,
+                "change60d": null,
+                "historyStatus": "collecting"
+              }
+            },
+            {
+              "period": "+1y",
+              "endDate": "2027-12-31",
+              "eps": {
+                "current": 17.60615,
+                "value30dAgo": 17.48335,
+                "value60dAgo": 15.72189,
+                "change30d": 0.7,
+                "change60d": 12.0
+              },
+              "revenue": {
+                "current": 95767106830.0,
+                "value30dAgo": null,
+                "value60dAgo": null,
+                "change30d": null,
+                "change60d": null,
+                "historyStatus": "collecting"
+              }
+            }
+          ],
+          "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
+        },
+        "scoreChange7d": -5.5,
+        "historyStatus": {
+          "points": 60,
+          "firstDate": "2026-08-04",
+          "lastDate": "2026-12-04",
+          "revenue30dReady": true,
+          "revenue60dReady": true
+        },
+        "dailyHistory": [
+          {
+            "date": "2026-08-04",
+            "ticker": "AMD",
+            "score": 50.0,
+            "zone": "watch",
+            "currentPrice": 524.42,
+            "targetMean": 579.11,
+            "targetMedian": 600.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.6107,
+            "revenueEstimate": 11305415290.0,
+            "targetRaises45d": 15,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-07",
+            "ticker": "AMD",
+            "score": 57.7,
+            "zone": "watch",
+            "currentPrice": 489.28,
+            "targetMean": 579.11,
+            "targetMedian": 600.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.85947,
+            "revenueEstimate": 12513776650.0,
+            "targetRaises45d": 21,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-10",
+            "ticker": "AMD",
+            "score": 64.4,
+            "zone": "crowded",
+            "currentPrice": 477.81,
+            "targetMean": 613.33,
+            "targetMedian": 615.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 21,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-11",
+            "ticker": "AMD",
+            "score": 66.5,
+            "zone": "crowded",
+            "currentPrice": 469.56,
+            "targetMean": 613.33,
+            "targetMedian": 615.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 21,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-12",
+            "ticker": "AMD",
+            "score": 68.2,
+            "zone": "crowded",
+            "currentPrice": 474.32,
+            "targetMean": 613.33,
+            "targetMedian": 615.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 21,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-13",
+            "ticker": "AMD",
+            "score": 63.2,
+            "zone": "crowded",
+            "currentPrice": 482.93,
+            "targetMean": 613.33,
+            "targetMedian": 615.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 21,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-14",
+            "ticker": "AMD",
+            "score": 63.2,
+            "zone": "crowded",
+            "currentPrice": 483.01,
+            "targetMean": 613.33,
+            "targetMedian": 615.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 20,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-17",
+            "ticker": "AMD",
+            "score": 56.6,
+            "zone": "watch",
+            "currentPrice": 512.33,
+            "targetMean": 612.84,
+            "targetMedian": 610.0,
+            "bullishShare": 80.8,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 19,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-20",
+            "ticker": "AMD",
+            "score": 68.6,
+            "zone": "crowded",
+            "currentPrice": 466.42,
+            "targetMean": 612.84,
+            "targetMedian": 610.0,
+            "bullishShare": 80.8,
+            "epsEstimate": 1.92529,
+            "revenueEstimate": 12992722440.0,
+            "targetRaises45d": 19,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-22",
+            "ticker": "AMD",
+            "score": 68.0,
+            "zone": "crowded",
+            "currentPrice": 473.25,
+            "targetMean": 614.43,
+            "targetMedian": 610.0,
+            "bullishShare": 80.8,
+            "epsEstimate": 1.92568,
+            "revenueEstimate": 12995229740.0,
+            "targetRaises45d": 18,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-24",
+            "ticker": "AMD",
+            "score": 68.2,
+            "zone": "crowded",
+            "currentPrice": 473.25,
+            "targetMean": 613.09,
+            "targetMedian": 605.0,
+            "bullishShare": 81.1,
+            "epsEstimate": 1.92604,
+            "revenueEstimate": 12995967440.0,
+            "targetRaises45d": 18,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-25",
+            "ticker": "AMD",
+            "score": 73.4,
+            "zone": "crowded",
+            "currentPrice": 456.75,
+            "targetMean": 613.09,
+            "targetMedian": 605.0,
+            "bullishShare": 81.1,
+            "epsEstimate": 1.92604,
+            "revenueEstimate": 12995967440.0,
+            "targetRaises45d": 17,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-26",
+            "ticker": "AMD",
+            "score": 64.7,
+            "zone": "crowded",
+            "currentPrice": 479.18,
+            "targetMean": 613.09,
+            "targetMedian": 605.0,
+            "bullishShare": 81.1,
+            "epsEstimate": 1.92604,
+            "revenueEstimate": 12995967440.0,
+            "targetRaises45d": 18,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-27",
+            "ticker": "AMD",
+            "score": 63.1,
+            "zone": "crowded",
+            "currentPrice": 480.93,
+            "targetMean": 613.84,
+            "targetMedian": 610.0,
+            "bullishShare": 79.6,
+            "epsEstimate": 1.92527,
+            "revenueEstimate": 12992598210.0,
+            "targetRaises45d": 18,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-09-04",
+            "ticker": "AMD",
+            "score": 69.3,
+            "zone": "crowded",
+            "currentPrice": 456.16,
+            "targetMean": 613.84,
+            "targetMedian": 610.0,
+            "bullishShare": 79.6,
+            "epsEstimate": 1.92527,
+            "revenueEstimate": 12992598210.0,
+            "targetRaises45d": 15,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-09-25",
+            "ticker": "AMD",
+            "score": 41.4,
+            "zone": "watch",
+            "currentPrice": 629.26,
+            "targetMean": 616.51,
+            "targetMedian": 616.0,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92579,
+            "revenueEstimate": 12997554620.0,
+            "targetRaises45d": 1,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-05",
+            "ticker": "AMD",
+            "score": 41.6,
+            "zone": "watch",
+            "currentPrice": 631.71,
+            "targetMean": 622.01,
+            "targetMedian": 616.0,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92938,
+            "revenueEstimate": 13060086750.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-06",
+            "ticker": "AMD",
+            "score": 41.4,
+            "zone": "watch",
+            "currentPrice": 656.14,
+            "targetMean": 629.21,
+            "targetMedian": 620.0,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-07",
+            "ticker": "AMD",
+            "score": 41.9,
+            "zone": "watch",
+            "currentPrice": 643.23,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-08",
+            "ticker": "AMD",
+            "score": 42.8,
+            "zone": "watch",
+            "currentPrice": 632.41,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-09",
+            "ticker": "AMD",
+            "score": 46.7,
+            "zone": "watch",
+            "currentPrice": 611.19,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-12",
+            "ticker": "AMD",
+            "score": 52.6,
+            "zone": "watch",
+            "currentPrice": 590.48,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-13",
+            "ticker": "AMD",
+            "score": 52.9,
+            "zone": "watch",
+            "currentPrice": 600.88,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-14",
+            "ticker": "AMD",
+            "score": 61.5,
+            "zone": "crowded",
+            "currentPrice": 572.91,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.92939,
+            "revenueEstimate": 13058084460.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-15",
+            "ticker": "AMD",
+            "score": 68.2,
+            "zone": "crowded",
+            "currentPrice": 539.19,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93339,
+            "revenueEstimate": 13072358150.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-16",
+            "ticker": "AMD",
+            "score": 64.1,
+            "zone": "crowded",
+            "currentPrice": 542.96,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93339,
+            "revenueEstimate": 13072358150.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-19",
+            "ticker": "AMD",
+            "score": 58.8,
+            "zone": "watch",
+            "currentPrice": 547.53,
+            "targetMean": 627.65,
+            "targetMedian": 631.0,
+            "bullishShare": 80.4,
+            "epsEstimate": 1.93339,
+            "revenueEstimate": 13072358150.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-20",
+            "ticker": "AMD",
+            "score": 64.2,
+            "zone": "crowded",
+            "currentPrice": 541.37,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93439,
+            "revenueEstimate": 13077900250.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-21",
+            "ticker": "AMD",
+            "score": 56.3,
+            "zone": "watch",
+            "currentPrice": 546.42,
+            "targetMean": 636.21,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93464,
+            "revenueEstimate": 13077889730.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-22",
+            "ticker": "AMD",
+            "score": 64.7,
+            "zone": "crowded",
+            "currentPrice": 518.15,
+            "targetMean": 637.61,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93464,
+            "revenueEstimate": 13077889730.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-23",
+            "ticker": "AMD",
+            "score": 65.3,
+            "zone": "crowded",
+            "currentPrice": 516.4,
+            "targetMean": 637.61,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93464,
+            "revenueEstimate": 13077889730.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-26",
+            "ticker": "AMD",
+            "score": 60.1,
+            "zone": "crowded",
+            "currentPrice": 528.83,
+            "targetMean": 637.61,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93464,
+            "revenueEstimate": 13077889730.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-27",
+            "ticker": "AMD",
+            "score": 54.6,
+            "zone": "watch",
+            "currentPrice": 555.54,
+            "targetMean": 637.61,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93464,
+            "revenueEstimate": 13077889730.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-28",
+            "ticker": "AMD",
+            "score": 52.4,
+            "zone": "watch",
+            "currentPrice": 567.0,
+            "targetMean": 637.61,
+            "targetMedian": 635.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93464,
+            "revenueEstimate": 13077889730.0,
+            "targetRaises45d": 6,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-29",
+            "ticker": "AMD",
+            "score": 51.4,
+            "zone": "watch",
+            "currentPrice": 573.37,
+            "targetMean": 640.21,
+            "targetMedian": 640.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93659,
+            "revenueEstimate": 13083021310.0,
+            "targetRaises45d": 6,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-30",
+            "ticker": "AMD",
+            "score": 67.2,
+            "zone": "crowded",
+            "currentPrice": 511.37,
+            "targetMean": 640.21,
+            "targetMedian": 640.5,
+            "bullishShare": 80.0,
+            "epsEstimate": 1.93659,
+            "revenueEstimate": 13083021310.0,
+            "targetRaises45d": 6,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-02",
+            "ticker": "AMD",
+            "score": 79.4,
+            "zone": "distribution_risk",
+            "currentPrice": 472.35,
+            "targetMean": 645.82,
+            "targetMedian": 641.0,
+            "bullishShare": 81.5,
+            "epsEstimate": 1.93863,
+            "revenueEstimate": 13092087100.0,
+            "targetRaises45d": 7,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-03",
+            "ticker": "AMD",
+            "score": 76.3,
+            "zone": "distribution_risk",
+            "currentPrice": 490.74,
+            "targetMean": 649.38,
+            "targetMedian": 640.5,
+            "bullishShare": 81.1,
+            "epsEstimate": 1.94491,
+            "revenueEstimate": 13093900260.0,
+            "targetRaises45d": 7,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-04",
+            "ticker": "AMD",
+            "score": 76.2,
+            "zone": "distribution_risk",
+            "currentPrice": 486.58,
+            "targetMean": 648.24,
+            "targetMedian": 640.5,
+            "bullishShare": 81.1,
+            "epsEstimate": 2.94829,
+            "revenueEstimate": 16356599390.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 2
+          },
+          {
+            "date": "2026-11-05",
+            "ticker": "AMD",
+            "score": 78.7,
+            "zone": "distribution_risk",
+            "currentPrice": 418.31,
+            "targetMean": 648.24,
+            "targetMedian": 640.5,
+            "bullishShare": 81.1,
+            "epsEstimate": 2.94829,
+            "revenueEstimate": 16356599390.0,
+            "targetRaises45d": 13,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-06",
+            "ticker": "AMD",
+            "score": 77.7,
+            "zone": "distribution_risk",
+            "currentPrice": 442.63,
+            "targetMean": 648.24,
+            "targetMedian": 640.5,
+            "bullishShare": 81.1,
+            "epsEstimate": 2.93982,
+            "revenueEstimate": 16356599390.0,
+            "targetRaises45d": 13,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-09",
+            "ticker": "AMD",
+            "score": 67.4,
+            "zone": "crowded",
+            "currentPrice": 509.59,
+            "targetMean": 658.53,
+            "targetMedian": 650.0,
+            "bullishShare": 86.8,
+            "epsEstimate": 2.92891,
+            "revenueEstimate": 17056045360.0,
+            "targetRaises45d": 12,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-10",
+            "ticker": "AMD",
+            "score": 66.2,
+            "zone": "crowded",
+            "currentPrice": 508.69,
+            "targetMean": 657.49,
+            "targetMedian": 650.0,
+            "bullishShare": 84.9,
+            "epsEstimate": 2.92736,
+            "revenueEstimate": 17055182990.0,
+            "targetRaises45d": 12,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-11",
+            "ticker": "AMD",
+            "score": 55.7,
+            "zone": "watch",
+            "currentPrice": 556.2,
+            "targetMean": 657.49,
+            "targetMedian": 650.0,
+            "bullishShare": 84.9,
+            "epsEstimate": 2.92736,
+            "revenueEstimate": 17055182990.0,
+            "targetRaises45d": 12,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-12",
+            "ticker": "AMD",
+            "score": 51.6,
+            "zone": "watch",
+            "currentPrice": 577.62,
+            "targetMean": 658.53,
+            "targetMedian": 650.0,
+            "bullishShare": 84.9,
+            "epsEstimate": 2.92736,
+            "revenueEstimate": 17055182990.0,
+            "targetRaises45d": 12,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-13",
+            "ticker": "AMD",
+            "score": 63.7,
+            "zone": "crowded",
+            "currentPrice": 528.18,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 87.0,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055313180.0,
+            "targetRaises45d": 13,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-16",
+            "ticker": "AMD",
+            "score": 68.6,
+            "zone": "crowded",
+            "currentPrice": 506.18,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 87.0,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055313180.0,
+            "targetRaises45d": 13,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-17",
+            "ticker": "AMD",
+            "score": 71.5,
+            "zone": "crowded",
+            "currentPrice": 493.66,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 87.0,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055205070.0,
+            "targetRaises45d": 13,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-18",
+            "ticker": "AMD",
+            "score": 66.1,
+            "zone": "crowded",
+            "currentPrice": 517.43,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 87.0,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055205070.0,
+            "targetRaises45d": 13,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-19",
+            "ticker": "AMD",
+            "score": 81.7,
+            "zone": "distribution_risk",
+            "currentPrice": 480.51,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 87.0,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055205070.0,
+            "targetRaises45d": 12,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-20",
+            "ticker": "AMD",
+            "score": 83.1,
+            "zone": "distribution_risk",
+            "currentPrice": 432.97,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 87.0,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055205070.0,
+            "targetRaises45d": 11,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-23",
+            "ticker": "AMD",
+            "score": 79.2,
+            "zone": "distribution_risk",
+            "currentPrice": 453.46,
+            "targetMean": 657.74,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055205070.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-24",
+            "ticker": "AMD",
+            "score": 84.3,
+            "zone": "distribution_risk",
+            "currentPrice": 411.33,
+            "targetMean": 656.21,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.92794,
+            "revenueEstimate": 17055205070.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-25",
+            "ticker": "AMD",
+            "score": 84.3,
+            "zone": "distribution_risk",
+            "currentPrice": 404.84,
+            "targetMean": 649.89,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-26",
+            "ticker": "AMD",
+            "score": 84.3,
+            "zone": "distribution_risk",
+            "currentPrice": 406.03,
+            "targetMean": 649.89,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-27",
+            "ticker": "AMD",
+            "score": 82.8,
+            "zone": "distribution_risk",
+            "currentPrice": 424.54,
+            "targetMean": 649.89,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-11-30",
+            "ticker": "AMD",
+            "score": 81.3,
+            "zone": "distribution_risk",
+            "currentPrice": 427.78,
+            "targetMean": 646.82,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-12-02",
+            "ticker": "AMD",
+            "score": 78.1,
+            "zone": "distribution_risk",
+            "currentPrice": 463.7,
+            "targetMean": 646.82,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-12-03",
+            "ticker": "AMD",
+            "score": 71.6,
+            "zone": "crowded",
+            "currentPrice": 490.31,
+            "targetMean": 646.82,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          },
+          {
+            "date": "2026-12-04",
+            "ticker": "AMD",
+            "score": 79.5,
+            "zone": "distribution_risk",
+            "currentPrice": 448.94,
+            "targetMean": 646.82,
+            "targetMedian": 650.0,
+            "bullishShare": 88.9,
+            "epsEstimate": 2.93078,
+            "revenueEstimate": 17056738549.0,
+            "targetRaises45d": 10,
+            "targetCuts45d": 4
+          }
+        ],
+        "expectationDivergence": {
+          "status": "clear",
+          "label": "盈利预期未与目标价形成负向背离",
+          "epsDown": false,
+          "revenueDown": false
+        }
+      },
+      {
         "ticker": "MRVL",
         "company": "Marvell",
         "currentPrice": 151.91,
@@ -8993,7 +8789,7 @@
           "epsChange30d": 7.9,
           "epsChange60d": 8.3,
           "revenueChange30d": -0.1,
-          "revenueChange60d": 0.1
+          "revenueChange60d": 0.0
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -9010,9 +8806,9 @@
             "revenue": {
               "current": 3152214940.0,
               "value30dAgo": 3155914360.0,
-              "value60dAgo": 3149223250.0,
+              "value60dAgo": 3151302100.0,
               "change30d": -0.1,
-              "change60d": 0.1,
+              "change60d": 0.0,
               "historyStatus": "ready"
             }
           },
@@ -9030,9 +8826,9 @@
               "revenue": {
                 "current": 3152214940.0,
                 "value30dAgo": 3155914360.0,
-                "value60dAgo": 3149223250.0,
+                "value60dAgo": 3151302100.0,
                 "change30d": -0.1,
-                "change60d": 0.1,
+                "change60d": 0.0,
                 "historyStatus": "ready"
               }
             },
@@ -9996,8 +9792,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 52,
-          "label": "股价已先跌52天，机构尚未下调"
+          "waitingDays": 53,
+          "label": "股价已先跌53天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -11047,7 +10843,7 @@
           "epsChange30d": 58.5,
           "epsChange60d": 73.1,
           "revenueChange30d": 13.0,
-          "revenueChange60d": 36.6
+          "revenueChange60d": 36.9
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -11064,9 +10860,9 @@
             "revenue": {
               "current": 20453681600.0,
               "value30dAgo": 18102682930.0,
-              "value60dAgo": 14971092730.0,
+              "value60dAgo": 14941898910.0,
               "change30d": 13.0,
-              "change60d": 36.6,
+              "change60d": 36.9,
               "historyStatus": "ready"
             }
           },
@@ -11084,9 +10880,9 @@
               "revenue": {
                 "current": 20453681600.0,
                 "value30dAgo": 18102682930.0,
-                "value60dAgo": 14971092730.0,
+                "value60dAgo": 14941898910.0,
                 "change30d": 13.0,
-                "change60d": 36.6,
+                "change60d": 36.9,
                 "historyStatus": "ready"
               }
             },
@@ -14524,8 +14320,8 @@
     {
       "id": "ust10y",
       "name": "10年期美债",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-04T19:59:54+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -14533,8 +14329,8 @@
     {
       "id": "move",
       "name": "债券波动率",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-04T21:17:15+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/"
@@ -14542,8 +14338,8 @@
     {
       "id": "spx",
       "name": "标普500",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-04T21:45:25+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -14551,8 +14347,8 @@
     {
       "id": "vix",
       "name": "股市恐慌",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-04T21:15:01+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -14567,7 +14363,12 @@
       "sourceUrl": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     }
   ],
-  "errors": {},
+  "errors": {
+    "event_tariff": "HTTP Error 503: ",
+    "event_technology": "HTTP Error 503: ",
+    "event_fiscal": "HTTP Error 503: ",
+    "event_geopolitical": "HTTP Error 503: "
+  },
   "method": {
     "weights": "民调25% / 标普20% / 美债15% / MOVE15% / VIX15% / CPI Nowcast10%",
     "marketRefresh": "5分钟缓存，跟随最近交易时点",
