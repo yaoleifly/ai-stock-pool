@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T22:28:22.973293+00:00",
+  "asOf": "2026-12-09T07:44:31.909874+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -14,12 +14,12 @@
       "id": "approval",
       "name": "净支持率",
       "weight": 0.25,
-      "pressureScore": 83.1,
-      "value": "-23.4pt",
-      "changeLabel": "较约30日前 -10.4pt",
+      "pressureScore": 83.0,
+      "value": "-23.3pt",
+      "changeLabel": "较约30日前 -10.3pt",
       "direction": "净支持率下降增加压力",
       "interpretation": "民调越弱，强硬政策的政治承受空间越小。",
-      "updatedAt": "2026-12-07T12:00:00+00:00",
+      "updatedAt": "2026-12-08T12:00:00+00:00",
       "freshness": "current",
       "freshnessLabel": "跟随源站更新",
       "sourceName": "Pollfinity 聚合 · 25项有效民调",
@@ -46,7 +46,7 @@
       "id": "move",
       "name": "债券波动率",
       "weight": 0.15,
-      "pressureScore": 72.7,
+      "pressureScore": 73.0,
       "value": "93.51",
       "changeLabel": "近5日 +2.96",
       "direction": "指数上升增加压力",
@@ -111,7 +111,7 @@
     {
       "id": "political",
       "name": "政治承受力",
-      "score": 83.1,
+      "score": 83.0,
       "components": [
         "净支持率"
       ],
@@ -131,7 +131,7 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 80.3,
+      "score": 80.4,
       "components": [
         "MOVE",
         "标普500",
@@ -155,7 +155,7 @@
     {
       "date": "2026-10-19",
       "label": "10.19",
-      "value": 82.6
+      "value": 82.5
     },
     {
       "date": "2026-10-26",
@@ -213,13 +213,6 @@
           "phase": "softening"
         },
         {
-          "title": "U.S. and Canada fall deeper into a trade war with new tariffs as talks collapse and blame is spread - PBS",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVDN2eGVOR2h1MFk2STNSRVdmUFpZNEJkNFh5OFQ3bXhHMTJvX3FSMFJDMHRYU2tTYWtRblBvVlk0bG91U1NFc1dkNUpraUU4RDlOLU40WlRhQWRHcTMzei10WXFObmxmUFc1UlNyamo4Rm9KLUsxdjBBd3UyNTQ4XzgtLTAweXhhbkVxbVpXdDJVR0NqWXcwRHJZSWEzT3cyV3NvZDBrME5RaHJhcmZGLU02d19LUGZSaGoxRE1KLTNRU1pnTEN30gHMAUFVX3lxTE9EQXNMVUNIbXptQi1QTkFCelkwdXo0aW91bHR1dGlzQWdjRDlZeTVwLTI2eU1qRUxaeUhOQkN2SzMxRThFR2MwUW1VUGV4X1NTaE5ZVEFZMWFZc2xCdmRLTUJNeWJ4aU1CaUUzcl9pLVd3M1VBU0lXN195TDI1UnBHWFBXeWZEWlRMNlE5WVpWREVtWXJmWFFEU2ZEQ1JUeXlsY09vcDkwNGR3b2pHMk5Wa1hlb281cFg2Zkt6VUJNeVRfR3FzOE91QXpWSQ?oc=5",
-          "source": "PBS",
-          "publishedAt": "2026-08-22T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
           "title": "Tariffs on Hold as Trump Claims Deal With Canada Is Near - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDQ4MzBmeUdBV0VLNnNTVXFKU3NkUVowYXZxVE5nNTJiYU9YT1dWOWRhdEg3ZG5NelNqSW55clZsb0lXbVdvOFQyVDdodGEzandYQ1BDUGZTbmc1eUU4c3pNUGlMUFc1b2Z1d0xQdGpEVHhzQnhNa1ZUdGNJZFREdVpyZmpkUQ?oc=5",
           "source": "The New York Times",
@@ -227,10 +220,17 @@
           "phase": "escalation"
         },
         {
-          "title": "Canada demand for trucks tariff relief imperiled trade talks - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXR3V0lJYkt5dk1reXVLcVpkdGhwcERTb1FvYjVKSWZlY0ZlbTlYZ25nbmdVR05NS2pLRlc0MTNORmg1ZWVBVGRycUp0eHpVQ1ZGZUluTDBDT2pVLVR2ZVVsaVJZd3h4cnY1Qng4SlJFYWl1SzAxTkZxSVdvaUZMNjRsMjI?oc=5",
-          "source": "Fortune",
+          "title": "U.S. and Canada fall deeper into a trade war with new tariffs as talks collapse and blame is spread - PBS",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVDN2eGVOR2h1MFk2STNSRVdmUFpZNEJkNFh5OFQ3bXhHMTJvX3FSMFJDMHRYU2tTYWtRblBvVlk0bG91U1NFc1dkNUpraUU4RDlOLU40WlRhQWRHcTMzei10WXFObmxmUFc1UlNyamo4Rm9KLUsxdjBBd3UyNTQ4XzgtLTAweXhhbkVxbVpXdDJVR0NqWXcwRHJZSWEzT3cyV3NvZDBrME5RaHJhcmZGLU02d19LUGZSaGoxRE1KLTNRU1pnTEN30gHMAUFVX3lxTE9EQXNMVUNIbXptQi1QTkFCelkwdXo0aW91bHR1dGlzQWdjRDlZeTVwLTI2eU1qRUxaeUhOQkN2SzMxRThFR2MwUW1VUGV4X1NTaE5ZVEFZMWFZc2xCdmRLTUJNeWJ4aU1CaUUzcl9pLVd3M1VBU0lXN195TDI1UnBHWFBXeWZEWlRMNlE5WVpWREVtWXJmWFFEU2ZEQ1JUeXlsY09vcDkwNGR3b2pHMk5Wa1hlb281cFg2Zkt6VUJNeVRfR3FzOE91QXpWSQ?oc=5",
+          "source": "PBS",
           "publishedAt": "2026-08-22T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Trump tariffs fallout: Companies without US factories threatened with duties up to 300% - Undercurrent News",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbDBwSXYtSDBMaGNCMXNiVm1QU0htVGlHU1FDVi1NVE5zai11TmpKc2hydkt1elpKVjZTOVhLNW56clZEZmNmRWtCb1hFYzdIWWdkOFFfeEZVUml0Vm1EaFllV1ZubjJrcUVuLVE5dkVVSEdG?oc=5",
+          "source": "Undercurrent News",
+          "publishedAt": "2026-08-11T07:00:00+00:00",
           "phase": "escalation"
         }
       ],
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-08T22:28:21.875353+00:00",
+      "updatedAt": "2026-12-09T07:44:31.027736+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-08T22:28:20.462845+00:00",
+      "updatedAt": "2026-12-09T07:44:30.970726+00:00",
       "phaseLabel": "软化/谈判",
       "pressureInteraction": "已出现软化措辞，需等待延期、豁免或正式协议确认。"
     },
@@ -303,8 +303,8 @@
       "name": "军事与地缘",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 4,
-        "softening": 4,
+        "escalation": 5,
+        "softening": 3,
         "execution": 0,
         "monitoring": 0
       },
@@ -314,6 +314,13 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3ZaTmR4OEVQWjVMZWRibUo2TGJTRDMtUVl6SmdLblprZlRsOXNPeTNvVmJRX2VUbU5JX3dCeXFfbUtqaExPa2pxZzByOEl4aDNNOThMajlXMnNHdFhFVlViTmIzTVZqMmh4RnVsMkdNTmV5ZGNVUThJYjZBRHpfdmFTY0QzYVpuUDdXUFl4c21VWDhvNWZib3NFbE00QQ?oc=5",
           "source": "CBS News",
           "publishedAt": "2026-08-30T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Trump signals shift to economic pressure on Iran over new military strikes - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUp2OWhnVmxOYkpZTTM5TEktOUY1REswc3Roc04zNDNKbDAwQl9ib2JhZ1QtbHY3UHJXc2JjVkNYam5WNVJPR1lNNnlmS3ZkX253WTJtRE9ESG1BdnVSanQxWk9MR2NDeG15dlpzaEZrTm1Rcnowc1RLRmlaSnNPVmJxRHBUU0M1RWlqNTlSYmtDbW1zRzVDZHNkSk5SR1RWMWFmeVVMUHBCNzlJeVZmXzEyeURfd015SmfSAb8BQVVfeXFMUFFkMFhlblVNbUtKdmNacEI5cHVJRjJJbW44VXFoQzkwNXozeEoxZHFIWHZ2aEllSGpEQkYwVXhQV210LUFsMUloaWFZVXlQdmJjcTBOb2JmdzlaWnVyQkcxSUd1eGFtMzRUaW1BaktraDBxcnJGZjNvSjBJSXpaMzJtLTBPcGgyaWE2ZHE1TkhkY19ZRXdqR1Vubk1JbVJJMDZ6d2w1dmwtVVZPb244OGtYeW1pRC1tN2p1b3BiZlU?oc=5",
+          "source": "Al Jazeera",
+          "publishedAt": "2026-08-10T07:00:00+00:00",
           "phase": "escalation"
         },
         {
@@ -329,13 +336,6 @@
           "source": "NBC News",
           "publishedAt": "2026-07-08T07:00:00+00:00",
           "phase": "softening"
-        },
-        {
-          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
-          "source": "BBC",
-          "publishedAt": "2026-07-08T07:00:00+00:00",
-          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-08T22:28:20.495396+00:00",
+      "updatedAt": "2026-12-09T07:44:31.073825+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -383,11 +383,11 @@
           "phase": "monitoring"
         },
         {
-          "title": "Virginians say Trump administration policies are making their lives more difficult - The Virginia Independent",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWJLeDNsRWpzUHNUV1hzSTZzcFVVbUE5b3ExSUczWGZTbmhGVjM4ZkNQN1EybVdrWG1hV0VwNXA2TktqWjBzekNTR2VON2M2NVV3bGRSRFZjcVltTHJTTmVWZE9nR0pRSjR6QmoxZU8ybnh0MGFNTEp4RTRCeGIyd1hIS1YybVAyb2VjMTJXRmhWbzNUcl9RLWUxZXdHczBNRF9IT1hqNzlnMDhVTFg1SnlIc2Z3S0FuLUUw?oc=5",
-          "source": "The Virginia Independent",
-          "publishedAt": "2026-03-25T07:00:00+00:00",
-          "phase": "monitoring"
+          "title": "Trump's tariffs are causing harm to American manufacturers instead of benefiting them - PBS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0ZTS1RRSng2bnJVYUs3NHNOdll3V1FGR2FrVnVqMENaRlJXNDZFY09xN0ZFN0Nla1pMTFo5RW5FOU90TXNXbDNWQ2lxV1JFWTYwUjZ5dV9VZGlQZmlXN0tMOGJ4N1RsYkJJVXFRRHZXWF9kZmhnd2NGaDVKMkM0Nmw2aWlQQzdOMHVuQzh1ZEFxMENNWlJfLVF2RkJpMGhlbXlXYm1uMExJRUZtUWIxb3B0MWVIWkIwcE1XWWdn?oc=5",
+          "source": "PBS",
+          "publishedAt": "2026-03-18T07:00:00+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-08T22:28:20.618051+00:00",
+      "updatedAt": "2026-12-09T07:44:31.211048+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-08T22:28:22.972028+00:00",
+    "asOf": "2026-12-09T07:44:31.908546+00:00",
     "aggregateScore": 70.5,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -1801,7 +1801,7 @@
             "price": 312.04,
             "priceIndex": 82.52,
             "sectorIndex": 74.95,
-            "volume": 23138535
+            "volume": 24071900
           }
         ],
         "score": 82.8,
@@ -1933,7 +1933,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 5.5,
+        "scoreChange7d": 8.0,
         "historyStatus": {
           "points": 62,
           "firstDate": "2026-08-04",
@@ -2841,8 +2841,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 55,
-          "label": "股价已先跌55天，机构尚未下调"
+          "waitingDays": 56,
+          "label": "股价已先跌56天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -4205,7 +4205,7 @@
             "price": 665.15,
             "priceIndex": 76.86,
             "sectorIndex": 74.95,
-            "volume": 24695853
+            "volume": 25006500
           }
         ],
         "score": 80.5,
@@ -4336,7 +4336,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 1.2,
+        "scoreChange7d": 3.2,
         "historyStatus": {
           "points": 62,
           "firstDate": "2026-08-04",
@@ -6627,7 +6627,7 @@
             "price": 418.96,
             "priceIndex": 83.2,
             "sectorIndex": 74.95,
-            "volume": 19587355
+            "volume": 19632300
           }
         ],
         "score": 79.9,
@@ -6654,7 +6654,7 @@
           "analystCount": 49,
           "epsChange30d": 10.5,
           "epsChange60d": 10.6,
-          "revenueChange30d": 4.3,
+          "revenueChange30d": 0.0,
           "revenueChange60d": 30.6
         },
         "expectations": {
@@ -6671,9 +6671,9 @@
             },
             "revenue": {
               "current": 17056738549.0,
-              "value30dAgo": 16356599390.0,
+              "value30dAgo": 17056045360.0,
               "value60dAgo": 13058084460.0,
-              "change30d": 4.3,
+              "change30d": 0.0,
               "change60d": 30.6,
               "historyStatus": "ready"
             }
@@ -6691,9 +6691,9 @@
               },
               "revenue": {
                 "current": 17056738549.0,
-                "value30dAgo": 16356599390.0,
+                "value30dAgo": 17056045360.0,
                 "value60dAgo": 13058084460.0,
-                "change30d": 4.3,
+                "change30d": 0.0,
                 "change60d": 30.6,
                 "historyStatus": "ready"
               }
@@ -6758,7 +6758,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -1.4,
+        "scoreChange7d": 1.8,
         "historyStatus": {
           "points": 62,
           "firstDate": "2026-08-04",
@@ -9049,7 +9049,7 @@
             "price": 146.79,
             "priceIndex": 75.3,
             "sectorIndex": 74.95,
-            "volume": 16690735
+            "volume": 16726700
           }
         ],
         "score": 67.3,
@@ -9180,7 +9180,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -2.3,
+        "scoreChange7d": 6.7,
         "historyStatus": {
           "points": 62,
           "firstDate": "2026-08-04",
@@ -10108,8 +10108,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 55,
-          "label": "股价已先跌55天，机构尚未下调"
+          "waitingDays": 56,
+          "label": "股价已先跌56天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -11131,7 +11131,7 @@
             "price": 22.34,
             "priceIndex": 93.75,
             "sectorIndex": 74.95,
-            "volume": 48751649
+            "volume": 49035300
           }
         ],
         "score": 61.0,
@@ -11158,7 +11158,7 @@
           "analystCount": 15,
           "epsChange30d": 58.5,
           "epsChange60d": 73.1,
-          "revenueChange30d": 13.0,
+          "revenueChange30d": 0.2,
           "revenueChange60d": 36.9
         },
         "expectations": {
@@ -11175,9 +11175,9 @@
             },
             "revenue": {
               "current": 20453681600.0,
-              "value30dAgo": 18102682930.0,
+              "value30dAgo": 20419001720.0,
               "value60dAgo": 14941898910.0,
-              "change30d": 13.0,
+              "change30d": 0.2,
               "change60d": 36.9,
               "historyStatus": "ready"
             }
@@ -11195,9 +11195,9 @@
               },
               "revenue": {
                 "current": 20453681600.0,
-                "value30dAgo": 18102682930.0,
+                "value30dAgo": 20419001720.0,
                 "value60dAgo": 14941898910.0,
-                "change30d": 13.0,
+                "change30d": 0.2,
                 "change60d": 36.9,
                 "historyStatus": "ready"
               }
@@ -13553,7 +13553,7 @@
             "price": 129.86,
             "priceIndex": 63.88,
             "sectorIndex": 74.95,
-            "volume": 229869305
+            "volume": 230735700
           }
         ],
         "score": 51.8,
@@ -13595,7 +13595,7 @@
             },
             "revenue": {
               "current": 130267793180.0,
-              "value30dAgo": 108976833310.0,
+              "value30dAgo": 108985899980.0,
               "value60dAgo": 108976837760.0,
               "change30d": 19.5,
               "change60d": 19.5,
@@ -13615,7 +13615,7 @@
               },
               "revenue": {
                 "current": 130267793180.0,
-                "value30dAgo": 108976833310.0,
+                "value30dAgo": 108985899980.0,
                 "value60dAgo": 108976837760.0,
                 "change30d": 19.5,
                 "change60d": 19.5,
@@ -13682,7 +13682,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 1.4,
+        "scoreChange7d": 1.9,
         "historyStatus": {
           "points": 62,
           "firstDate": "2026-08-04",
@@ -14685,7 +14685,7 @@
       "name": "净支持率",
       "freshness": "current",
       "freshnessLabel": "跟随源站更新",
-      "updatedAt": "2026-12-07T12:00:00+00:00",
+      "updatedAt": "2026-12-08T12:00:00+00:00",
       "sourceName": "Pollfinity 聚合 · 25项有效民调",
       "sourceUrl": "https://pollfinity.com/averages"
     },
