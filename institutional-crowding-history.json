@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-11T02:32:43.175739+00:00",
+  "updatedAt": "2026-12-12T02:24:12.962711+00:00",
   "benchmark": "SOXX",
   "snapshots": [
     {
@@ -5432,6 +5432,91 @@
           "score": 61.0,
           "zone": "crowded",
           "currentPrice": 22.37,
+          "targetMean": 43.6,
+          "targetMedian": 45.0,
+          "bullishShare": 22.2,
+          "epsEstimate": 1.78109,
+          "revenueEstimate": 20453681600.0,
+          "targetRaises45d": 2,
+          "targetCuts45d": 0
+        }
+      ],
+      "errors": {}
+    },
+    {
+      "date": "2026-12-12",
+      "asOf": "2026-12-12T02:24:12.961837+00:00",
+      "rows": [
+        {
+          "ticker": "AMD",
+          "score": 83.6,
+          "zone": "distribution_risk",
+          "currentPrice": 420.28,
+          "targetMean": 646.19,
+          "targetMedian": 650.0,
+          "bullishShare": 88.9,
+          "epsEstimate": 2.93078,
+          "revenueEstimate": 17056738549.0,
+          "targetRaises45d": 9,
+          "targetCuts45d": 4
+        },
+        {
+          "ticker": "AVGO",
+          "score": 63.6,
+          "zone": "crowded",
+          "currentPrice": 350.8,
+          "targetMean": 503.88,
+          "targetMedian": 500.0,
+          "bullishShare": 94.0,
+          "epsEstimate": 4.26081,
+          "revenueEstimate": 38797154780.0,
+          "targetRaises45d": 0,
+          "targetCuts45d": 0
+        },
+        {
+          "ticker": "MRVL",
+          "score": 67.3,
+          "zone": "crowded",
+          "currentPrice": 148.86,
+          "targetMean": 254.33,
+          "targetMedian": 250.0,
+          "bullishShare": 85.7,
+          "epsEstimate": 1.47227,
+          "revenueEstimate": 3152214940.0,
+          "targetRaises45d": 0,
+          "targetCuts45d": 9
+        },
+        {
+          "ticker": "MU",
+          "score": 76.1,
+          "zone": "distribution_risk",
+          "currentPrice": 756.75,
+          "targetMean": 1431.69,
+          "targetMedian": 1500.0,
+          "bullishShare": 89.8,
+          "epsEstimate": 38.2881,
+          "revenueEstimate": 61941998650.0,
+          "targetRaises45d": 0,
+          "targetCuts45d": 0
+        },
+        {
+          "ticker": "NVDA",
+          "score": 52.1,
+          "zone": "watch",
+          "currentPrice": 127.53,
+          "targetMean": 232.6,
+          "targetMedian": 230.0,
+          "bullishShare": 78.5,
+          "epsEstimate": 2.86961,
+          "revenueEstimate": 130265250480.0,
+          "targetRaises45d": 0,
+          "targetCuts45d": 16
+        },
+        {
+          "ticker": "SMCI",
+          "score": 61.0,
+          "zone": "crowded",
+          "currentPrice": 21.58,
           "targetMean": 43.6,
           "targetMedian": 45.0,
           "bullishShare": 22.2,
