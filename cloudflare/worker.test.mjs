@@ -95,3 +95,21 @@ test('HEAD on the home page is served, not rejected', async () => {
   assert.equal(response.status, 200);
   assert.match(response.headers.get('content-security-policy'), /'nonce-/);
 });
+
+test('serves under monk.party/invest/pool: prefix stripped for assets and api, bare path redirected', async () => {
+  const seen = [];
+  const env = { ASSETS: { fetch: async (req) => { seen.push(new URL(req.url).pathname); return new Response(new URL(req.url).pathname === '/stock-pool.csv' ? 'ticker,market\nNVDA,美股\n' : '<!doctype html>', { headers: { 'content-type': new URL(req.url).pathname.endsWith('.csv') ? 'text/csv' : 'text/html' } }); } } };
+  const home = await worker.fetch(new Request('https://monk.party/invest/pool/'), env);
+  assert.equal(home.status, 200);
+  assert.match(home.headers.get('content-security-policy'), /'nonce-/);
+  await worker.fetch(new Request('https://monk.party/invest/pool/app.js?v=1'), env);
+  const health = await worker.fetch(new Request('https://monk.party/invest/pool/api/health'), env);
+  assert.equal((await health.json()).symbols, 1);
+  assert.deepEqual(seen.slice(0, 2), ['/', '/app.js']);
+  const bare = await worker.fetch(new Request('https://monk.party/invest/pool?x=1'), env);
+  assert.equal(bare.status, 301);
+  assert.equal(bare.headers.get('location'), 'https://monk.party/invest/pool/?x=1');
+  const old = await worker.fetch(new Request('https://stocks.mastersgo.cc/app.js'), env);
+  assert.equal(old.status, 200);
+  assert.equal(seen.at(-1), '/app.js');
+});

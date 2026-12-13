@@ -1,9 +1,18 @@
+// 研究入口：2026-12-13 起股市挖掘机搬到 monk.party/invest（服务器上的 Monk API，所有人免费），
+// 这里把标的和待验证问题拼成一段题目，用 ?q= 预填进挖掘机，用户确认后才开挖。
+// 老的 mastersgo.cc 工作台只用于打开以前存过的报告链接（reportUrl）。
 const PREVIEW_WORKBENCH = 'https://super-digger-linked-preview.mastergo.workers.dev';
 const WORKBENCH = 'https://mastersgo.cc';
+export const DIGGER = 'https://monk.party/invest/';
 export function workbenchOrigin(preview) { return preview ? PREVIEW_WORKBENCH : WORKBENCH; }
+export function researchTopic(stock, includeQuestion = true) {
+  const name = String(stock.company || '').slice(0,160), ticker = String(stock.ticker || '').slice(0,24);
+  const theme = String(stock.category || '').slice(0,160);
+  const q = includeQuestion ? String(stock.key_focus || '核对增长动力、订单与主要风险').slice(0,1500) : '核对增长动力、订单与主要风险';
+  return `${name}${ticker && ticker !== name ? `（${ticker}）` : ''}${theme ? `，产业主题：${theme}` : ''}。要验证的问题：${q}`;
+}
 export function makeResearchUrl(stock, preview, includeQuestion = true) {
-  const context = { ticker: stock.ticker, company: String(stock.company || '').slice(0,160), theme: String(stock.category || '').slice(0,160), question: includeQuestion ? String(stock.key_focus || '核对增长动力、订单与主要风险').slice(0,2000) : '核对增长动力、订单与主要风险', preview };
-  return `${workbenchOrigin(preview)}/#/?stock=${encodeURIComponent(JSON.stringify(context))}`;
+  return `${DIGGER}?q=${encodeURIComponent(researchTopic(stock, includeQuestion))}`;
 }
 export function parseResearchReturn(hash) {
   try {

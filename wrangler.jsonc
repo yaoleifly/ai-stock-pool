@@ -11,7 +11,9 @@
     "run_worker_first": [
       "/api/*",
       "/",
-      "/index.html"
+      "/index.html",
+      "/invest/pool",
+      "/invest/pool/*"
     ]
   },
   "observability": {
@@ -22,6 +24,10 @@
     {
       "pattern": "stocks.mastersgo.cc",
       "custom_domain": true
+    },
+    {
+      "pattern": "monk.party/invest/pool*",
+      "zone_name": "monk.party"
     }
   ]
 }

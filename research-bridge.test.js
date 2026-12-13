@@ -1,11 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { makeResearchUrl, parseResearchReturn, reportUrl, readLinks, saveLink } from './research-bridge.js';
-test('handoff preserves Unicode context and fixes the destination origin', () => {
+test('handoff prefills the Monk digger with Unicode context', () => {
  const url = new URL(makeResearchUrl({ticker:'NVDA',company:'英伟达',category:'算力',key_focus:'订单 & 风险'},true));
- assert.equal(url.origin,'https://super-digger-linked-preview.mastergo.workers.dev');
- const data=JSON.parse(new URLSearchParams(url.hash.split('?')[1]).get('stock'));
- assert.equal(data.question,'订单 & 风险'); assert.equal(data.company,'英伟达');
+ assert.equal(url.origin + url.pathname,'https://monk.party/invest/');
+ const q = url.searchParams.get('q');
+ assert.equal(q,'英伟达（NVDA），产业主题：算力。要验证的问题：订单 & 风险');
+ const plain = new URL(makeResearchUrl({ticker:'NVDA',company:'英伟达',category:'算力',key_focus:'订单 & 风险'},false,false)).searchParams.get('q');
+ assert.match(plain,/核对增长动力/);
 });
 test('rejects invalid callback data and ignores arbitrary URL properties', () => {
  assert.equal(parseResearchReturn('#research=%FF'),null);

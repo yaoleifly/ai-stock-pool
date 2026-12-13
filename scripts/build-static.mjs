@@ -11,6 +11,7 @@ const files = [
   "monk-skin.css",
   "monk-dark.css",
   "monk-dark-fix.css",
+  "monk-pixel.css",
   "og.png",
   "robots.txt",
   "sitemap.xml",
@@ -43,7 +44,7 @@ await cp(resolve(root, "ui"), resolve(output, "ui"), { recursive: true });
 // app.js / styles.css 加内容指纹：文件一改网址就变，所以可以让浏览器长期缓存
 const sha = (buf, enc = "hex") => createHash("sha256").update(buf).digest(enc);
 let html = await readFile(resolve(output, "index.html"), "utf8");
-for (const asset of ["app.js", "styles.css", "monk-skin.css", "monk-dark.css", "monk-dark-fix.css", "ui/monk-motion.css", "ui/monk-motion.js"]) {
+for (const asset of ["app.js", "styles.css", "monk-skin.css", "monk-dark.css", "monk-dark-fix.css", "monk-pixel.css", "ui/monk-motion.css", "ui/monk-motion.js"]) {
   const version = sha(await readFile(resolve(output, asset))).slice(0, 10);
   html = html.replace(new RegExp(`(["'])${asset.replace(/[.-]/g, "\\$&")}(\\?v=[^"']*)?\\1`, "g"), (_, q) => `${q}${asset}?v=${version}${q}`);
 }
@@ -87,6 +88,8 @@ const headers = `# 由 scripts/build-static.mjs 生成
 /monk-dark.css
   Cache-Control: ${LONG}
 /monk-dark-fix.css
+  Cache-Control: ${LONG}
+/monk-pixel.css
   Cache-Control: ${LONG}
 /ui/*
   Cache-Control: ${LONG}

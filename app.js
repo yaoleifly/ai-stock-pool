@@ -5,7 +5,7 @@ const incomingResearch = parseResearchReturn(location.hash);
 let pendingResearchLink = incomingResearch?.reportId ? incomingResearch : null;
 function linkedResearchMarkup(ticker) {
   const links = readLinks(linkStorage).filter(entry => entry.ticker === ticker);
-  return `<section class="linked-research"><h3>关联研究</h3>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || '<p>暂无关联报告。完成研究后，可从工作台带回报告入口。</p>'}<small>报告保存在生成时的浏览器；此处仅保存入口。</small><p id="reportLinkStatus" role="status"></p></section>`;
+  return `<section class="linked-research"><h3>关联研究</h3>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || '<p>挖过的报告在股市挖掘机的「我挖过的」里，登录 Monk 账号就能找回。</p>'}${links.length ? '<small>以前在旧工作台存的报告入口，报告保存在生成时的浏览器。</small>' : ''}<p id="reportLinkStatus" role="status"></p></section>`;
 }
 const stockRows = [
   ["NVDA", "NVIDIA", "半导体与设备", "上游", "AI加速卡龙头", "Rubin出货节奏与客户集中度", "PPT S6", "待评级"],
@@ -551,7 +551,7 @@ async function loadPolicyData(force = false) {
   policyState.loading = true;
   if (policyState.loaded) renderPolicy();
   try {
-    const response = await fetch(`/api/policy${force ? "?refresh=1" : ""}`, { cache: "no-store" });
+    const response = await fetch(`api/policy${force ? "?refresh=1" : ""}`, { cache: "no-store" });
     if (!response.ok) throw new Error("政策压力数据加载失败");
     const payload = await response.json();
     if (!Number.isFinite(Number(payload?.index?.value))) throw new Error("政策压力数据格式异常");
@@ -1250,8 +1250,8 @@ function renderDetail(visibleStocks) {
     <section class="research-handoff-panel">
       <h3>带入研究的内容</h3><p>${escapeHtml(selected.company)} · ${escapeHtml(selected.ticker)}</p><p>产业主题：${escapeHtml(selected.category)}</p>
       <label><input id="includeResearchQuestion" type="checkbox" checked /> 包含待验证问题</label><p class="handoff-question">${escapeHtml(selected.key_focus || '核对增长动力、订单与主要风险')}</p>
-      <a id="openResearchWorkspace" class="research-primary" href="${escapeHtml(makeResearchUrl(selected, isDesignPreview))}" target="_blank" rel="noopener">带入工作台研究 ↗</a>
-      <small>先载入草稿，再开始分析，不会自动调用模型。</small>
+      <a id="openResearchWorkspace" class="research-primary" href="${escapeHtml(makeResearchUrl(selected, isDesignPreview))}" target="_blank" rel="noopener">用挖掘机深挖 ↗</a>
+      <small>先把问题填进股市挖掘机，你确认后才开挖。免费，用 Monk API。</small>
     </section>
     ${linkedResearchMarkup(selected.ticker)}
     <div class="research-card-banner">
@@ -2510,7 +2510,7 @@ async function loadQuotes(force = false) {
   marketState.stale = false;
   updateConnectionUi();
   try {
-    const response = await fetch(`/api/quotes${force ? "?refresh=1" : ""}`, { cache: "no-store" });
+    const response = await fetch(`api/quotes${force ? "?refresh=1" : ""}`, { cache: "no-store" });
     const payload = await response.json();
     if (!response.ok) throw new Error(payload.error || "行情暂时不可用");
     marketState.quotes = payload.quotes || {};
@@ -2627,7 +2627,7 @@ function initializeEvents() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
-  document.querySelectorAll('a[href^="https://mastersgo.cc"]').forEach(link => {
+  if (isDesignPreview) document.querySelectorAll('a[href^="https://mastersgo.cc"]').forEach(link => {
     const url = new URL(link.href);
     link.href = workbenchOrigin(isDesignPreview) + url.pathname + url.hash;
   });
