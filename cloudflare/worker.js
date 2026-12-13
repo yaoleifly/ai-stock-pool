@@ -247,8 +247,22 @@ export function withScriptNonce(response) {
   return output;
 }
 
+// 2026-12-13 起股票池也挂在 monk.party/invest/pool/（Cloudflare 路由 monk.party/invest/pool* 指到这个 Worker）。
+// 这里把前缀去掉再交给静态资源和 /api；页面里的资源和接口都写成相对路径，所以两个地址都能用。
+export const BASE_PATH = "/invest/pool";
+export function stripBasePath(request) {
+  const url = new URL(request.url);
+  if (url.pathname === BASE_PATH) return { redirect: `${url.origin}${BASE_PATH}/${url.search}` };
+  if (!url.pathname.startsWith(BASE_PATH + "/")) return { request };
+  url.pathname = url.pathname.slice(BASE_PATH.length);
+  return { request: new Request(url, request) };
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(original, env) {
+    const based = stripBasePath(original);
+    if (based.redirect) return Response.redirect(based.redirect, 301);
+    const request = based.request;
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: applyHeaders({}) });
     }
