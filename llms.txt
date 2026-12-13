@@ -6,6 +6,8 @@
 - [产业图谱](https://monk.party/invest/pool/#graphView)：上游 / 中游 / 下游的公司和它们之间的关系（产业链、资本开支、电力映射、主题关联、A 股映射）
 - [主动发现](https://monk.party/invest/pool/#discoveryView)：新冒出来的候选、论文信号
 - [政策压力站](https://monk.party/invest/pool/#policyView)：政策事件对产业链的压力
+- 问股票池：页面顶部用一句话问这个股票池（比如「光模块里哪些还没怎么涨」），Monk AI 只从池里挑票并给出理由
+- 个股：https://monk.party/invest/pool/?stock=NVDA 直接选中一只；详情里有 Monk AI 解读（每只每天更新一次），完整的个股速览在 https://monk.party/invest/?s=NVDA
 
 ## 数据接口（只读 JSON）
 - https://monk.party/invest/pool/api/health ：标的数量、各市场数量
@@ -14,5 +16,5 @@
 - https://monk.party/invest/pool/arxiv-papers.csv ：论文信号
 
 ## 相关
-- 挖掘机（AI 投资研究）：https://mastersgo.cc/
+- 挖掘机（AI 投资研究）：https://monk.party/invest/
 - monk 宇宙（全部服务）：https://universe.monk.party/
