@@ -164,6 +164,16 @@
         </aside>
 
         <main class="main-panel">
+          <section class="mk-ask" id="mkAsk" aria-label="问股票池" hidden>
+            <form id="mkAskForm" autocomplete="off">
+              <span class="mk-ask-tag">ASK THE POOL</span>
+              <label class="mk-sprite" for="mkAskQ">问股票池</label>
+              <input id="mkAskQ" maxlength="200" placeholder="用一句话问这个股票池，比如：光模块里哪些还没怎么涨？" />
+              <button type="submit">问 Monk</button>
+            </form>
+            <div class="mk-ask-sugg" id="mkAskSugg"></div>
+            <div class="mk-ask-out" id="mkAskOut" hidden></div>
+          </section>
           <section class="summary-strip" aria-label="股票池摘要">
             <div class="summary-item">
               <span>当前标的</span>

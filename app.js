@@ -2,6 +2,10 @@ import { workbenchOrigin, makeResearchUrl, parseResearchReturn, reportUrl, readL
 const linkStorage = { getItem: key => window.localStorage.getItem(key), setItem: (key, value) => window.localStorage.setItem(key, value) };
 const isDesignPreview = location.hostname === 'stocks-design-preview.mastergo.workers.dev';
 const incomingResearch = parseResearchReturn(location.hash);
+// 在 monk.party/invest/pool 上时，可以直接调同站的 Monk 投研接口（/me/api/invest/…）：个股 AI 解读、问股票池。
+// stocks.mastersgo.cc 上没有这些接口，就不显示。
+const onMonk = location.pathname.startsWith('/invest/pool');
+const deepLinkStock = String(new URLSearchParams(location.search).get('stock') || '').trim().toUpperCase();
 let pendingResearchLink = incomingResearch?.reportId ? incomingResearch : null;
 function linkedResearchMarkup(ticker) {
   const links = readLinks(linkStorage).filter(entry => entry.ticker === ticker);
@@ -228,7 +232,8 @@ const state = {
   relation: "全部",
   focusTheme: "全部",
   graphMode: "一度关系",
-  selected: incomingResearch?.ticker || "NVDA",
+  selected: incomingResearch?.ticker || deepLinkStock || "NVDA",
+  askSet: null,
   sortKey: "chain_layer",
   sortDirection: 1,
   view: "graphView"
@@ -772,7 +777,8 @@ function getFilteredStocks() {
       && (state.market === "全部" || stock.market === state.market)
       && (state.layer === "全部" || stock.chain_layer === state.layer)
       && (state.sector === "全部" || stock.category === state.sector)
-      && (state.status === "全部" || stock.status === state.status);
+      && (state.status === "全部" || stock.status === state.status)
+      && (!state.askSet || state.askSet.has(stock.ticker));
   });
 }
 
@@ -1247,6 +1253,7 @@ function renderDetail(visibleStocks) {
     <h2 class="detail-title">${escapeHtml(selected.ticker)}</h2>
     <p class="detail-company">${escapeHtml(selected.company)}</p>
     ${quoteBlock}
+    ${onMonk ? `<section class="monk-take" id="monkTake" data-ticker="${escapeHtml(selected.ticker)}" aria-live="polite">${monkTakeInner(selected.ticker)}</section>` : ""}
     <section class="research-handoff-panel">
       <h3>带入研究的内容</h3><p>${escapeHtml(selected.company)} · ${escapeHtml(selected.ticker)}</p><p>产业主题：${escapeHtml(selected.category)}</p>
       <label><input id="includeResearchQuestion" type="checkbox" checked /> 包含待验证问题</label><p class="handoff-question">${escapeHtml(selected.key_focus || '核对增长动力、订单与主要风险')}</p>
@@ -1313,6 +1320,7 @@ function renderDetail(visibleStocks) {
         ${peers.map((peer) => `<button type="button" class="peer-button" data-select="${peer.ticker}"><strong>${displayTicker(peer.ticker)}</strong><span>${escapeHtml(peer.market)} · ${escapeHtml(peer.role)}</span></button>`).join("") || "<p>暂无同板块标的</p>"}
       </div>
     </section>`;
+  if (onMonk) ensureMonkStock(selected.ticker);
   panel.querySelector('#includeResearchQuestion')?.addEventListener('change', event => {
     panel.querySelector('#openResearchWorkspace').href = makeResearchUrl(selected, isDesignPreview, event.target.checked);
   });
@@ -1332,6 +1340,88 @@ function renderDetail(visibleStocks) {
       setCandidateAction(selected.ticker, actionValue === action ? "" : action);
     });
   });
+}
+
+// ---------- Monk AI：个股解读 ----------
+const monkStock = new Map();
+const TREND_ZH = { up: "偏强", mixed: "震荡", down: "偏弱" };
+function monkApi(path, opts = {}) {
+  return fetch(`/me/api${path}`, { method: opts.method || "GET", credentials: "same-origin", headers: { "x-monk": "1", ...(opts.body ? { "content-type": "application/json" } : {}) }, body: opts.body ? JSON.stringify(opts.body) : undefined })
+    .then((r) => r.json().catch(() => ({ success: false, error: "网络不太稳，稍后再试" })).then((j) => ({ ...j, _status: r.status })))
+    .catch(() => ({ success: false, error: "网络不太稳，稍后再试" }));
+}
+function monkTakeInner(ticker) {
+  const m = monkStock.get(ticker);
+  const head = `<div class="monk-take-head"><h3>Monk AI 解读</h3><a href="/invest/?s=${encodeURIComponent(ticker)}">个股速览 ↗</a></div>`;
+  if (!m || m.state === "loading") return `${head}<p class="monk-take-wait">正在读它的定位、日线和最近的新闻…</p><div class="monk-take-bar" aria-hidden="true">${"<i></i>".repeat(16)}</div>`;
+  if (m.state === "error") return `${head}<p class="monk-take-wait">${escapeHtml(m.error || "暂时读不到")}</p>`;
+  const v = m.data, b = v.brief, t = v.tech;
+  const tech = t ? `<div class="monk-take-tech ${escapeHtml(t.trend)}"><i></i><strong>技术面${TREND_ZH[t.trend] || ""} ${t.score}</strong><span>${t.tags.map(escapeHtml).join(" · ")}</span></div>` : "";
+  let body;
+  if (b) body = `${b.headline ? `<p class="monk-take-hl">${escapeHtml(b.headline)}</p>` : ""}<p>${escapeHtml(b.take)}</p>${b.watch?.length ? `<ul>${b.watch.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}${b.risk ? `<p class="monk-take-risk">风险：${escapeHtml(b.risk)}</p>` : ""}`;
+  else if (m.briefError) body = `<p class="monk-take-wait">${escapeHtml(m.briefError)}</p>`;
+  else if (v.briefable) body = `<p class="monk-take-wait">Monk 正在写，十几秒就好…</p><div class="monk-take-bar" aria-hidden="true">${"<i></i>".repeat(16)}</div>`;
+  else body = "";
+  return `${head}${tech}${body}<small>${b ? `Monk AI 每只每天写一次 · ` : ""}日线截至 ${escapeHtml(v.asOf || "最近")} · 不构成投资建议</small>`;
+}
+function paintMonkTake(ticker) {
+  const el = document.getElementById("monkTake");
+  if (el && el.dataset.ticker === ticker) el.innerHTML = monkTakeInner(ticker);
+}
+function ensureMonkStock(ticker) {
+  if (monkStock.has(ticker)) return;
+  monkStock.set(ticker, { state: "loading" });
+  monkApi(`/invest/stock/${encodeURIComponent(ticker)}`).then((j) => {
+    if (!j.success) { monkStock.set(ticker, { state: "error", error: j.error }); paintMonkTake(ticker); return; }
+    const m = { state: "ok", data: j.stock };
+    monkStock.set(ticker, m); paintMonkTake(ticker);
+    if (!j.stock.brief && j.stock.briefable) {
+      monkApi(`/invest/stock/${encodeURIComponent(ticker)}/brief`, { method: "POST", body: {} }).then((r) => {
+        if (r.success) m.data.brief = r.brief; else m.briefError = r.error || "这次没写出来，稍后再试";
+        paintMonkTake(ticker);
+      });
+    }
+  });
+}
+
+// ---------- Monk AI：问股票池 ----------
+const ASK_EXAMPLES = ["光模块里哪些还没怎么涨？", "A 股里谁是英伟达链最纯的？", "存储涨价周期最受益的是哪些？", "技术面最强的 5 只"];
+function initMonkAsk() {
+  const box = document.getElementById("mkAsk");
+  if (!box || !onMonk) return;
+  box.hidden = false;
+  const form = document.getElementById("mkAskForm"), input = document.getElementById("mkAskQ"), out = document.getElementById("mkAskOut"), btn = form.querySelector("button[type=submit]");
+  document.getElementById("mkAskSugg").innerHTML = ASK_EXAMPLES.map((q) => `<button type="button" data-ask-q="${escapeHtml(q)}">${escapeHtml(q)}</button>`).join("");
+  const render = (j) => {
+    const picks = j.picks || [];
+    out.innerHTML = `<p class="mk-ask-a"><b>问：</b>${escapeHtml(j.q)}</p><p>${escapeHtml(j.answer)}</p>
+      ${picks.length ? `<div class="mk-ask-picks">${picks.map((p) => `<button type="button" data-ask-select="${escapeHtml(p.t)}"><strong>${escapeHtml(p.t)}</strong><span>${escapeHtml(p.zh || p.n)}</span><small>${escapeHtml(p.reason || p.role)}</small></button>`).join("")}</div>` : ""}
+      <div class="mk-ask-row">${picks.length ? `<button type="button" id="mkAskOnly" class="${state.askSet ? "is-active" : ""}">${state.askSet ? "显示全部" : `图谱里只看这 ${picks.length} 只`}</button>` : ""}<span>${j.cached ? "今天有人问过一样的，直接给你那一份，不扣次数 · " : ""}${j.usage ? `今天还能问 ${Math.max(0, j.usage.pool.limit - j.usage.pool.used)} 次 · ` : ""}AI 只从池里挑，理由来自池里的定位和日线，不构成投资建议</span></div>`;
+    out.hidden = false;
+    out.querySelectorAll("[data-ask-select]").forEach((b) => b.addEventListener("click", () => {
+      const t = b.dataset.askSelect;
+      if (!getFilteredStocks().some((s) => s.ticker === t)) { state.query = ""; state.market = "全部"; state.layer = "全部"; state.sector = "全部"; state.status = "全部"; state.focusTheme = "全部"; document.getElementById("searchInput").value = ""; }
+      state.selected = t; activateView("graphView"); renderAll();
+      document.getElementById("detailPanel")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+    out.querySelector("#mkAskOnly")?.addEventListener("click", () => {
+      state.askSet = state.askSet ? null : new Set(picks.map((p) => p.t));
+      if (state.askSet) { state.market = "全部"; state.layer = "全部"; state.sector = "全部"; state.status = "全部"; state.focusTheme = "全部"; state.query = ""; document.getElementById("searchInput").value = ""; state.selected = picks[0].t; }
+      renderAll(); render(j);
+    });
+  };
+  const ask = (q) => {
+    if (q.length < 2) { input.focus(); return; }
+    btn.disabled = true; btn.textContent = "Monk 在想…";
+    out.hidden = false; out.innerHTML = `<p class="monk-take-wait">Monk 正在翻这 ${stocks.length} 只票的定位和日线…</p><div class="monk-take-bar" aria-hidden="true">${"<i></i>".repeat(24)}</div>`;
+    monkApi("/invest/pool-ask", { method: "POST", body: { q } }).then((j) => {
+      btn.disabled = false; btn.textContent = "问 Monk";
+      if (!j.success) { out.innerHTML = `<p class="monk-take-wait">${escapeHtml(j.error || "这次没答上来，再问一次试试")}</p>`; return; }
+      state.askSet = null; render(j);
+    });
+  };
+  form.addEventListener("submit", (e) => { e.preventDefault(); ask(input.value.trim()); });
+  box.addEventListener("click", (e) => { const b = e.target.closest("[data-ask-q]"); if (b) { input.value = b.dataset.askQ; ask(b.dataset.askQ); } });
 }
 
 function compareStocks(a, b) {
@@ -2545,6 +2635,7 @@ function initializeEvents() {
 
   document.getElementById("resetButton").addEventListener("click", () => {
     state.query = "";
+    state.askSet = null;
     state.market = "全部";
     state.layer = "全部";
     state.sector = "全部";
@@ -2647,6 +2738,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
   await loadPolicyData();
   initializeEvents();
+  initMonkAsk();
   renderAll();
   const requestedView = window.location.hash.replace(/^#/, "");
   const initialView = ["graphView", "matrixView", "listView", "discoveryView", "policyView"].includes(requestedView)
