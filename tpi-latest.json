@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-17T03:19:59.116667+00:00",
+  "asOf": "2026-12-17T10:08:57.547817+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力处于高位，重点观察政策是否出现延期、豁免或谈判措辞软化。",
   "index": {
-    "value": 80.2,
+    "value": 79.0,
     "zone": "extreme_pressure",
-    "change5d": 0.0
+    "change5d": -1.1
   },
   "drivers": [
     {
@@ -46,7 +46,7 @@
       "id": "move",
       "name": "债券波动率",
       "weight": 0.15,
-      "pressureScore": 67.5,
+      "pressureScore": 67.8,
       "value": "86.56",
       "changeLabel": "近5日 -2.18",
       "direction": "指数上升增加压力",
@@ -78,12 +78,12 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 80.3,
-      "value": "23.77",
-      "changeLabel": "近5日 +3.04",
+      "pressureScore": 72.4,
+      "value": "21.93",
+      "changeLabel": "近5日 -4.30",
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
-      "updatedAt": "2026-12-16T21:15:01+00:00",
+      "updatedAt": "2026-12-17T09:53:46+00:00",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
@@ -131,7 +131,7 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 81.9,
+      "score": 79.4,
       "components": [
         "MOVE",
         "标普500",
@@ -155,12 +155,12 @@
     {
       "date": "2026-10-27",
       "label": "10.27",
-      "value": 70.5
+      "value": 70.4
     },
     {
       "date": "2026-11-03",
       "label": "11.03",
-      "value": 83.0
+      "value": 82.9
     },
     {
       "date": "2026-11-10",
@@ -185,7 +185,7 @@
     {
       "date": "2026-12-09",
       "label": "12.09",
-      "value": 80.2
+      "value": 80.1
     },
     {
       "date": "2026-12-16",
@@ -200,25 +200,11 @@
       "phase": "escalation",
       "phaseCounts": {
         "escalation": 5,
-        "softening": 3,
+        "softening": 2,
         "execution": 0,
-        "monitoring": 0
+        "monitoring": 1
       },
       "items": [
-        {
-          "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-15T19:06:51+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "Carney rules out a bad trade deal with Trump, who says an agreement is likely but must be 'fair' - AP News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnkteDUzaFBMN3F4MTV1cnMyM19NTDJ0OFJVU09uZ0x5N0tFaUZnQ2RNTGZ4RFpGMFV0eHRHaUdPamJTcGRZMDJEMVhJck5JVzd4eDRKRTBWNVVzVDFSaE9lanBVYl9PV0k5eXd4cnJvNXQycm5NZjdRMDBSZWpWbnNQWndSdnJKZ3ppZnRBQzk?oc=5",
-          "source": "AP News",
-          "publishedAt": "2026-12-15T22:55:00+00:00",
-          "phase": "softening"
-        },
         {
           "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - NBC News",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
@@ -232,6 +218,20 @@
           "source": "Democracy Docket",
           "publishedAt": "2026-12-15T22:13:44+00:00",
           "phase": "escalation"
+        },
+        {
+          "title": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ21iR2dTN2p6YWdhVnltN09PYkQ2a2p2aWlKamp0WGwtYkpkV08xZjM1MXlDRV92Tk1SUGRCQXd1d3dObWFnYlNjZWtHd2pQVEhqek5RTlZEUXB0Wm1iYW9jWnJlWEp4Y2V3OGZKTHJ2WVU3OVRwV0tvNWlmVW8tNVN4emVhSGNzWWJKWlZTaXlxZVc2X3V4VFV1RDRCSWFoSWpYekgwTlNHeTRjOGRheWxNYmYtRjE3UFpzOG1xZXpFVlF4TkctV21Bc0VtOUh3a1Z6T3hCWmNaUmU0NlZiRUdmdDVrYW11d1Zjcnk0ajNRNk5vRGZybk9sM3M4S0s1X1E?oc=5",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-12-15T09:45:29+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "Could Trump’s India, Vietnam trade deals put pressure on China? - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkdPMGNWYmxHamc3REtNczB0V0dOOU9NcC01WGlQM2dJS09QazZrYVpDUlFNQjUwdjNQRy1uaUVVRGJRNkhFMmJpbnliY0pkZEhXcjZHN3pxN1J6ZGRubHJEVHUzek9kUEZwWHM0bTNiZXJyQUZlaDY4SXJETmVqc1NmY1JhTTlqZW5faTRVOXFmYVN2NzdnRUhVT1lGQ0tic1NwMU9EZnlRbm52UW1maEF3ZGRjZHgz0gG4AUFVX3lxTE5fbG1mTVNRbW1RdmpJSjZuTWU4YnRJZDRjMFE2WDIwZ1JweGxhM3BhU05SeWN2Y3I3a1o5WlprSGNKOU5tMXlyWHctOTRyc0RzakM4SkhrcXBPYm1CSlNwV1ZTd2FlQ1JhNHBDWWNBcTJ1ZXJsWnJNWlV1ZThtWVpkWTdGLXlSVVlybGFfVlI3ZnhRc3hQMFhhN0M0aGwtUVp2ZFFqaXpGOEhnd3FUbkZrRVN4clNMTC0?oc=5",
+          "source": "South China Morning Post",
+          "publishedAt": "2026-12-15T11:30:09+00:00",
+          "phase": "softening"
         }
       ],
       "poolCategories": [
@@ -242,26 +242,33 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T03:19:58.233413+00:00",
+      "updatedAt": "2026-12-17T10:08:56.701917+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
     {
       "id": "technology",
       "name": "科技与出口管制",
-      "phase": "monitoring",
+      "phase": "escalation",
       "phaseCounts": {
-        "escalation": 0,
+        "escalation": 1,
         "softening": 0,
         "execution": 0,
-        "monitoring": 8
+        "monitoring": 7
       },
       "items": [
+        {
+          "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TNmpfYXR4d0hFeHdPS2lXSVZxM2FlcDE0WmRrUGRfRWJwVXcwVDZrdEJNbnFwY0N2dVF3TThzRFBPaTlTdUFXVXF5OERjQ21NblhId3BEV2JsdFF4UTVmUy1pQ2RhSF9aczFqX2U4aUPSAXZBVV95cUxNNFNlSk5MVzVlTkFyT2c0dVRLQkVLbE83ZnJxLWc1RnRQbmZaLTY0ZFBvb3NYNGMweDloOWZJQnV0dFhIcnpqeUtwSl84LTlWZEpIUHp2MzBLc0JXSGtHTFFsWXpTWTBkeGRSd1RiY0pOQndPeWxR?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-16T07:01:26+00:00",
+          "phase": "monitoring"
+        },
         {
           "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-17T00:15:25+00:00",
+          "publishedAt": "2026-12-17T07:23:06+00:00",
           "phase": "monitoring"
         },
         {
@@ -272,17 +279,10 @@
           "phase": "monitoring"
         },
         {
-          "title": "US Policy on Chip Exports, Taiwan Unchanged, Official Says - Bloomberg.com",
+          "title": "US Policy on Chip Exports, Taiwan Unchanged, Official Says - Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
-          "source": "Bloomberg.com",
+          "source": "Bloomberg",
           "publishedAt": "2026-12-17T00:54:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Little clarity on whether China and US will cooperate on AI ‘guardrails’ following Trump and Xi’s dinner - CNN",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw?oc=5",
-          "source": "CNN",
-          "publishedAt": "2026-12-16T13:16:23+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,9 +294,9 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T03:19:58.062739+00:00",
-      "phaseLabel": "持续监测",
-      "pressureInteraction": "目前以监测为主，等待明确政策文本或行动。"
+      "updatedAt": "2026-12-17T10:08:56.662864+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
     {
       "id": "geopolitical",
@@ -324,18 +324,18 @@
           "phase": "softening"
         },
         {
-          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
-          "source": "BBC",
-          "publishedAt": "2026-07-08T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
           "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
           "source": "Ynetnews",
           "publishedAt": "2026-09-25T07:00:00+00:00",
           "phase": "softening"
+        },
+        {
+          "title": "Trump threatens more strikes on Iran as Tehran warns of 'fearless' response - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVXdyTnl5aUpzSmVjVzl6ZzB4bGxFSmhxaEhGQ2xCdl84M0hZYkxqdGFUcmlUTV93TUJFejllckdnVFNUVFREcnlIX3duNGgwN0VUVHE1RlhKQQ?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-07-08T07:00:00+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T03:19:58.005583+00:00",
+      "updatedAt": "2026-12-17T10:08:56.641089+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T03:19:58.114236+00:00",
+      "updatedAt": "2026-12-17T10:08:56.860745+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-17T03:19:59.114839+00:00",
+    "asOf": "2026-12-17T10:08:57.545992+00:00",
     "aggregateScore": 66.0,
     "aggregateLabel": "偏高",
     "highRiskCount": 5,
@@ -15308,7 +15308,7 @@
       "name": "股市恐慌",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
-      "updatedAt": "2026-12-16T21:15:01+00:00",
+      "updatedAt": "2026-12-17T09:53:46+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     },
