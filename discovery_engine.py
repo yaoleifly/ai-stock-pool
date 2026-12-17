@@ -52,7 +52,7 @@ STATUS_FILE = WEB_DIR / "discovery-status.json"
 REPORTS_DIR = WEB_DIR / "reports"
 
 USER_AGENT = "StockDiscoveryEngine/0.1 (research dashboard; contact=local)"
-QUOTE_API_URL = "https://stocks.mastersgo.cc/api/quotes"
+QUOTE_API_URL = "https://monk.party/invest/pool/api/quotes"
 
 
 SIGNAL_FIELDS = [

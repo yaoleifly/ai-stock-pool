@@ -6,7 +6,7 @@
 
 **简体中文** · [English](README.en.md)
 
-[![Live Demo](https://img.shields.io/badge/在线演示-stocks.mastersgo.cc-ff6b35)](https://stocks.mastersgo.cc)
+[![Live Demo](https://img.shields.io/badge/在线演示-monk.party/invest/pool-ff6b35)](https://monk.party/invest/pool/)
 [![Release](https://img.shields.io/github/v/release/yaoleifly/ai-stock-pool?color=0f766e)](https://github.com/yaoleifly/ai-stock-pool/releases)
 [![License](https://img.shields.io/github/license/yaoleifly/ai-stock-pool)](LICENSE)
 
