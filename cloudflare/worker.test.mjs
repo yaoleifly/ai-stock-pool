@@ -57,7 +57,7 @@ test('old discovery articles are not presented as fresh', () => {
   assert.equal(payload.dataFreshness.state,'stale');
 });
 test('mobile AI remains explicitly unavailable without a configured secret', async () => {
-  const response=await worker.fetch(new Request('https://stocks.mastersgo.cc/api/mobile/analyze',{method:'POST',body:'{"input":"NVDA"}'}),{});
+  const response=await worker.fetch(new Request('https://monk.party/invest/pool/api/mobile/analyze',{method:'POST',body:'{"input":"NVDA"}'}),{});
   assert.equal(response.status,503);
   assert.equal((await response.json()).error.code,'AI_NOT_CONFIGURED');
 });
@@ -91,12 +91,12 @@ test('home page gets a fresh CSP nonce per response, other content is untouched'
 
 test('HEAD on the home page is served, not rejected', async () => {
   const env = { ASSETS: { fetch: async () => new Response(null, { headers: { 'content-type': 'text/html' } }) } };
-  const response = await worker.fetch(new Request('https://stocks.mastersgo.cc/', { method: 'HEAD' }), env);
+  const response = await worker.fetch(new Request('https://monk.party/invest/pool/', { method: 'HEAD' }), env);
   assert.equal(response.status, 200);
   assert.match(response.headers.get('content-security-policy'), /'nonce-/);
 });
 
-test('serves under monk.party/invest/pool: prefix stripped for assets and api, bare path redirected', async () => {
+test('serves under monk.party/invest/pool: prefix stripped for assets and api, legacy stocks.mastersgo.cc redirected', async () => {
   const seen = [];
   const env = { ASSETS: { fetch: async (req) => { seen.push(new URL(req.url).pathname); return new Response(new URL(req.url).pathname === '/stock-pool.csv' ? 'ticker,market\nNVDA,美股\n' : '<!doctype html>', { headers: { 'content-type': new URL(req.url).pathname.endsWith('.csv') ? 'text/csv' : 'text/html' } }); } } };
   const home = await worker.fetch(new Request('https://monk.party/invest/pool/'), env);
@@ -109,7 +109,13 @@ test('serves under monk.party/invest/pool: prefix stripped for assets and api, b
   const bare = await worker.fetch(new Request('https://monk.party/invest/pool?x=1'), env);
   assert.equal(bare.status, 301);
   assert.equal(bare.headers.get('location'), 'https://monk.party/invest/pool/?x=1');
-  const old = await worker.fetch(new Request('https://stocks.mastersgo.cc/app.js'), env);
-  assert.equal(old.status, 200);
-  assert.equal(seen.at(-1), '/app.js');
+  const legacyRoot = await worker.fetch(new Request('https://stocks.mastersgo.cc/?stock=NVDA'), env);
+  assert.equal(legacyRoot.status, 301);
+  assert.equal(legacyRoot.headers.get('location'), 'https://monk.party/invest/pool/?stock=NVDA');
+  const legacyApi = await worker.fetch(new Request('https://stocks.mastersgo.cc/api/quotes'), env);
+  assert.equal(legacyApi.status, 301);
+  assert.equal(legacyApi.headers.get('location'), 'https://monk.party/invest/pool/api/quotes');
+  const legacyPost = await worker.fetch(new Request('https://stocks.mastersgo.cc/api/mobile/analyze', { method: 'POST', body: '{}' }), env);
+  assert.equal(legacyPost.status, 308);
+  assert.equal(legacyPost.headers.get('location'), 'https://monk.party/invest/pool/api/mobile/analyze');
 });

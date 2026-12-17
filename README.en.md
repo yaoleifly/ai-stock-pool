@@ -6,7 +6,7 @@ An investment-research workbench for US equities and A-share mappings, combining
 
 [简体中文](README.md) · **English**
 
-[![Live Demo](https://img.shields.io/badge/live-stocks.mastersgo.cc-ff6b35)](https://stocks.mastersgo.cc)
+[![Live Demo](https://img.shields.io/badge/live-monk.party/invest/pool-ff6b35)](https://monk.party/invest/pool/)
 [![Release](https://img.shields.io/github/v/release/yaoleifly/ai-stock-pool?color=0f766e)](https://github.com/yaoleifly/ai-stock-pool/releases)
 [![License](https://img.shields.io/github/license/yaoleifly/ai-stock-pool)](LICENSE)
 

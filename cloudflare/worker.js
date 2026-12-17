@@ -249,10 +249,19 @@ export function withScriptNonce(response) {
 
 // 2026-12-13 起股票池也挂在 monk.party/invest/pool/（Cloudflare 路由 monk.party/invest/pool* 指到这个 Worker）。
 // 这里把前缀去掉再交给静态资源和 /api；页面里的资源和接口都写成相对路径，所以两个地址都能用。
+export const LEGACY_HOST = "stocks.mastersgo.cc";
+export const CANONICAL_ORIGIN = "https://monk.party";
 export const BASE_PATH = "/invest/pool";
 export function stripBasePath(request) {
   const url = new URL(request.url);
-  if (url.pathname === BASE_PATH) return { redirect: `${url.origin}${BASE_PATH}/${url.search}` };
+  if (url.hostname === LEGACY_HOST) {
+    const cleanPath = url.pathname === BASE_PATH || url.pathname.startsWith(BASE_PATH + "/")
+      ? url.pathname
+      : `${BASE_PATH}${url.pathname === "/" ? "/" : url.pathname}`;
+    const status = request.method === "GET" || request.method === "HEAD" ? 301 : 308;
+    return { redirect: `${CANONICAL_ORIGIN}${cleanPath}${url.search}`, status };
+  }
+  if (url.pathname === BASE_PATH) return { redirect: `${url.origin}${BASE_PATH}/${url.search}`, status: 301 };
   if (!url.pathname.startsWith(BASE_PATH + "/")) return { request };
   url.pathname = url.pathname.slice(BASE_PATH.length);
   return { request: new Request(url, request) };
@@ -261,7 +270,7 @@ export function stripBasePath(request) {
 export default {
   async fetch(original, env) {
     const based = stripBasePath(original);
-    if (based.redirect) return Response.redirect(based.redirect, 301);
+    if (based.redirect) return Response.redirect(based.redirect, based.status || 301);
     const request = based.request;
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: applyHeaders({}) });
