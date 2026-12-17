@@ -1,8 +1,8 @@
 // 研究入口：2026-12-13 起股市挖掘机搬到 monk.party/invest（服务器上的 Monk API，所有人免费），
 // 这里把标的和待验证问题拼成一段题目，用 ?q= 预填进挖掘机，用户确认后才开挖。
-// 老的 mastersgo.cc 工作台只用于打开以前存过的报告链接（reportUrl）。
+// 工作台基址统一指向 monk.party/invest，用于打开历史保存的报告链接（reportUrl）。
 const PREVIEW_WORKBENCH = 'https://super-digger-linked-preview.mastergo.workers.dev';
-const WORKBENCH = 'https://mastersgo.cc';
+const WORKBENCH = 'https://monk.party/invest';
 export const DIGGER = 'https://monk.party/invest/';
 export function workbenchOrigin(preview) { return preview ? PREVIEW_WORKBENCH : WORKBENCH; }
 export function researchTopic(stock, includeQuestion = true) {

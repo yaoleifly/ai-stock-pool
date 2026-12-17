@@ -108,7 +108,7 @@ Vercel 会克隆仓库并部署静态页面与 `api/*.py`：
 
 Cloudflare 会执行 `npm run build`，把页面、数据快照和日报整理到 `dist/`，然后依据 `wrangler.jsonc` 部署 Worker。
 
-正式站 `stocks.mastersgo.cc` 使用独立 Worker，不再代理 Vercel：
+正式站 `monk.party/invest/pool/` 使用独立 Worker，不再代理 Vercel：
 
 - `/api/quotes`：直接批量获取腾讯财经行情，缓存 60 秒；交易所行情可能延迟，缺失数据会明确标记。
 - `/api/policy`：读取本仓库 main 分支的最新政策快照，与部署快照比较后选较新数据；超出三小时提示过期。
