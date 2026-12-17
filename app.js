@@ -7,9 +7,54 @@ const incomingResearch = parseResearchReturn(location.hash);
 const onMonk = location.pathname.startsWith('/invest/pool');
 const deepLinkStock = String(new URLSearchParams(location.search).get('stock') || '').trim().toUpperCase();
 let pendingResearchLink = incomingResearch?.reportId ? incomingResearch : null;
+const monkAccount = { user: null, watchlist: {}, poolAsks: [], loaded: false };
+const WATCH_LS = "monk-pool-watchlist-v1";
+function readLocalWatchlist() {
+  try {
+    const arr = JSON.parse(window.localStorage.getItem(WATCH_LS) || "[]");
+    const map = {};
+    if (Array.isArray(arr)) arr.forEach((w) => { if (w && w.ticker) map[String(w.ticker).toUpperCase()] = w; });
+    return map;
+  } catch { return {}; }
+}
+function saveLocalWatchlist() {
+  try { window.localStorage.setItem(WATCH_LS, JSON.stringify(Object.values(monkAccount.watchlist).slice(0, 100))); } catch {}
+}
+function isWatched(ticker) {
+  return Boolean(monkAccount.watchlist[String(ticker || "").toUpperCase()]);
+}
+function updateWatchUi() {
+  const btn = document.getElementById("watchOnlyBtn");
+  const cnt = document.getElementById("watchOnlyCount");
+  if (cnt) cnt.textContent = String(Object.keys(monkAccount.watchlist).length);
+  if (btn) btn.classList.toggle("is-active", Boolean(state.watchOnly));
+}
+async function toggleWatchStock(stock) {
+  if (!stock || !stock.ticker) return;
+  const tk = String(stock.ticker).toUpperCase();
+  const on = isWatched(tk);
+  if (on) delete monkAccount.watchlist[tk];
+  else monkAccount.watchlist[tk] = { ticker: tk, name: stock.company || tk, market: stock.market || "", updatedAt: Date.now() };
+  saveLocalWatchlist();
+  updateWatchUi();
+  renderAll();
+  if (onMonk && monkAccount.user) {
+    const res = await monkApi("/invest/watchlist", { method: "POST", body: { ticker: tk, name: stock.company || tk, market: stock.market || "", remove: on } });
+    if (res && res.success && Array.isArray(res.items)) {
+      monkAccount.watchlist = {};
+      res.items.forEach((w) => { if (w && w.ticker) monkAccount.watchlist[String(w.ticker).toUpperCase()] = w; });
+      saveLocalWatchlist();
+      updateWatchUi();
+      renderAll();
+    }
+  }
+}
 function linkedResearchMarkup(ticker) {
   const links = readLinks(linkStorage).filter(entry => entry.ticker === ticker);
-  return `<section class="linked-research"><h3>关联研究</h3>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || '<p>挖过的报告在股市挖掘机的「我挖过的」里，登录 Monk 账号就能找回。</p>'}${links.length ? '<small>以前在旧工作台存的报告入口，报告保存在生成时的浏览器。</small>' : ''}<p id="reportLinkStatus" role="status"></p></section>`;
+  const centerHint = monkAccount.user
+    ? '<p>已登录 Monk，分析报告、追问与关注均自动云端同步 · <a href="/me/#invest" style="color:var(--mk-flame)">在用户中心查看全部 ↗</a></p>'
+    : '<p>挖过的报告与关注标的登录后可云端保存 · <a href="/me/?next=/invest/pool/" style="color:var(--mk-flame)">登录 Monk 用户中心</a></p>';
+  return `<section class="linked-research"><h3>关联研究</h3>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || centerHint}${links.length ? '<small>以前存的报告入口，报告保存在生成时的浏览器。</small>' : ''}<p id="reportLinkStatus" role="status"></p></section>`;
 }
 const stockRows = [
   ["NVDA", "NVIDIA", "半导体与设备", "上游", "AI加速卡龙头", "Rubin出货节奏与客户集中度", "PPT S6", "待评级"],
@@ -607,6 +652,9 @@ function setCandidateAction(ticker, action) {
     updatedAt: new Date().toISOString()
   };
   saveCandidateActions();
+  if (onMonk && monkAccount.user) {
+    monkApi("/invest/pool-sync", { method: "POST", body: { actions: { [ticker]: action ? candidateActions.values[ticker] : null } } });
+  }
   renderAll();
 }
 
@@ -778,7 +826,8 @@ function getFilteredStocks() {
       && (state.layer === "全部" || stock.chain_layer === state.layer)
       && (state.sector === "全部" || stock.category === state.sector)
       && (state.status === "全部" || stock.status === state.status)
-      && (!state.askSet || state.askSet.has(stock.ticker));
+      && (!state.askSet || state.askSet.has(stock.ticker))
+      && (!state.watchOnly || isWatched(stock.ticker));
   });
 }
 
@@ -1257,7 +1306,10 @@ function renderDetail(visibleStocks) {
     <section class="research-handoff-panel">
       <h3>带入研究的内容</h3><p>${escapeHtml(selected.company)} · ${escapeHtml(selected.ticker)}</p><p>产业主题：${escapeHtml(selected.category)}</p>
       <label><input id="includeResearchQuestion" type="checkbox" checked /> 包含待验证问题</label><p class="handoff-question">${escapeHtml(selected.key_focus || '核对增长动力、订单与主要风险')}</p>
-      <a id="openResearchWorkspace" class="research-primary" href="${escapeHtml(makeResearchUrl(selected, isDesignPreview))}" target="_blank" rel="noopener">用挖掘机深挖 ↗</a>
+      <div class="detail-research-row">
+        <a id="openResearchWorkspace" class="research-primary" href="${escapeHtml(makeResearchUrl(selected, isDesignPreview))}" target="_blank" rel="noopener">用挖掘机深挖 ↗</a>
+        <button id="toggleWatchBtn" class="mk-watch-btn ${isWatched(selected.ticker) ? "is-active" : ""}" type="button">${isWatched(selected.ticker) ? "★ 已关注" : "☆ 关注"}</button>
+      </div>
       <small>先把问题填进股市挖掘机，你确认后才开挖。免费，用 Monk API。</small>
     </section>
     ${linkedResearchMarkup(selected.ticker)}
@@ -1324,6 +1376,7 @@ function renderDetail(visibleStocks) {
   panel.querySelector('#includeResearchQuestion')?.addEventListener('change', event => {
     panel.querySelector('#openResearchWorkspace').href = makeResearchUrl(selected, isDesignPreview, event.target.checked);
   });
+  panel.querySelector('#toggleWatchBtn')?.addEventListener('click', () => toggleWatchStock(selected));
   panel.querySelector('#saveReportLink')?.addEventListener('click', () => {
     if (!pendingResearchLink) return;
     if (saveLink(linkStorage, pendingResearchLink)) {
@@ -1385,6 +1438,64 @@ function ensureMonkStock(ticker) {
 }
 
 // ---------- Monk AI：问股票池 ----------
+function initMonkAccount() {
+  monkAccount.watchlist = readLocalWatchlist();
+  updateWatchUi();
+  const authBtn = document.getElementById("mkAuthBtn");
+  const hint = document.getElementById("mkPoolSyncHint");
+  if (!onMonk) {
+    if (authBtn) authBtn.hidden = true;
+    return;
+  }
+  monkApi("/invest/config").then(async (cfg) => {
+    monkAccount.loaded = true;
+    if (!cfg || !cfg.success || !cfg.user) return;
+    monkAccount.user = cfg.user;
+    if (authBtn) {
+      authBtn.textContent = `${cfg.user.name} · 用户中心`;
+      authBtn.href = "/me/#invest";
+      authBtn.classList.add("is-user");
+    }
+    if (hint) {
+      hint.innerHTML = `已登录 ${escapeHtml(cfg.user.name)} · 关注与讨论已云端同步 · <a href="/me/#invest">查看全部 ↗</a>`;
+    }
+    const localActions = candidateActions.values || {};
+    const localWl = Object.values(monkAccount.watchlist);
+    const syncRes = await monkApi("/invest/pool-sync", { method: "POST", body: { actions: localActions, watchlist: localWl } });
+    if (syncRes && syncRes.success) {
+      if (syncRes.actions && typeof syncRes.actions === "object") {
+        candidateActions.values = syncRes.actions;
+        saveCandidateActions();
+      }
+      if (Array.isArray(syncRes.watchlist)) {
+        monkAccount.watchlist = {};
+        syncRes.watchlist.forEach((w) => { if (w && w.ticker) monkAccount.watchlist[String(w.ticker).toUpperCase()] = w; });
+        saveLocalWatchlist();
+      }
+    }
+    const mine = await monkApi("/invest/mine");
+    if (mine && mine.success && Array.isArray(mine.poolAsks)) {
+      monkAccount.poolAsks = mine.poolAsks;
+      renderPoolAskHistory();
+    }
+    updateWatchUi();
+    renderAll();
+  });
+}
+function renderPoolAskHistory() {
+  const sugg = document.getElementById("mkAskSugg");
+  if (!sugg || !monkAccount.poolAsks.length) return;
+  let wrap = document.getElementById("mkAskHist");
+  if (!wrap) {
+    wrap = document.createElement("div");
+    wrap.id = "mkAskHist";
+    wrap.className = "mk-ask-hist";
+    sugg.insertAdjacentElement("afterend", wrap);
+  }
+  const seen = new Set();
+  const recent = monkAccount.poolAsks.filter((x) => { if (!x.q || seen.has(x.q)) return false; seen.add(x.q); return true; }).slice(0, 4);
+  wrap.innerHTML = `<span>最近问过：</span>${recent.map((x) => `<button type="button" data-ask-q="${escapeHtml(x.q)}">${escapeHtml(x.q.slice(0, 26))}${x.q.length > 26 ? "…" : ""}</button>`).join("")}<a href="/me/#invest/pool" style="color:var(--mk-flame);text-decoration:none;margin-left:auto">用户中心全部记录 ↗</a>`;
+}
 const ASK_EXAMPLES = ["光模块里哪些还没怎么涨？", "A 股里谁是英伟达链最纯的？", "存储涨价周期最受益的是哪些？", "技术面最强的 5 只"];
 function initMonkAsk() {
   const box = document.getElementById("mkAsk");
@@ -1417,6 +1528,7 @@ function initMonkAsk() {
     monkApi("/invest/pool-ask", { method: "POST", body: { q } }).then((j) => {
       btn.disabled = false; btn.textContent = "问 Monk";
       if (!j.success) { out.innerHTML = `<p class="monk-take-wait">${escapeHtml(j.error || "这次没答上来，再问一次试试")}</p>`; return; }
+      if (monkAccount.user) { monkAccount.poolAsks.unshift({ q, answer: j.answer, picks: j.picks || [], createdAt: Date.now() }); renderPoolAskHistory(); }
       state.askSet = null; render(j);
     });
   };
@@ -2636,6 +2748,7 @@ function initializeEvents() {
   document.getElementById("resetButton").addEventListener("click", () => {
     state.query = "";
     state.askSet = null;
+    state.watchOnly = false;
     state.market = "全部";
     state.layer = "全部";
     state.sector = "全部";
@@ -2645,6 +2758,12 @@ function initializeEvents() {
     state.graphMode = "全部";
     state.selected = null;
     document.getElementById("searchInput").value = "";
+    updateWatchUi();
+    renderAll();
+  });
+  document.getElementById("watchOnlyBtn")?.addEventListener("click", () => {
+    state.watchOnly = !state.watchOnly;
+    updateWatchUi();
     renderAll();
   });
 
@@ -2739,6 +2858,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   await loadPolicyData();
   initializeEvents();
   initMonkAsk();
+  initMonkAccount();
   renderAll();
   const requestedView = window.location.hash.replace(/^#/, "");
   const initialView = ["graphView", "matrixView", "listView", "discoveryView", "policyView"].includes(requestedView)
