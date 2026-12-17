@@ -1,7 +1,7 @@
 # 线上股票池与美股 / A 股映射实现说明
 
 更新日期：2026-06-23 16:49 CST   
-线上地址：<https://stocks.mastersgo.cc>
+线上地址：<https://monk.party/invest/pool/>
 
 ## 1. 这套系统解决什么问题
 
@@ -67,7 +67,7 @@ flowchart LR
   Quote["server.py<br/>Yahoo 行情抓取 + 60 秒缓存"]
   APIQ["/api/quotes"]
   APIH["/api/health"]
-  Web["stocks.mastersgo.cc"]
+  Web["monk.party/invest/pool"]
 
   US --> Sync
   CN --> Sync
@@ -448,7 +448,7 @@ stock-pool.csv → SYMBOLS / SYMBOL_MARKETS / MARKET_COUNTS
 | 配置 | 当前值 |
 |---|---|
 | Vercel 项目名 | `stock-map` |
-| 正式域名 | `stocks.mastersgo.cc` |
+| 正式域名 | `monk.party/invest/pool/` |
 | API 函数 | `api/quotes.py`、`api/health.py` |
 | `api/quotes.py` 最大时长 | 60 秒 |
 | `api/health.py` 最大时长 | 10 秒 |
@@ -493,9 +493,9 @@ python3 -m py_compile server.py api/quotes.py api/health.py sync_pool.py
 7. 检查线上：
 
 ```text
-https://stocks.mastersgo.cc/api/health
-https://stocks.mastersgo.cc/api/quotes
-https://stocks.mastersgo.cc/stock-pool.csv
+https://monk.party/invest/pool/api/health
+https://monk.party/invest/pool/api/quotes
+https://monk.party/invest/pool/stock-pool.csv
 ```
 
 ### 13.2 新增一只 A 股
@@ -599,8 +599,8 @@ http://127.0.0.1:8765/api/quotes
 6. 部署后检查线上：
 
 ```text
-https://stocks.mastersgo.cc/api/health
-https://stocks.mastersgo.cc/api/quotes
+https://monk.party/invest/pool/api/health
+https://monk.party/invest/pool/api/quotes
 ```
 
 7. 页面视觉检查：

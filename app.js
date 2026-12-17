@@ -3,7 +3,7 @@ const linkStorage = { getItem: key => window.localStorage.getItem(key), setItem:
 const isDesignPreview = location.hostname === 'stocks-design-preview.mastergo.workers.dev';
 const incomingResearch = parseResearchReturn(location.hash);
 // 在 monk.party/invest/pool 上时，可以直接调同站的 Monk 投研接口（/me/api/invest/…）：个股 AI 解读、问股票池。
-// stocks.mastersgo.cc 上没有这些接口，就不显示。
+// 仅独立预览环境外不显示未提供的后端接口。
 const onMonk = location.pathname.startsWith('/invest/pool');
 const deepLinkStock = String(new URLSearchParams(location.search).get('stock') || '').trim().toUpperCase();
 let pendingResearchLink = incomingResearch?.reportId ? incomingResearch : null;
@@ -2718,7 +2718,7 @@ function initializeEvents() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
-  if (isDesignPreview) document.querySelectorAll('a[href^="https://mastersgo.cc"]').forEach(link => {
+  if (isDesignPreview) document.querySelectorAll('a[href^="https://monk.party/invest"]').forEach(link => {
     const url = new URL(link.href);
     link.href = workbenchOrigin(isDesignPreview) + url.pathname + url.hash;
   });

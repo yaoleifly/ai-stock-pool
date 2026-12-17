@@ -111,7 +111,7 @@ Cloudflare runs `npm run build`, copies the UI, data snapshots, and reports into
 Default behavior:
 
 - `/api/health` is computed from the deployed `stock-pool.csv`;
-- `/api/quotes` and `/api/policy` use `UPSTREAM_API_ORIGIN=https://stocks.mastersgo.cc`;
+- `/api/quotes` and `/api/policy` use `UPSTREAM_API_ORIGIN=https://monk.party/invest/pool`;
 - if the policy upstream fails, the Worker falls back to `tpi-latest.json`;
 - if the quote upstream fails, the API returns an explicit degraded state and never invents prices.
 
