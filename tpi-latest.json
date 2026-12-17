@@ -1,28 +1,28 @@
 {
-  "asOf": "2026-12-17T16:42:37.107176+00:00",
+  "asOf": "2026-12-17T21:20:50.511680+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力处于高位，重点观察政策是否出现延期、豁免或谈判措辞软化。",
   "index": {
-    "value": 64.2,
+    "value": 62.3,
     "zone": "high_pressure",
-    "change5d": -20.4
+    "change5d": -22.2
   },
   "drivers": [
     {
       "id": "approval",
       "name": "净支持率",
       "weight": 0.25,
-      "pressureScore": 81.2,
-      "value": "-22.4pt",
-      "changeLabel": "较约30日前 -0.4pt",
+      "pressureScore": 80.8,
+      "value": "-22.1pt",
+      "changeLabel": "较约30日前 -1.3pt",
       "direction": "净支持率下降增加压力",
       "interpretation": "民调越弱，强硬政策的政治承受空间越小。",
-      "updatedAt": "2026-12-14T12:00:00+00:00",
+      "updatedAt": "2026-12-17T12:00:00+00:00",
       "freshness": "current",
       "freshnessLabel": "跟随源站更新",
-      "sourceName": "Pollfinity 聚合 · 20项有效民调",
+      "sourceName": "Pollfinity 聚合 · 16项有效民调",
       "sourceTier": "aggregator",
       "sourceUrl": "https://pollfinity.com/averages"
     },
@@ -35,7 +35,7 @@
       "changeLabel": "近5日 +4bp",
       "direction": "收益率上升增加压力",
       "interpretation": "融资成本越高，财政与市场承受力越弱。",
-      "updatedAt": "2026-12-17T16:27:25+00:00",
+      "updatedAt": "2026-12-17T19:59:55+00:00",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
@@ -46,12 +46,12 @@
       "id": "move",
       "name": "债券波动率",
       "weight": 0.15,
-      "pressureScore": 68.2,
-      "value": "86.72",
-      "changeLabel": "近5日 +0.63",
+      "pressureScore": 68.1,
+      "value": "86.67",
+      "changeLabel": "近5日 +0.58",
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
-      "updatedAt": "2026-12-17T16:17:15+00:00",
+      "updatedAt": "2026-12-17T21:02:30+00:00",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
@@ -62,12 +62,12 @@
       "id": "spx",
       "name": "标普500",
       "weight": 0.2,
-      "pressureScore": 20.2,
-      "value": "7,164.8",
-      "changeLabel": "近5日 +1.68%",
+      "pressureScore": 13.0,
+      "value": "7,196.6",
+      "changeLabel": "近5日 +2.13%",
       "direction": "下跌增加压力",
       "interpretation": "股市回撤会强化政策反馈；上涨则释放压力。",
-      "updatedAt": "2026-12-17T16:42:34+00:00",
+      "updatedAt": "2026-12-17T21:20:00+00:00",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
@@ -78,12 +78,12 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 69.0,
-      "value": "20.94",
-      "changeLabel": "近5日 -5.29",
+      "pressureScore": 66.4,
+      "value": "20.26",
+      "changeLabel": "近5日 -5.97",
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
-      "updatedAt": "2026-12-17T16:27:31+00:00",
+      "updatedAt": "2026-12-17T21:05:46+00:00",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
@@ -111,7 +111,7 @@
     {
       "id": "political",
       "name": "政治承受力",
-      "score": 81.2,
+      "score": 80.8,
       "components": [
         "净支持率"
       ],
@@ -131,7 +131,7 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 52.5,
+      "score": 49.2,
       "components": [
         "MOVE",
         "标普500",
@@ -155,42 +155,42 @@
     {
       "date": "2026-10-28",
       "label": "10.28",
-      "value": 70.7
+      "value": 70.5
     },
     {
       "date": "2026-11-04",
       "label": "11.04",
-      "value": 70.4
+      "value": 70.2
     },
     {
       "date": "2026-11-11",
       "label": "11.11",
-      "value": 69.8
+      "value": 69.7
     },
     {
       "date": "2026-11-18",
       "label": "11.18",
-      "value": 87.2
+      "value": 87.1
     },
     {
       "date": "2026-11-25",
       "label": "11.25",
-      "value": 83.5
+      "value": 83.4
     },
     {
       "date": "2026-12-03",
       "label": "12.03",
-      "value": 64.1
+      "value": 63.9
     },
     {
       "date": "2026-12-10",
       "label": "12.10",
-      "value": 84.6
+      "value": 84.5
     },
     {
       "date": "2026-12-17",
       "label": "12.17",
-      "value": 67.5
+      "value": 65.4
     }
   ],
   "policyEvents": [
@@ -199,31 +199,17 @@
       "name": "关税与贸易",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 4,
-        "softening": 3,
+        "escalation": 6,
+        "softening": 1,
         "execution": 0,
         "monitoring": 1
       },
       "items": [
         {
-          "title": "India, US finalise interim trade deal: what's in it for both sides? - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-15T05:31:29+00:00",
-          "phase": "softening"
-        },
-        {
-          "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
-          "source": "NBC News",
-          "publishedAt": "2026-12-15T10:18:20+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "Thousands of US Firms Are Still Waiting for Trump Tariff Refunds - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5",
-          "source": "Bloomberg",
-          "publishedAt": "2026-12-17T12:00:01+00:00",
+          "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - WRAL",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkdwaVZsSERsVlZ4MW9iQ1dvb0x6dE1uYXBWWGhQVXlnZjhJcVFJRWJIdHExbUFuU2dnSmpicHBJLWVKdF92Ukw1WkNERVZPOEU5X000VWxaQXZBT1B4Q2NabHIxZlhOMlBWUGYyczl6cUpQbXBIOFYySGhLeGIzYWNoVG5FVU9QeFBIc0k5NXoxSlZtTzk3a21GdDR3dG85SHlFVUFscw?oc=5",
+          "source": "WRAL",
+          "publishedAt": "2026-12-17T20:54:08+00:00",
           "phase": "escalation"
         },
         {
@@ -232,6 +218,20 @@
           "source": "Toronto Star",
           "publishedAt": "2026-12-16T19:30:00+00:00",
           "phase": "monitoring"
+        },
+        {
+          "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see ‘progress’: Hoekstra - Toronto Star",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdHFVbGNsUEZXS3hEVm1uWkRfeWhfcVJrX1o1MlNBUGh3cWY1bHh3X3Q3UnVZZkdEbE1BQmlDNjdvcXhMekhSVU5Pa2g1b2FmdlE0cWxuS21tZGZfeEVaN3BjQTl4S09oX0ZtMUc0S19UaHJPUHVabFdDVVhWeEZad1NJNjNNX29tN0pFdlgyamtyclRNdHdnNXRfdEZvbEw0a3psbVNra2gtaHZyOUJlQ1l3Q2NLZTNJbHBUbjFFNjc1bVduS2hOYk9pQWVqT0xudVVBaDhQRF81RlBSenNIRlhIQ25Ja0tTbnlMZDBXdXRoQ2lLWjhKNVEtVQ?oc=5",
+          "source": "Toronto Star",
+          "publishedAt": "2026-12-17T16:06:13+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1Y1TWFSSUdSbFY2UTdmTTZ5VHpHOWVDandoZWFGN0RnVkhYY1ljTFg0MTZ3RWVlLU1XcHRhQktONW91V0d0V0pkQXdIQllOWEE0SFM0N1RscHltalFzalhmRF83djNWcUM1X3N1UmJWRFNUQ2hVQVNqYXhFck9IX0lsejBtUTNCVjFPWHRPMGZQQzNK?oc=5",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-12-15T13:35:37+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T16:42:36.564365+00:00",
+      "updatedAt": "2026-12-17T21:20:49.517557+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -265,24 +265,24 @@
           "phase": "monitoring"
         },
         {
-          "title": "US Policy on Chip Exports, Taiwan Unchanged, Official Says - Bloomberg",
+          "title": "US Policy on Chip Exports, Taiwan Unchanged, Official Says - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDdsc1NTNS0wOF83WTNZQlpteDNLQldWdWFtZ2thclR0THhRbFZ6VWowaTdXTGpfckctRkU1eHpOcDhQbmdkNVBoUUtMOThuOWI3dk5oaEhuc1M4NmhZckJKdEdrZzhsWWc0aHluQzFITDlaTTNwM0dlT1ZzMm9MWU4wRGVNSW5yUlZiT0tuZFVkcWlnTEsyOUFiNkF2c3ltTzZwMC1lVnFsM00?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "publishedAt": "2026-12-17T00:54:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Trump’s policy on chips has put short-term gain ahead of national security - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkE3LXNuVVg5VThfSVktMTd2aGFacG1wbERDYkJnWFdlVGFiUEtTTmo2bTItR21mNWVVSERyZ2tBOHFvQ3JkY0RDSVdVZzVBQUxpM2FORHM2LVNyZ0hGa3JJQ3Q1d09qTG5aa1RMUlEyZlR0MklzRDRuRHc2cTl0QThUVdIBiAFBVV95cUxPSmZkMUo1NnhESmJtaXlPMHFJd3hGTUF5RW9YaW5oUm9pN1VlUnNJcU92Uy1WVFFoVXFfVnJWbnpNNTlMcFNQVUF0aVNzNk1rTGNrWXhiLTJQVE8yVWtydkhxeDlxTGtMNUxZVF9NQlJxeG5rejU3R1BxQ1owOGt1M0d0ZUtXZTBv?oc=5",
-          "source": "The Hill",
-          "publishedAt": "2026-12-17T12:30:00+00:00",
+          "title": "Chinese state media claims Trump is open to expanding chip exports — no U.S. confirmation or policy changes yet - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUExUMTN5cW0ycG9zWGk1WVRDd05xUHJ5V3NSLWFGVVYxaXFYZ1hVUERLUXk2T0N5WG5VN2QyZEZ5OXNGeTcxakp1UHpCWmxBY3hTaU9BTnE2SnI4ZDhIbFpucUpEM3VzMW5uUTJEVmFjZEp2UWFRbnFuOGI5WnZ6dXpWMlY3Y0VMMUE2Y2FXd1pIdzlXMUJKZDhzcGh4NFh0cFAtYWRvVENEUHFHbU00UWZLYV84aWFWM0JZbVQ5aVFSRTU0VDFhY2d0REJqYUpuMjZaMTk4SjdkS2FtaW5LcTVEVEVuMG1YMUdBYzVzS0hMeFl4N19xUVZR?oc=5",
+          "source": "Tom's Hardware",
+          "publishedAt": "2026-12-17T12:40:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Trump Open to Semiconductor Cooperation With China on Non-Advanced Chips - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXdJX1ZjNElkYzBYYUV4MFJhMDZmcjg2cGVlUktQUldLQ2h2VUZsQWRLMEw5dnJON1Q4RjM2RG81OE9VR0VwT0J0aDVQbXEyRElUSkhQVUZDU2tuaTlTM3pzWU4tdW5lc2dXRm04M0xRUHZFdzlQclVUczcxSUZRUFZGZ2I?oc=5",
-          "source": "조선일보",
-          "publishedAt": "2026-12-17T15:47:23+00:00",
+          "title": "Trump administration mum on moving chip oversight - Semafor",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzhpUFhTN0VNLWpJbkJPbk1yN24wN2RNN1ZreGdqamlFSTgwcmg5TEc4MzA3T1JWYVZRczQ3RTMtbEUxNEZpZ1JVRGNfcVQ1R3gxaVdEemNWWk9LYnFqVFFEQm5IWHdrT3ZIeUVXY08wU1NjclJybV9hd1hNdHZ2MEVXXzVnT1hHdlpSa2dPZ1BjaEsxcE1N?oc=5",
+          "source": "Semafor",
+          "publishedAt": "2026-12-16T10:15:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T16:42:36.423982+00:00",
+      "updatedAt": "2026-12-17T21:20:49.515091+00:00",
       "phaseLabel": "持续监测",
       "pressureInteraction": "目前以监测为主，等待明确政策文本或行动。"
     },
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T16:42:36.430471+00:00",
+      "updatedAt": "2026-12-17T21:20:49.548571+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-17T16:42:36.539806+00:00",
+      "updatedAt": "2026-12-17T21:20:49.602134+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,8 +406,8 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-17T16:42:37.105459+00:00",
-    "aggregateScore": 63.2,
+    "asOf": "2026-12-17T21:20:50.509931+00:00",
+    "aggregateScore": 62.0,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
     "coverage": {
@@ -418,8 +418,8 @@
       {
         "ticker": "MU",
         "company": "Micron",
-        "currentPrice": 837.16,
-        "updatedAt": "2026-12-17T16:42:36+00:00",
+        "currentPrice": 859.81,
+        "updatedAt": "2026-12-17T21:00:00+00:00",
         "sourceName": "Yahoo Finance Analysis + Market Data",
         "sourceUrl": "https://finance.yahoo.com/quote/MU/analysis/",
         "earningsCalendar": {
@@ -1795,17 +1795,17 @@
             "price": 801.79,
             "priceIndex": 108.5,
             "sectorIndex": 88.28,
-            "volume": 42821100
+            "volume": 43392100
           },
           {
             "date": "2026-12-17",
-            "price": 837.16,
-            "priceIndex": 113.28,
-            "sectorIndex": 94.32,
-            "volume": 18591589
+            "price": 859.81,
+            "priceIndex": 116.35,
+            "sectorIndex": 95.99,
+            "volume": 45610765
           }
         ],
-        "score": 72.1,
+        "score": 71.0,
         "zone": "crowded",
         "label": "一致预期拥挤",
         "evidence": [
@@ -1819,10 +1819,10 @@
           "targetMedian": 1500.0,
           "targetLow": 361.0,
           "targetHigh": 3000.0,
-          "targetUpside": 66.6,
-          "return5d": 17.9,
-          "return20d": 18.7,
-          "drawdown3m": -23.7,
+          "targetUpside": 62.2,
+          "return5d": 21.1,
+          "return20d": 21.9,
+          "drawdown3m": -21.6,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
           "analystCount": 45,
@@ -1932,7 +1932,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -4.9,
+        "scoreChange7d": -6.0,
         "historyStatus": {
           "points": 69,
           "firstDate": "2026-08-04",
@@ -2918,8 +2918,8 @@
       {
         "ticker": "MRVL",
         "company": "Marvell",
-        "currentPrice": 172.43,
-        "updatedAt": "2026-12-17T16:42:35+00:00",
+        "currentPrice": 176.69,
+        "updatedAt": "2026-12-17T21:00:00+00:00",
         "sourceName": "Yahoo Finance Analysis + Market Data",
         "sourceUrl": "https://finance.yahoo.com/quote/MRVL/analysis/",
         "earningsCalendar": {
@@ -2943,9 +2943,9 @@
             "excess": 5.1
           },
           "day20": {
-            "stock": 12.2,
-            "sector": 0.9,
-            "excess": 11.3
+            "stock": 15.0,
+            "sector": 2.7,
+            "excess": 12.3
           },
           "reactionVolumeRatio": 1.48,
           "classification": "relative_strength",
@@ -4314,17 +4314,17 @@
             "price": 159.15,
             "priceIndex": 97.4,
             "sectorIndex": 88.28,
-            "volume": 23850600
+            "volume": 23943300
           },
           {
             "date": "2026-12-17",
-            "price": 172.43,
-            "priceIndex": 105.52,
-            "sectorIndex": 94.32,
-            "volume": 12839051
+            "price": 176.68,
+            "priceIndex": 108.13,
+            "sectorIndex": 95.99,
+            "volume": 30733229
           }
         ],
-        "score": 69.3,
+        "score": 68.5,
         "zone": "crowded",
         "label": "一致预期拥挤",
         "evidence": [
@@ -4339,10 +4339,10 @@
           "targetMedian": 250.0,
           "targetLow": 145.0,
           "targetHigh": 370.0,
-          "targetUpside": 47.8,
-          "return5d": 18.8,
-          "return20d": 18.5,
-          "drawdown3m": -39.9,
+          "targetUpside": 44.2,
+          "return5d": 21.7,
+          "return20d": 21.4,
+          "drawdown3m": -38.4,
           "targetRaises45d": 0,
           "targetCuts45d": 9,
           "analystCount": 38,
@@ -4452,7 +4452,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 2.0,
+        "scoreChange7d": 1.2,
         "historyStatus": {
           "points": 69,
           "firstDate": "2026-08-04",
@@ -5438,8 +5438,8 @@
       {
         "ticker": "AMD",
         "company": "AMD",
-        "currentPrice": 495.62,
-        "updatedAt": "2026-12-17T16:42:34+00:00",
+        "currentPrice": 507.18,
+        "updatedAt": "2026-12-17T21:00:01+00:00",
         "sourceName": "Yahoo Finance Analysis + Market Data",
         "sourceUrl": "https://finance.yahoo.com/quote/AMD/analysis/",
         "earningsCalendar": {
@@ -6834,17 +6834,17 @@
             "price": 454.45,
             "priceIndex": 105.79,
             "sectorIndex": 88.28,
-            "volume": 30110600
+            "volume": 30240500
           },
           {
             "date": "2026-12-17",
-            "price": 495.61,
-            "priceIndex": 115.38,
-            "sectorIndex": 94.32,
-            "volume": 12200431
+            "price": 507.18,
+            "priceIndex": 118.07,
+            "sectorIndex": 95.99,
+            "volume": 30650388
           }
         ],
-        "score": 69.0,
+        "score": 65.7,
         "zone": "crowded",
         "label": "一致预期拥挤",
         "evidence": [
@@ -6858,11 +6858,11 @@
           "targetMedian": 650.0,
           "targetLow": 500.0,
           "targetHigh": 1250.0,
-          "targetUpside": 29.8,
-          "return5d": 21.6,
-          "return20d": -6.5,
-          "drawdown3m": -23.7,
-          "targetRaises45d": 8,
+          "targetUpside": 26.8,
+          "return5d": 24.5,
+          "return20d": -4.3,
+          "drawdown3m": -21.9,
+          "targetRaises45d": 7,
           "targetCuts45d": 4,
           "analystCount": 49,
           "epsChange30d": 0.2,
@@ -6971,7 +6971,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -11.0,
+        "scoreChange7d": -14.3,
         "historyStatus": {
           "points": 69,
           "firstDate": "2026-08-04",
@@ -7957,8 +7957,8 @@
       {
         "ticker": "SMCI",
         "company": "Super Micro",
-        "currentPrice": 24.68,
-        "updatedAt": "2026-12-17T16:42:35+00:00",
+        "currentPrice": 25.44,
+        "updatedAt": "2026-12-17T21:00:00+00:00",
         "sourceName": "Yahoo Finance Analysis + Market Data",
         "sourceUrl": "https://finance.yahoo.com/quote/SMCI/analysis/",
         "earningsCalendar": {
@@ -9013,14 +9013,14 @@
             "price": 23.04,
             "priceIndex": 89.65,
             "sectorIndex": 88.28,
-            "volume": 32984900
+            "volume": 33093800
           },
           {
             "date": "2026-12-17",
-            "price": 24.68,
-            "priceIndex": 96.05,
-            "sectorIndex": 94.32,
-            "volume": 15805275
+            "price": 25.44,
+            "priceIndex": 98.99,
+            "sectorIndex": 95.99,
+            "volume": 35603825
           }
         ],
         "score": 61.0,
@@ -9038,10 +9038,10 @@
           "targetMedian": 45.0,
           "targetLow": 18.0,
           "targetHigh": 65.0,
-          "targetUpside": 76.6,
-          "return5d": 10.3,
-          "return20d": 1.3,
-          "drawdown3m": -45.1,
+          "targetUpside": 71.4,
+          "return5d": 13.7,
+          "return20d": 4.4,
+          "drawdown3m": -43.4,
           "targetRaises45d": 2,
           "targetCuts45d": 0,
           "analystCount": 15,
@@ -10137,8 +10137,8 @@
       {
         "ticker": "AVGO",
         "company": "Broadcom",
-        "currentPrice": 379.73,
-        "updatedAt": "2026-12-17T16:42:35+00:00",
+        "currentPrice": 389.05,
+        "updatedAt": "2026-12-17T21:00:01+00:00",
         "sourceName": "Yahoo Finance Analysis + Market Data",
         "sourceUrl": "https://finance.yahoo.com/quote/AVGO/analysis/",
         "earningsCalendar": {
@@ -10157,8 +10157,8 @@
           "breakDate": "2026-09-14",
           "firstCutDate": null,
           "lagDays": null,
-          "currentDrawdown": -9.1,
-          "label": "曾触发回撤，现已修复至-9.1%"
+          "currentDrawdown": -6.9,
+          "label": "曾触发回撤，现已修复至-6.9%"
         },
         "targetEvents": [
           {
@@ -11514,17 +11514,17 @@
             "price": 360.68,
             "priceIndex": 97.4,
             "sectorIndex": 88.28,
-            "volume": 37713200
+            "volume": 37803000
           },
           {
             "date": "2026-12-17",
-            "price": 379.73,
-            "priceIndex": 102.54,
-            "sectorIndex": 94.32,
-            "volume": 13600483
+            "price": 389.05,
+            "priceIndex": 105.06,
+            "sectorIndex": 95.99,
+            "volume": 40832015
           }
         ],
-        "score": 55.6,
+        "score": 53.7,
         "zone": "watch",
         "label": "观察背离",
         "evidence": [
@@ -11538,10 +11538,10 @@
           "targetMedian": 490.0,
           "targetLow": 350.0,
           "targetHigh": 690.0,
-          "targetUpside": 32.2,
-          "return5d": 17.7,
-          "return20d": 7.3,
-          "drawdown3m": -0.0,
+          "targetUpside": 29.0,
+          "return5d": 20.6,
+          "return20d": 9.9,
+          "drawdown3m": 0.0,
           "targetRaises45d": 0,
           "targetCuts45d": 0,
           "analystCount": 47,
@@ -11651,7 +11651,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": -24.8,
+        "scoreChange7d": -26.7,
         "historyStatus": {
           "points": 69,
           "firstDate": "2026-08-04",
@@ -12637,8 +12637,8 @@
       {
         "ticker": "NVDA",
         "company": "NVIDIA",
-        "currentPrice": 135.63,
-        "updatedAt": "2026-12-17T16:42:35+00:00",
+        "currentPrice": 137.77,
+        "updatedAt": "2026-12-17T21:00:00+00:00",
         "sourceName": "Yahoo Finance Analysis + Market Data",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/analysis/",
         "earningsCalendar": {
@@ -14033,14 +14033,14 @@
             "price": 123.28,
             "priceIndex": 64.88,
             "sectorIndex": 88.28,
-            "volume": 309337100
+            "volume": 312834900
           },
           {
             "date": "2026-12-17",
-            "price": 135.63,
-            "priceIndex": 71.38,
-            "sectorIndex": 94.32,
-            "volume": 171012187
+            "price": 137.77,
+            "priceIndex": 72.51,
+            "sectorIndex": 95.99,
+            "volume": 377727057
           }
         ],
         "score": 52.1,
@@ -14056,10 +14056,10 @@
           "targetMedian": 230.0,
           "targetLow": 135.0,
           "targetHigh": 350.0,
-          "targetUpside": 71.1,
-          "return5d": 8.0,
-          "return20d": -10.2,
-          "drawdown3m": -43.3,
+          "targetUpside": 68.4,
+          "return5d": 9.7,
+          "return20d": -8.7,
+          "drawdown3m": -42.4,
           "targetRaises45d": 0,
           "targetCuts45d": 15,
           "analystCount": 58,
@@ -15159,7 +15159,7 @@
     "benchmark": {
       "ticker": "SOXX",
       "status": "live",
-      "updatedAt": "2026-12-17T16:42:35+00:00"
+      "updatedAt": "2026-12-17T21:00:00+00:00"
     },
     "history": {
       "updatedAt": "2026-12-17T15:46:15.478111+00:00",
@@ -15270,8 +15270,8 @@
       "name": "净支持率",
       "freshness": "current",
       "freshnessLabel": "跟随源站更新",
-      "updatedAt": "2026-12-14T12:00:00+00:00",
-      "sourceName": "Pollfinity 聚合 · 20项有效民调",
+      "updatedAt": "2026-12-17T12:00:00+00:00",
+      "sourceName": "Pollfinity 聚合 · 16项有效民调",
       "sourceUrl": "https://pollfinity.com/averages"
     },
     {
@@ -15279,7 +15279,7 @@
       "name": "10年期美债",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
-      "updatedAt": "2026-12-17T16:27:25+00:00",
+      "updatedAt": "2026-12-17T19:59:55+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ETNX/"
     },
@@ -15288,7 +15288,7 @@
       "name": "债券波动率",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
-      "updatedAt": "2026-12-17T16:17:15+00:00",
+      "updatedAt": "2026-12-17T21:02:30+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EMOVE/"
     },
@@ -15297,7 +15297,7 @@
       "name": "标普500",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
-      "updatedAt": "2026-12-17T16:42:34+00:00",
+      "updatedAt": "2026-12-17T21:20:00+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
@@ -15306,7 +15306,7 @@
       "name": "股市恐慌",
       "freshness": "live",
       "freshnessLabel": "最新交易时点",
-      "updatedAt": "2026-12-17T16:27:31+00:00",
+      "updatedAt": "2026-12-17T21:05:46+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     },
