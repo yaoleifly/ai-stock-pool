@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-21T02:20:04.157889+00:00",
+  "asOf": "2026-12-21T09:13:51.200278+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力尚未进入高位，政策转向仍缺少足够的市场与政治约束。",
   "index": {
-    "value": 58.1,
+    "value": 58.4,
     "zone": "neutral",
-    "change5d": -24.0
+    "change5d": -23.7
   },
   "drivers": [
     {
@@ -78,14 +78,14 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 45.4,
-      "value": "17.39",
-      "changeLabel": "近5日 -5.86",
+      "pressureScore": 47.3,
+      "value": "17.74",
+      "changeLabel": "近5日 -6.87",
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
-      "updatedAt": "2026-12-18T21:15:01+00:00",
-      "freshness": "delayed",
-      "freshnessLabel": "最近交易日",
+      "updatedAt": "2026-12-21T08:58:46+00:00",
+      "freshness": "live",
+      "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -131,14 +131,14 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 39.7,
+      "score": 40.3,
       "components": [
         "MOVE",
         "标普500",
         "VIX"
       ],
       "interpretation": "衡量风险资产和波动率是否形成即时反馈。",
-      "level": "偏低"
+      "level": "中性"
     },
     {
       "id": "inflation",
@@ -155,7 +155,7 @@
     {
       "date": "2026-10-29",
       "label": "10.29",
-      "value": 66.4
+      "value": 66.3
     },
     {
       "date": "2026-11-05",
@@ -190,7 +190,7 @@
     {
       "date": "2026-12-18",
       "label": "12.18",
-      "value": 60.0
+      "value": 59.9
     }
   ],
   "policyEvents": [
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-21T02:20:03.355525+00:00",
+      "updatedAt": "2026-12-21T09:13:50.179071+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -258,20 +258,6 @@
       },
       "items": [
         {
-          "title": "US Senate passes chip export controls amid Nvidia scandal - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-21T01:50:30+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "House sets Monday votes on chip export controls amid Nvidia scandal - Politico",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMV9LQnFoX3dHTEd4UEVXYndkdHVlTHhPZnRYQjdPQXd6YUJhMnRRRExiTUxkX3pES2dyeVFTQXJjZVJGdHNwLU55OEM3OXlXZm5qUFV4VWZTMEJsM05HTUU4bVEtVk1HN2VfSm5FZmx1Zmt1YjctdC1taGhkQ2hiOUM3MDNvQlVISVZsYTBhbklZUm5CMzNsT0p2OGZCT0hvUjVMMENtc3RFSGY2aFYwdGFwTXgzRlFGOGNvWndIWmZINjVfUXJMd25Zc09GNUk?oc=5",
-          "source": "Politico",
-          "publishedAt": "2026-12-19T02:19:04+00:00",
-          "phase": "monitoring"
-        },
-        {
           "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
           "source": "CNBC",
@@ -279,11 +265,25 @@
           "phase": "monitoring"
         },
         {
-          "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-21T01:55:30+00:00",
+          "title": "House sets Monday votes on chip export controls amid Nvidia scandal - Politico",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMV9LQnFoX3dHTEd4UEVXYndkdHVlTHhPZnRYQjdPQXd6YUJhMnRRRExiTUxkX3pES2dyeVFTQXJjZVJGdHNwLU55OEM3OXlXZm5qUFV4VWZTMEJsM05HTUU4bVEtVk1HN2VfSm5FZmx1Zmt1YjctdC1taGhkQ2hiOUM3MDNvQlVISVZsYTBhbklZUm5CMzNsT0p2OGZCT0hvUjVMMENtc3RFSGY2aFYwdGFwTXgzRlFGOGNvWndIWmZINjVfUXJMd25Zc09GNUk?oc=5",
+          "source": "Politico",
+          "publishedAt": "2026-12-19T02:05:56+00:00",
           "phase": "monitoring"
+        },
+        {
+          "title": "Senate passes chip export control legislation, sends package to House - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-12-20T16:22:20+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZmRnTFp2RW1wZ3h0bmsxNEZOUmlCYUJwRmdYYnNKRDZITjRicmlBb1FFY1dKUUQtTWd4OElxMTBYQkkxb1h3REFqTXhJRTFOUmlpWXE2SUs4VE5MbTZuVnFFeEt3RzZ0Nm1hYlVzVExwRGNOeHlnSjhXT1kxOGg0aVdVTnZJb2FRMU5QMDNoTzRmRmtXQjlSbXdFTWJTdHY4eU5kM1F1NndTSTh2eUhSODRtOEpIX2Rnc2c1c3FBeUtQZFdfcm43MFdB0gHKAUFVX3lxTE5TaHFMYTNtOHUzZ2VDQk1qblh1TlpvRGlZZVY1SDNVRXRkZmRBVEYwT3pqdTROOFFUaVlrY1F2WUl1MEIxNkMxSFhTMmlaYXBHWlMzdWdjQWl1ODlwYWVLUEhySzRiUnFacGFla0xiVTZFczQ0aExQVE16bDR6Z3FLY2MyS1NEdUpvd0JsOE0yS1FsOEs0VHpZUkk1NW9UMEdUVWlWd081X0V6TlY1dUhYLVV6VTgxNHRrcXhucXk1Y1VSTV9YRkFQeHc?oc=5",
+          "source": "South China Morning Post",
+          "publishedAt": "2026-12-20T17:31:13+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-21T02:20:03.201474+00:00",
+      "updatedAt": "2026-12-21T09:13:50.067818+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-21T02:20:03.338582+00:00",
+      "updatedAt": "2026-12-21T09:13:50.108407+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -356,9 +356,9 @@
       "phase": "escalation",
       "phaseCounts": {
         "escalation": 1,
-        "softening": 1,
+        "softening": 0,
         "execution": 0,
-        "monitoring": 6
+        "monitoring": 7
       },
       "items": [
         {
@@ -376,17 +376,17 @@
           "phase": "monitoring"
         },
         {
-          "title": "Sound Policies, Not Subsidies: Data Center Equipment Tax Exemptions - National Taxpayers Union",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONWczR0pKSUwzeTZ0bXFlSEFxSldYSFRlMERfdFBPa1pWY1VYOFpmSDhrUXBNMjBPNFU0d3dtdTJ2cTdjcXEwVWtsWllTU3N4S2tCQ0stbHpvT0NiZ2VZWnRkVEFOY0ZEcm5tNDhBRHZvV09vb3dwOWVKSjNkQ3JwU1VuU3liM1IzQ0lXZWhlcVRzU2lPZlBLWG9VajgtUnZMMHVPY2lSdTM?oc=5",
-          "source": "National Taxpayers Union",
-          "publishedAt": "2026-07-22T07:00:00+00:00",
-          "phase": "softening"
-        },
-        {
           "title": "Fossil-fuel firms in line for billions in benefits after answering Trump’s donation call | US politics - The Guardian",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFNsVnMtdHZtLWlfWXZtMDZTQ1lmeFN6X2pFVjFBOXV3bXFxRFdOcE5hdkVyWnYzaG9PTWUxMHlId0oxT0l1b1Z6WFJfYzZYNEZ6X0lxczBQWjBsU1h6bm5BVnZHd3dOUmRHdGpJc19hTnh1bmhnVnZLQlJVQmw5VFlR?oc=5",
           "source": "The Guardian",
           "publishedAt": "2026-09-24T07:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts - Center on Budget and Policy Priorities",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
+          "source": "Center on Budget and Policy Priorities",
+          "publishedAt": "2026-02-11T08:00:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-21T02:20:03.327480+00:00",
+      "updatedAt": "2026-12-21T09:13:50.274302+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-21T02:20:04.155643+00:00",
+    "asOf": "2026-12-21T09:13:51.198102+00:00",
     "aggregateScore": 62.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
@@ -4450,7 +4450,7 @@
               "eps": {
                 "current": 8.08494,
                 "value30dAgo": 8.08438,
-                "value60dAgo": 7.57674,
+                "value60dAgo": 7.57694,
                 "change30d": 0.0,
                 "change60d": 6.7
               },
@@ -4469,7 +4469,7 @@
               "eps": {
                 "current": 17.64064,
                 "value30dAgo": 17.63825,
-                "value60dAgo": 15.8552,
+                "value60dAgo": 15.85599,
                 "change30d": 0.0,
                 "change60d": 11.3
               },
@@ -15407,9 +15407,9 @@
     {
       "id": "vix",
       "name": "股市恐慌",
-      "freshness": "delayed",
-      "freshnessLabel": "最近交易日",
-      "updatedAt": "2026-12-18T21:15:01+00:00",
+      "freshness": "live",
+      "freshnessLabel": "最新交易时点",
+      "updatedAt": "2026-12-21T08:58:46+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     },
