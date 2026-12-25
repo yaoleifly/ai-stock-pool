@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25T06:27:48.003733+00:00",
+  "asOf": "2026-12-25T14:54:00.728946+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -7,7 +7,7 @@
   "index": {
     "value": 53.5,
     "zone": "neutral",
-    "change5d": -12.8
+    "change5d": -12.7
   },
   "drivers": [
     {
@@ -78,7 +78,7 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 12.5,
+      "pressureScore": 12.2,
       "value": "14.82",
       "changeLabel": "近5日 -5.56",
       "direction": "指数上升增加压力",
@@ -131,7 +131,7 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 27.4,
+      "score": 27.3,
       "components": [
         "MOVE",
         "标普500",
@@ -185,7 +185,7 @@
     {
       "date": "2026-12-17",
       "label": "12.17",
-      "value": 66.3
+      "value": 66.2
     },
     {
       "date": "2026-12-24",
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-25T06:27:47.338896+00:00",
+      "updatedAt": "2026-12-25T14:53:59.999680+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -259,17 +259,17 @@
       "items": [
         {
           "title": "Trump says he’ll sign bill restricting export of advanced chips - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kWXRQYTctUUxNMzl6Slp0c0NMdWZaTldENU5QcldjdUJsY0kxb2ZkNnVZcjZ0X0hDUUNRYTZhRElicURpaHoyWTZEUFl2OWFHZEZBYzNvS0RWQkJDeG1Xc1hfLW1iV3U0YTBB?oc=5",
           "source": "CNN",
           "publishedAt": "2026-12-24T18:15:16+00:00",
           "phase": "escalation"
         },
         {
-          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-          "source": "WSJ",
-          "publishedAt": "2026-12-23T12:58:00+00:00",
-          "phase": "escalation"
+          "title": "Trump will sign sweeping export controls bill despite reservations - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+          "source": "NBC News",
+          "publishedAt": "2026-12-24T17:38:00+00:00",
+          "phase": "monitoring"
         },
         {
           "title": "Trump Signals Imminent Signing of AI Chip Export Controls Amid China’s Retaliation Threat - kaohoon international",
@@ -279,11 +279,11 @@
           "phase": "escalation"
         },
         {
-          "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
-          "source": "NBC News",
-          "publishedAt": "2026-12-22T21:17:29+00:00",
-          "phase": "monitoring"
+          "title": "Trump to sign Bill restricting China’s access to AI chips; Beijing threatens retaliation - The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTG9zcmc5V1NMQTZENWxIZ2dZV2pXM3NfVVNxVlpaX3ZKczBTdDNtS3N3d0xscGdWTjhBQVl2NFBlTHVocVE0NkpxWVR0SEpjdmFnOXJBd2QySndfY3R3NDc0WjMyRVVBSzNWcjFLNDdUanRQaFd2VnVZNnd3XzRlT3hLSmJSeWdReE9Gcm5Zam5KYUtyM0NoYUJUQTVodG96RFpnaGxlenV0MWhrM2ZtUzZTMVRCUTQ5TUE?oc=5",
+          "source": "The Straits Times",
+          "publishedAt": "2026-12-24T20:13:00+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-25T06:27:47.241364+00:00",
+      "updatedAt": "2026-12-25T14:53:59.987094+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-25T06:27:47.236494+00:00",
+      "updatedAt": "2026-12-25T14:54:00.016692+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -355,10 +355,10 @@
       "name": "财政、税收与产业补贴",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 1,
+        "escalation": 2,
         "softening": 0,
         "execution": 0,
-        "monitoring": 7
+        "monitoring": 6
       },
       "items": [
         {
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-25T06:27:47.313353+00:00",
+      "updatedAt": "2026-12-25T14:54:00.062874+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     }
@@ -406,10 +406,10 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-25T06:27:48.001486+00:00",
-    "aggregateScore": 66.1,
+    "asOf": "2026-12-25T14:54:00.726729+00:00",
+    "aggregateScore": 64.4,
     "aggregateLabel": "偏高",
-    "highRiskCount": 4,
+    "highRiskCount": 3,
     "coverage": {
       "received": 6,
       "requested": 6
@@ -8187,2255 +8187,6 @@
         }
       },
       {
-        "ticker": "SMCI",
-        "company": "Super Micro",
-        "currentPrice": 27.68,
-        "updatedAt": "2026-12-24T18:00:00+00:00",
-        "sourceName": "Yahoo Finance Analysis + Market Data",
-        "sourceUrl": "https://finance.yahoo.com/quote/SMCI/analysis/",
-        "earningsCalendar": {
-          "lastCallDate": "2026-11-03T22:00:00+00:00",
-          "nextCallDate": null,
-          "nextReportDate": "2027-02-02T21:00:00+00:00",
-          "nextDateEstimated": true
-        },
-        "earningsWindow": {
-          "status": "complete",
-          "eventDate": "2026-11-03",
-          "benchmark": "SOXX",
-          "day1": {
-            "stock": -5.7,
-            "sector": -3.1,
-            "excess": -2.6
-          },
-          "day5": {
-            "stock": -11.5,
-            "sector": -5.4,
-            "excess": -6.1
-          },
-          "day20": {
-            "stock": -18.5,
-            "sector": -8.9,
-            "excess": -9.6
-          },
-          "reactionVolumeRatio": 2.47,
-          "classification": "company_specific_distribution",
-          "label": "公司特异性派发",
-          "explanation": "财报后显著跑输SOXX且反应日放量，不能仅用行业去杠杆解释。"
-        },
-        "downgradeLag": {
-          "status": "waiting_for_cut",
-          "peakDate": "2026-10-07",
-          "breakDate": "2026-10-14",
-          "firstCutDate": null,
-          "lagDays": null,
-          "waitingDays": 72,
-          "label": "股价已先跌72天，机构尚未下调"
-        },
-        "targetEvents": [
-          {
-            "date": "2026-05-06T10:39:29+00:00",
-            "epoch": 1778063969,
-            "firm": "Needham",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 40.0,
-            "priorTarget": 40.0
-          },
-          {
-            "date": "2026-05-06T12:53:40+00:00",
-            "epoch": 1778072020,
-            "firm": "Wedbush",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 34.0,
-            "priorTarget": 42.0
-          },
-          {
-            "date": "2026-05-06T17:54:08+00:00",
-            "epoch": 1778090048,
-            "firm": "CJS Securities",
-            "type": "rating_change",
-            "label": "评级调整",
-            "toGrade": "Market Perform",
-            "fromGrade": "Market Underperform",
-            "currentTarget": 0.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-05-06T18:33:04+00:00",
-            "epoch": 1778092384,
-            "firm": "Citigroup",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 31.0,
-            "priorTarget": 25.0
-          },
-          {
-            "date": "2026-05-06T20:05:42+00:00",
-            "epoch": 1778097942,
-            "firm": "JP Morgan",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 32.0,
-            "priorTarget": 28.0
-          },
-          {
-            "date": "2026-05-06T23:24:30+00:00",
-            "epoch": 1778109870,
-            "firm": "Rosenblatt",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 40.0,
-            "priorTarget": 32.0
-          },
-          {
-            "date": "2026-05-07T18:08:04+00:00",
-            "epoch": 1778177284,
-            "firm": "Barclays",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Equal-Weight",
-            "fromGrade": "Equal-Weight",
-            "currentTarget": 34.0,
-            "priorTarget": 38.0
-          },
-          {
-            "date": "2026-05-12T12:38:26+00:00",
-            "epoch": 1778589506,
-            "firm": "Mizuho",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 36.0,
-            "priorTarget": 30.0
-          },
-          {
-            "date": "2026-06-01T11:50:02+00:00",
-            "epoch": 1780314602,
-            "firm": "Mizuho",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 44.0,
-            "priorTarget": 36.0
-          },
-          {
-            "date": "2026-06-11T11:58:13+00:00",
-            "epoch": 1781179093,
-            "firm": "Wolfe Research",
-            "type": "rating_change",
-            "label": "评级调整",
-            "toGrade": "Peer Perform",
-            "fromGrade": "",
-            "currentTarget": 0.0,
-            "priorTarget": 0.0
-          },
-          {
-            "date": "2026-07-13T17:55:28+00:00",
-            "epoch": 1783965328,
-            "firm": "Citigroup",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 33.0,
-            "priorTarget": 31.0
-          },
-          {
-            "date": "2026-07-22T10:08:40+00:00",
-            "epoch": 1784714920,
-            "firm": "Needham",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 46.0,
-            "priorTarget": 40.0
-          },
-          {
-            "date": "2026-07-22T13:21:50+00:00",
-            "epoch": 1784726510,
-            "firm": "Barclays",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Equal-Weight",
-            "fromGrade": "Equal-Weight",
-            "currentTarget": 38.0,
-            "priorTarget": 34.0
-          },
-          {
-            "date": "2026-07-22T16:35:15+00:00",
-            "epoch": 1784738115,
-            "firm": "Rosenblatt",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 45.0,
-            "priorTarget": 40.0
-          },
-          {
-            "date": "2026-07-23T17:21:42+00:00",
-            "epoch": 1784827302,
-            "firm": "Mizuho",
-            "type": "target_cut",
-            "label": "下调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 34.0,
-            "priorTarget": 44.0
-          },
-          {
-            "date": "2026-08-12T12:10:31+00:00",
-            "epoch": 1786536631,
-            "firm": "Rosenblatt",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 51.0,
-            "priorTarget": 45.0
-          },
-          {
-            "date": "2026-08-12T12:38:41+00:00",
-            "epoch": 1786538321,
-            "firm": "Barclays",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Equal-Weight",
-            "fromGrade": "Equal-Weight",
-            "currentTarget": 39.0,
-            "priorTarget": 38.0
-          },
-          {
-            "date": "2026-08-12T12:38:49+00:00",
-            "epoch": 1786538329,
-            "firm": "Needham",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 46.0,
-            "priorTarget": 46.0
-          },
-          {
-            "date": "2026-08-12T12:45:49+00:00",
-            "epoch": 1786538749,
-            "firm": "Wedbush",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 40.0,
-            "priorTarget": 34.0
-          },
-          {
-            "date": "2026-08-12T14:18:50+00:00",
-            "epoch": 1786544330,
-            "firm": "Mizuho",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 35.0,
-            "priorTarget": 34.0
-          },
-          {
-            "date": "2026-08-12T18:18:14+00:00",
-            "epoch": 1786558694,
-            "firm": "Goldman Sachs",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Sell",
-            "fromGrade": "Sell",
-            "currentTarget": 34.0,
-            "priorTarget": 30.0
-          },
-          {
-            "date": "2026-08-12T18:32:29+00:00",
-            "epoch": 1786559549,
-            "firm": "Citigroup",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 39.0,
-            "priorTarget": 33.0
-          },
-          {
-            "date": "2026-10-06T12:59:38+00:00",
-            "epoch": 1791291578,
-            "firm": "Mizuho",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 43.0,
-            "priorTarget": 35.0
-          },
-          {
-            "date": "2026-10-08T21:25:51+00:00",
-            "epoch": 1791494751,
-            "firm": "Citigroup",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Neutral",
-            "fromGrade": "Neutral",
-            "currentTarget": 45.0,
-            "priorTarget": 39.0
-          },
-          {
-            "date": "2026-10-16T11:45:07+00:00",
-            "epoch": 1792151107,
-            "firm": "Rosenblatt",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 51.0,
-            "priorTarget": 51.0
-          },
-          {
-            "date": "2026-10-21T11:44:47+00:00",
-            "epoch": 1792583087,
-            "firm": "Rosenblatt",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 57.0,
-            "priorTarget": 51.0
-          },
-          {
-            "date": "2026-11-04T12:03:38+00:00",
-            "epoch": 1793793818,
-            "firm": "B of A Securities",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Underperform",
-            "fromGrade": "Underperform",
-            "currentTarget": 39.0,
-            "priorTarget": 38.0
-          },
-          {
-            "date": "2026-11-04T13:00:48+00:00",
-            "epoch": 1793797248,
-            "firm": "Rosenblatt",
-            "type": "reiterate",
-            "label": "维持评级",
-            "toGrade": "Buy",
-            "fromGrade": "Buy",
-            "currentTarget": 57.0,
-            "priorTarget": 57.0
-          },
-          {
-            "date": "2026-11-10T13:06:29+00:00",
-            "epoch": 1794315989,
-            "firm": "Susquehanna",
-            "type": "target_raise",
-            "label": "上调目标价",
-            "toGrade": "Negative",
-            "fromGrade": "Negative",
-            "currentTarget": 18.0,
-            "priorTarget": 15.0
-          }
-        ],
-        "priceTimeline": [
-          {
-            "date": "2026-08-05",
-            "price": 30.32,
-            "priceIndex": 100.0,
-            "sectorIndex": 100.0,
-            "volume": 35605000
-          },
-          {
-            "date": "2026-08-06",
-            "price": 29.38,
-            "priceIndex": 96.9,
-            "sectorIndex": 100.34,
-            "volume": 26698000
-          },
-          {
-            "date": "2026-08-07",
-            "price": 31.13,
-            "priceIndex": 102.67,
-            "sectorIndex": 102.37,
-            "volume": 32380700
-          },
-          {
-            "date": "2026-08-10",
-            "price": 31.46,
-            "priceIndex": 103.76,
-            "sectorIndex": 99.75,
-            "volume": 56320400
-          },
-          {
-            "date": "2026-08-11",
-            "price": 31.6,
-            "priceIndex": 104.22,
-            "sectorIndex": 100.66,
-            "volume": 95520500
-          },
-          {
-            "date": "2026-08-12",
-            "price": 37.61,
-            "priceIndex": 124.04,
-            "sectorIndex": 103.0,
-            "volume": 165736400
-          },
-          {
-            "date": "2026-08-13",
-            "price": 39.16,
-            "priceIndex": 129.16,
-            "sectorIndex": 103.78,
-            "volume": 122775700
-          },
-          {
-            "date": "2026-08-14",
-            "price": 39.84,
-            "priceIndex": 131.4,
-            "sectorIndex": 103.72,
-            "volume": 61990900
-          },
-          {
-            "date": "2026-08-17",
-            "price": 38.28,
-            "priceIndex": 126.25,
-            "sectorIndex": 105.36,
-            "volume": 55467000
-          },
-          {
-            "date": "2026-08-18",
-            "price": 37.41,
-            "priceIndex": 123.38,
-            "sectorIndex": 100.13,
-            "volume": 52260100
-          },
-          {
-            "date": "2026-08-19",
-            "price": 36.58,
-            "priceIndex": 120.65,
-            "sectorIndex": 97.92,
-            "volume": 35466200
-          },
-          {
-            "date": "2026-08-20",
-            "price": 36.5,
-            "priceIndex": 120.38,
-            "sectorIndex": 98.43,
-            "volume": 51286600
-          },
-          {
-            "date": "2026-08-21",
-            "price": 37.24,
-            "priceIndex": 122.82,
-            "sectorIndex": 97.99,
-            "volume": 36474300
-          },
-          {
-            "date": "2026-08-24",
-            "price": 35.17,
-            "priceIndex": 116.0,
-            "sectorIndex": 95.38,
-            "volume": 39934900
-          },
-          {
-            "date": "2026-08-25",
-            "price": 38.46,
-            "priceIndex": 126.85,
-            "sectorIndex": 96.86,
-            "volume": 48106900
-          },
-          {
-            "date": "2026-08-26",
-            "price": 37.39,
-            "priceIndex": 123.32,
-            "sectorIndex": 97.12,
-            "volume": 33723200
-          },
-          {
-            "date": "2026-08-27",
-            "price": 38.46,
-            "priceIndex": 126.85,
-            "sectorIndex": 99.01,
-            "volume": 41662100
-          },
-          {
-            "date": "2026-08-28",
-            "price": 37.08,
-            "priceIndex": 122.3,
-            "sectorIndex": 95.84,
-            "volume": 29132900
-          },
-          {
-            "date": "2026-08-31",
-            "price": 37.28,
-            "priceIndex": 122.96,
-            "sectorIndex": 96.3,
-            "volume": 22915000
-          },
-          {
-            "date": "2026-09-01",
-            "price": 36.71,
-            "priceIndex": 121.08,
-            "sectorIndex": 94.27,
-            "volume": 26862900
-          },
-          {
-            "date": "2026-09-02",
-            "price": 37.0,
-            "priceIndex": 122.03,
-            "sectorIndex": 94.49,
-            "volume": 33258800
-          },
-          {
-            "date": "2026-09-03",
-            "price": 37.87,
-            "priceIndex": 124.9,
-            "sectorIndex": 94.63,
-            "volume": 34436400
-          },
-          {
-            "date": "2026-09-04",
-            "price": 39.59,
-            "priceIndex": 130.57,
-            "sectorIndex": 97.96,
-            "volume": 53633200
-          },
-          {
-            "date": "2026-09-08",
-            "price": 40.26,
-            "priceIndex": 132.78,
-            "sectorIndex": 99.57,
-            "volume": 42400700
-          },
-          {
-            "date": "2026-09-09",
-            "price": 38.93,
-            "priceIndex": 128.4,
-            "sectorIndex": 100.24,
-            "volume": 31197000
-          },
-          {
-            "date": "2026-09-10",
-            "price": 37.38,
-            "priceIndex": 123.28,
-            "sectorIndex": 97.5,
-            "volume": 26771400
-          },
-          {
-            "date": "2026-09-11",
-            "price": 40.1,
-            "priceIndex": 132.26,
-            "sectorIndex": 99.32,
-            "volume": 46492700
-          },
-          {
-            "date": "2026-09-14",
-            "price": 36.74,
-            "priceIndex": 121.17,
-            "sectorIndex": 93.73,
-            "volume": 39892500
-          },
-          {
-            "date": "2026-09-15",
-            "price": 35.64,
-            "priceIndex": 117.55,
-            "sectorIndex": 94.0,
-            "volume": 26725900
-          },
-          {
-            "date": "2026-09-16",
-            "price": 36.85,
-            "priceIndex": 121.54,
-            "sectorIndex": 94.6,
-            "volume": 31390500
-          },
-          {
-            "date": "2026-09-17",
-            "price": 40.35,
-            "priceIndex": 133.08,
-            "sectorIndex": 97.81,
-            "volume": 62517100
-          },
-          {
-            "date": "2026-09-18",
-            "price": 39.09,
-            "priceIndex": 128.92,
-            "sectorIndex": 100.45,
-            "volume": 48079300
-          },
-          {
-            "date": "2026-09-21",
-            "price": 41.2,
-            "priceIndex": 135.88,
-            "sectorIndex": 105.4,
-            "volume": 48218400
-          },
-          {
-            "date": "2026-09-22",
-            "price": 41.54,
-            "priceIndex": 137.01,
-            "sectorIndex": 107.93,
-            "volume": 30249800
-          },
-          {
-            "date": "2026-09-23",
-            "price": 41.44,
-            "priceIndex": 136.68,
-            "sectorIndex": 106.6,
-            "volume": 40871500
-          },
-          {
-            "date": "2026-09-24",
-            "price": 41.51,
-            "priceIndex": 136.91,
-            "sectorIndex": 106.66,
-            "volume": 34885600
-          },
-          {
-            "date": "2026-09-25",
-            "price": 43.26,
-            "priceIndex": 142.68,
-            "sectorIndex": 107.91,
-            "volume": 49323200
-          },
-          {
-            "date": "2026-09-28",
-            "price": 41.78,
-            "priceIndex": 137.8,
-            "sectorIndex": 105.67,
-            "volume": 29494500
-          },
-          {
-            "date": "2026-09-29",
-            "price": 41.02,
-            "priceIndex": 135.29,
-            "sectorIndex": 106.92,
-            "volume": 25272900
-          },
-          {
-            "date": "2026-09-30",
-            "price": 41.07,
-            "priceIndex": 135.46,
-            "sectorIndex": 107.15,
-            "volume": 31947800
-          },
-          {
-            "date": "2026-10-01",
-            "price": 41.92,
-            "priceIndex": 138.26,
-            "sectorIndex": 108.6,
-            "volume": 26504300
-          },
-          {
-            "date": "2026-10-02",
-            "price": 43.69,
-            "priceIndex": 144.1,
-            "sectorIndex": 110.97,
-            "volume": 44497400
-          },
-          {
-            "date": "2026-10-05",
-            "price": 43.19,
-            "priceIndex": 142.45,
-            "sectorIndex": 111.08,
-            "volume": 22119800
-          },
-          {
-            "date": "2026-10-06",
-            "price": 43.46,
-            "priceIndex": 143.34,
-            "sectorIndex": 111.07,
-            "volume": 27806300
-          },
-          {
-            "date": "2026-10-07",
-            "price": 44.94,
-            "priceIndex": 148.22,
-            "sectorIndex": 109.82,
-            "volume": 40541100
-          },
-          {
-            "date": "2026-10-08",
-            "price": 42.77,
-            "priceIndex": 141.06,
-            "sectorIndex": 106.14,
-            "volume": 38837000
-          },
-          {
-            "date": "2026-10-09",
-            "price": 41.86,
-            "priceIndex": 138.06,
-            "sectorIndex": 105.41,
-            "volume": 27320000
-          },
-          {
-            "date": "2026-10-12",
-            "price": 39.98,
-            "priceIndex": 131.86,
-            "sectorIndex": 102.67,
-            "volume": 25516200
-          },
-          {
-            "date": "2026-10-13",
-            "price": 39.07,
-            "priceIndex": 128.86,
-            "sectorIndex": 102.49,
-            "volume": 25223100
-          },
-          {
-            "date": "2026-10-14",
-            "price": 35.78,
-            "priceIndex": 118.01,
-            "sectorIndex": 97.87,
-            "volume": 33239900
-          },
-          {
-            "date": "2026-10-15",
-            "price": 35.09,
-            "priceIndex": 115.73,
-            "sectorIndex": 96.99,
-            "volume": 37696900
-          },
-          {
-            "date": "2026-10-16",
-            "price": 31.63,
-            "priceIndex": 104.32,
-            "sectorIndex": 92.97,
-            "volume": 44217900
-          },
-          {
-            "date": "2026-10-19",
-            "price": 32.1,
-            "priceIndex": 105.87,
-            "sectorIndex": 94.58,
-            "volume": 30394800
-          },
-          {
-            "date": "2026-10-20",
-            "price": 32.47,
-            "priceIndex": 107.09,
-            "sectorIndex": 94.22,
-            "volume": 42353100
-          },
-          {
-            "date": "2026-10-21",
-            "price": 35.57,
-            "priceIndex": 117.32,
-            "sectorIndex": 96.17,
-            "volume": 82415700
-          },
-          {
-            "date": "2026-10-22",
-            "price": 33.72,
-            "priceIndex": 111.21,
-            "sectorIndex": 89.63,
-            "volume": 44007200
-          },
-          {
-            "date": "2026-10-23",
-            "price": 32.94,
-            "priceIndex": 108.64,
-            "sectorIndex": 90.11,
-            "volume": 29728000
-          },
-          {
-            "date": "2026-10-26",
-            "price": 32.69,
-            "priceIndex": 107.82,
-            "sectorIndex": 92.68,
-            "volume": 23286400
-          },
-          {
-            "date": "2026-10-27",
-            "price": 35.09,
-            "priceIndex": 115.73,
-            "sectorIndex": 96.3,
-            "volume": 31443600
-          },
-          {
-            "date": "2026-10-28",
-            "price": 35.81,
-            "priceIndex": 118.11,
-            "sectorIndex": 98.35,
-            "volume": 30016200
-          },
-          {
-            "date": "2026-10-29",
-            "price": 34.43,
-            "priceIndex": 113.56,
-            "sectorIndex": 96.83,
-            "volume": 25307500
-          },
-          {
-            "date": "2026-10-30",
-            "price": 32.95,
-            "priceIndex": 108.67,
-            "sectorIndex": 88.85,
-            "volume": 38349900
-          },
-          {
-            "date": "2026-11-02",
-            "price": 30.44,
-            "priceIndex": 100.4,
-            "sectorIndex": 85.48,
-            "volume": 41257200
-          },
-          {
-            "date": "2026-11-03",
-            "price": 31.39,
-            "priceIndex": 103.53,
-            "sectorIndex": 87.62,
-            "volume": 63878300
-          },
-          {
-            "date": "2026-11-04",
-            "price": 29.6,
-            "priceIndex": 97.63,
-            "sectorIndex": 84.87,
-            "volume": 88731500
-          },
-          {
-            "date": "2026-11-05",
-            "price": 27.08,
-            "priceIndex": 89.31,
-            "sectorIndex": 74.56,
-            "volume": 62938500
-          },
-          {
-            "date": "2026-11-06",
-            "price": 28.76,
-            "priceIndex": 94.85,
-            "sectorIndex": 77.18,
-            "volume": 37178600
-          },
-          {
-            "date": "2026-11-09",
-            "price": 28.6,
-            "priceIndex": 94.33,
-            "sectorIndex": 82.96,
-            "volume": 41827700
-          },
-          {
-            "date": "2026-11-10",
-            "price": 27.79,
-            "priceIndex": 91.66,
-            "sectorIndex": 82.87,
-            "volume": 46061300
-          },
-          {
-            "date": "2026-11-11",
-            "price": 30.43,
-            "priceIndex": 100.36,
-            "sectorIndex": 87.85,
-            "volume": 42851000
-          },
-          {
-            "date": "2026-11-12",
-            "price": 26.99,
-            "priceIndex": 89.02,
-            "sectorIndex": 87.61,
-            "volume": 115264000
-          },
-          {
-            "date": "2026-11-13",
-            "price": 26.87,
-            "priceIndex": 88.62,
-            "sectorIndex": 84.4,
-            "volume": 45568100
-          },
-          {
-            "date": "2026-11-16",
-            "price": 25.03,
-            "priceIndex": 82.55,
-            "sectorIndex": 79.83,
-            "volume": 34333000
-          },
-          {
-            "date": "2026-11-17",
-            "price": 24.14,
-            "priceIndex": 79.62,
-            "sectorIndex": 79.97,
-            "volume": 50270400
-          },
-          {
-            "date": "2026-11-18",
-            "price": 24.37,
-            "priceIndex": 80.38,
-            "sectorIndex": 80.19,
-            "volume": 27217000
-          },
-          {
-            "date": "2026-11-19",
-            "price": 23.84,
-            "priceIndex": 78.63,
-            "sectorIndex": 77.98,
-            "volume": 36206500
-          },
-          {
-            "date": "2026-11-20",
-            "price": 21.65,
-            "priceIndex": 71.41,
-            "sectorIndex": 69.76,
-            "volume": 48447600
-          },
-          {
-            "date": "2026-11-23",
-            "price": 24.53,
-            "priceIndex": 80.9,
-            "sectorIndex": 79.27,
-            "volume": 62563600
-          },
-          {
-            "date": "2026-11-24",
-            "price": 22.62,
-            "priceIndex": 74.6,
-            "sectorIndex": 72.71,
-            "volume": 39375300
-          },
-          {
-            "date": "2026-11-25",
-            "price": 23.31,
-            "priceIndex": 76.88,
-            "sectorIndex": 72.35,
-            "volume": 43383900
-          },
-          {
-            "date": "2026-11-27",
-            "price": 23.76,
-            "priceIndex": 78.36,
-            "sectorIndex": 75.79,
-            "volume": 21711500
-          },
-          {
-            "date": "2026-11-30",
-            "price": 23.78,
-            "priceIndex": 78.43,
-            "sectorIndex": 77.96,
-            "volume": 35510900
-          },
-          {
-            "date": "2026-12-01",
-            "price": 25.63,
-            "priceIndex": 84.53,
-            "sectorIndex": 81.89,
-            "volume": 30732100
-          },
-          {
-            "date": "2026-12-02",
-            "price": 25.58,
-            "priceIndex": 84.37,
-            "sectorIndex": 79.8,
-            "volume": 27409000
-          },
-          {
-            "date": "2026-12-03",
-            "price": 25.93,
-            "priceIndex": 85.52,
-            "sectorIndex": 83.27,
-            "volume": 36277400
-          },
-          {
-            "date": "2026-12-04",
-            "price": 24.53,
-            "priceIndex": 80.9,
-            "sectorIndex": 77.78,
-            "volume": 27721600
-          },
-          {
-            "date": "2026-12-07",
-            "price": 23.08,
-            "priceIndex": 76.12,
-            "sectorIndex": 74.54,
-            "volume": 28824000
-          },
-          {
-            "date": "2026-12-08",
-            "price": 22.34,
-            "priceIndex": 73.68,
-            "sectorIndex": 74.02,
-            "volume": 49252300
-          },
-          {
-            "date": "2026-12-09",
-            "price": 23.87,
-            "priceIndex": 78.73,
-            "sectorIndex": 76.63,
-            "volume": 34542100
-          },
-          {
-            "date": "2026-12-10",
-            "price": 22.37,
-            "priceIndex": 73.78,
-            "sectorIndex": 72.78,
-            "volume": 37411300
-          },
-          {
-            "date": "2026-12-11",
-            "price": 21.58,
-            "priceIndex": 71.17,
-            "sectorIndex": 75.61,
-            "volume": 34350800
-          },
-          {
-            "date": "2026-12-14",
-            "price": 21.2,
-            "priceIndex": 69.92,
-            "sectorIndex": 73.13,
-            "volume": 24901300
-          },
-          {
-            "date": "2026-12-15",
-            "price": 21.09,
-            "priceIndex": 69.56,
-            "sectorIndex": 72.58,
-            "volume": 22459700
-          },
-          {
-            "date": "2026-12-16",
-            "price": 23.04,
-            "priceIndex": 75.99,
-            "sectorIndex": 77.35,
-            "volume": 33093800
-          },
-          {
-            "date": "2026-12-17",
-            "price": 25.44,
-            "priceIndex": 83.91,
-            "sectorIndex": 84.1,
-            "volume": 36133200
-          },
-          {
-            "date": "2026-12-18",
-            "price": 26.06,
-            "priceIndex": 85.95,
-            "sectorIndex": 84.08,
-            "volume": 44416200
-          },
-          {
-            "date": "2026-12-21",
-            "price": 26.45,
-            "priceIndex": 87.24,
-            "sectorIndex": 83.39,
-            "volume": 24556700
-          },
-          {
-            "date": "2026-12-22",
-            "price": 25.98,
-            "priceIndex": 85.69,
-            "sectorIndex": 79.49,
-            "volume": 21163000
-          },
-          {
-            "date": "2026-12-23",
-            "price": 27.4,
-            "priceIndex": 90.37,
-            "sectorIndex": 80.91,
-            "volume": 23152000
-          },
-          {
-            "date": "2026-12-24",
-            "price": 27.68,
-            "priceIndex": 91.29,
-            "sectorIndex": 80.14,
-            "volume": 14677700
-          }
-        ],
-        "score": 60.2,
-        "zone": "crowded",
-        "label": "一致预期拥挤",
-        "evidence": [
-          "目标价隐含空间偏乐观",
-          "股价走弱但评级尚未松动"
-        ],
-        "metrics": {
-          "bullishShare": 22.2,
-          "bullishShare3mAgo": 26.3,
-          "targetMean": 43.07,
-          "targetMedian": 45.0,
-          "targetLow": 18.0,
-          "targetHigh": 65.0,
-          "targetUpside": 55.6,
-          "return5d": 8.8,
-          "return20d": 18.7,
-          "drawdown3m": -38.4,
-          "targetRaises45d": 1,
-          "targetCuts45d": 0,
-          "analystCount": 15,
-          "epsChange30d": 0.0,
-          "epsChange60d": 58.5,
-          "revenueChange30d": 0.0,
-          "revenueChange60d": 25.8
-        },
-        "expectations": {
-          "primaryPeriod": "0q",
-          "primary": {
-            "period": "0q",
-            "endDate": "2026-12-31",
-            "eps": {
-              "current": 1.78109,
-              "value30dAgo": 1.78109,
-              "value60dAgo": 1.12404,
-              "change30d": 0.0,
-              "change60d": 58.5
-            },
-            "revenue": {
-              "current": 20453681600.0,
-              "value30dAgo": 20453681600.0,
-              "value60dAgo": 16255843120.0,
-              "change30d": 0.0,
-              "change60d": 25.8,
-              "historyStatus": "ready"
-            }
-          },
-          "periods": [
-            {
-              "period": "0q",
-              "endDate": "2026-12-31",
-              "eps": {
-                "current": 1.78109,
-                "value30dAgo": 1.78109,
-                "value60dAgo": 1.12404,
-                "change30d": 0.0,
-                "change60d": 58.5
-              },
-              "revenue": {
-                "current": 20453681600.0,
-                "value30dAgo": 20453681600.0,
-                "value60dAgo": 16255843120.0,
-                "change30d": 0.0,
-                "change60d": 25.8,
-                "historyStatus": "ready"
-              }
-            },
-            {
-              "period": "+1q",
-              "endDate": "2027-03-31",
-              "eps": {
-                "current": 1.45645,
-                "value30dAgo": 1.45409,
-                "value60dAgo": 1.12934,
-                "change30d": 0.2,
-                "change60d": 29.0
-              },
-              "revenue": {
-                "current": 18367823220.0,
-                "value30dAgo": null,
-                "value60dAgo": null,
-                "change30d": null,
-                "change60d": null,
-                "historyStatus": "collecting"
-              }
-            },
-            {
-              "period": "0y",
-              "endDate": "2027-06-30",
-              "eps": {
-                "current": 6.54119,
-                "value30dAgo": 6.5223,
-                "value60dAgo": 4.66045,
-                "change30d": 0.3,
-                "change60d": 40.4
-              },
-              "revenue": {
-                "current": 77793876200.0,
-                "value30dAgo": null,
-                "value60dAgo": null,
-                "change30d": null,
-                "change60d": null,
-                "historyStatus": "collecting"
-              }
-            },
-            {
-              "period": "+1y",
-              "endDate": "2028-06-30",
-              "eps": {
-                "current": 6.99895,
-                "value30dAgo": 6.94506,
-                "value60dAgo": 5.58768,
-                "change30d": 0.8,
-                "change60d": 25.3
-              },
-              "revenue": {
-                "current": 86884093360.0,
-                "value30dAgo": null,
-                "value60dAgo": null,
-                "change30d": null,
-                "change60d": null,
-                "historyStatus": "collecting"
-              }
-            }
-          ],
-          "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
-        },
-        "scoreChange7d": -0.8,
-        "historyStatus": {
-          "points": 74,
-          "firstDate": "2026-08-04",
-          "lastDate": "2026-12-24",
-          "revenue30dReady": true,
-          "revenue60dReady": true
-        },
-        "dailyHistory": [
-          {
-            "date": "2026-08-04",
-            "ticker": "SMCI",
-            "score": 39.0,
-            "zone": "balanced",
-            "currentPrice": 31.25,
-            "targetMean": 37.81,
-            "targetMedian": 36.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 0.95748,
-            "revenueEstimate": 11562988100.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-07",
-            "ticker": "SMCI",
-            "score": 44.5,
-            "zone": "watch",
-            "currentPrice": 29.38,
-            "targetMean": 37.81,
-            "targetMedian": 36.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 0.95748,
-            "revenueEstimate": 11562988100.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-10",
-            "ticker": "SMCI",
-            "score": 34.2,
-            "zone": "balanced",
-            "currentPrice": 32.75,
-            "targetMean": 37.81,
-            "targetMedian": 36.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 0.95748,
-            "revenueEstimate": 11562988100.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-11",
-            "ticker": "SMCI",
-            "score": 38.3,
-            "zone": "balanced",
-            "currentPrice": 31.46,
-            "targetMean": 37.81,
-            "targetMedian": 36.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 0.95748,
-            "revenueEstimate": 11562988100.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-12",
-            "ticker": "SMCI",
-            "score": 37.8,
-            "zone": "balanced",
-            "currentPrice": 31.6,
-            "targetMean": 37.81,
-            "targetMedian": 36.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 0.75544,
-            "revenueEstimate": 12089437830.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-13",
-            "ticker": "SMCI",
-            "score": 23.1,
-            "zone": "balanced",
-            "currentPrice": 37.61,
-            "targetMean": 37.81,
-            "targetMedian": 36.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 0.75544,
-            "revenueEstimate": 12089437830.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-14",
-            "ticker": "SMCI",
-            "score": 22.4,
-            "zone": "balanced",
-            "currentPrice": 39.16,
-            "targetMean": 41.75,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03533,
-            "revenueEstimate": 14998863120.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-17",
-            "ticker": "SMCI",
-            "score": 25.4,
-            "zone": "balanced",
-            "currentPrice": 38.4,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-20",
-            "ticker": "SMCI",
-            "score": 30.4,
-            "zone": "balanced",
-            "currentPrice": 36.58,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-22",
-            "ticker": "SMCI",
-            "score": 28.6,
-            "zone": "balanced",
-            "currentPrice": 37.24,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-24",
-            "ticker": "SMCI",
-            "score": 28.6,
-            "zone": "balanced",
-            "currentPrice": 37.24,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-25",
-            "ticker": "SMCI",
-            "score": 34.5,
-            "zone": "balanced",
-            "currentPrice": 35.17,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-26",
-            "ticker": "SMCI",
-            "score": 25.2,
-            "zone": "balanced",
-            "currentPrice": 38.46,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-08-27",
-            "ticker": "SMCI",
-            "score": 28.1,
-            "zone": "balanced",
-            "currentPrice": 37.39,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-09-04",
-            "ticker": "SMCI",
-            "score": 21.2,
-            "zone": "balanced",
-            "currentPrice": 37.87,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-09-25",
-            "ticker": "SMCI",
-            "score": 10.0,
-            "zone": "balanced",
-            "currentPrice": 41.51,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-05",
-            "ticker": "SMCI",
-            "score": 10.3,
-            "zone": "balanced",
-            "currentPrice": 43.48,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-06",
-            "ticker": "SMCI",
-            "score": 10.4,
-            "zone": "balanced",
-            "currentPrice": 43.34,
-            "targetMean": 42.38,
-            "targetMedian": 42.5,
-            "bullishShare": 26.3,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14971092730.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-07",
-            "ticker": "SMCI",
-            "score": 10.0,
-            "zone": "balanced",
-            "currentPrice": 44.27,
-            "targetMean": 41.87,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-08",
-            "ticker": "SMCI",
-            "score": 12.1,
-            "zone": "balanced",
-            "currentPrice": 43.16,
-            "targetMean": 41.87,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-09",
-            "ticker": "SMCI",
-            "score": 18.4,
-            "zone": "balanced",
-            "currentPrice": 41.2,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-12",
-            "ticker": "SMCI",
-            "score": 22.7,
-            "zone": "balanced",
-            "currentPrice": 39.7,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-13",
-            "ticker": "SMCI",
-            "score": 25.1,
-            "zone": "balanced",
-            "currentPrice": 39.38,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-14",
-            "ticker": "SMCI",
-            "score": 36.8,
-            "zone": "balanced",
-            "currentPrice": 36.73,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 0,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-15",
-            "ticker": "SMCI",
-            "score": 54.0,
-            "zone": "watch",
-            "currentPrice": 33.09,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-16",
-            "ticker": "SMCI",
-            "score": 53.6,
-            "zone": "watch",
-            "currentPrice": 33.25,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-19",
-            "ticker": "SMCI",
-            "score": 54.7,
-            "zone": "watch",
-            "currentPrice": 32.77,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-20",
-            "ticker": "SMCI",
-            "score": 56.5,
-            "zone": "watch",
-            "currentPrice": 32.0,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03705,
-            "revenueEstimate": 14941898910.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-21",
-            "ticker": "SMCI",
-            "score": 37.2,
-            "zone": "balanced",
-            "currentPrice": 36.09,
-            "targetMean": 42.27,
-            "targetMedian": 43.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.03693,
-            "revenueEstimate": 15010652590.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-22",
-            "ticker": "SMCI",
-            "score": 48.9,
-            "zone": "watch",
-            "currentPrice": 33.26,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-23",
-            "ticker": "SMCI",
-            "score": 49.5,
-            "zone": "watch",
-            "currentPrice": 33.72,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-26",
-            "ticker": "SMCI",
-            "score": 50.4,
-            "zone": "watch",
-            "currentPrice": 32.98,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-27",
-            "ticker": "SMCI",
-            "score": 42.7,
-            "zone": "watch",
-            "currentPrice": 34.86,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-28",
-            "ticker": "SMCI",
-            "score": 42.9,
-            "zone": "watch",
-            "currentPrice": 34.81,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-29",
-            "ticker": "SMCI",
-            "score": 41.0,
-            "zone": "watch",
-            "currentPrice": 35.48,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-10-30",
-            "ticker": "SMCI",
-            "score": 55.8,
-            "zone": "watch",
-            "currentPrice": 32.28,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.19576,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-02",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 30.65,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.23458,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-03",
-            "ticker": "SMCI",
-            "score": 58.4,
-            "zone": "watch",
-            "currentPrice": 31.58,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.23458,
-            "revenueEstimate": 16255843120.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-04",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 30.07,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.22279,
-            "revenueEstimate": 18102682930.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-05",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 26.7,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.22279,
-            "revenueEstimate": 18102682930.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-06",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 28.55,
-            "targetMean": 43.27,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.22279,
-            "revenueEstimate": 18102682930.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-09",
-            "ticker": "SMCI",
-            "score": 60.4,
-            "zone": "crowded",
-            "currentPrice": 28.89,
-            "targetMean": 43.4,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.71991,
-            "revenueEstimate": 20419001720.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-10",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 27.38,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-11",
-            "ticker": "SMCI",
-            "score": 56.4,
-            "zone": "watch",
-            "currentPrice": 30.93,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-12",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 26.64,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-13",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 26.41,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-16",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 25.17,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-17",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 24.02,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-18",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 24.75,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-19",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 24.17,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 5,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-20",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 21.95,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 4,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-23",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 24.53,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-24",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 22.71,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-25",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 23.12,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-26",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 23.31,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-27",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 23.76,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-11-30",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 23.78,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-02",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 25.62,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-03",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 26.33,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-04",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 24.68,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 3,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-07",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 23.08,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-08",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 22.34,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-10",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 23.87,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-11",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 22.37,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-12",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 21.58,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-13",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 21.58,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-15",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 21.2,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-16",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 22.9,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-17",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 24.68,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-18",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 25.34,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 2,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-21",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 26.67,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 1,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-22",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 25.67,
-            "targetMean": 43.6,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 1,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-23",
-            "ticker": "SMCI",
-            "score": 61.0,
-            "zone": "crowded",
-            "currentPrice": 26.61,
-            "targetMean": 43.07,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 1,
-            "targetCuts45d": 0
-          },
-          {
-            "date": "2026-12-24",
-            "ticker": "SMCI",
-            "score": 59.8,
-            "zone": "watch",
-            "currentPrice": 27.98,
-            "targetMean": 43.07,
-            "targetMedian": 45.0,
-            "bullishShare": 22.2,
-            "epsEstimate": 1.78109,
-            "revenueEstimate": 20453681600.0,
-            "targetRaises45d": 1,
-            "targetCuts45d": 0
-          }
-        ],
-        "expectationDivergence": {
-          "status": "clear",
-          "label": "盈利预期未与目标价形成负向背离",
-          "epsDown": false,
-          "revenueDown": false
-        }
-      },
-      {
         "ticker": "AVGO",
         "company": "Broadcom",
         "currentPrice": 398.38,
@@ -14429,7 +12180,7 @@
           "return20d": -5.0,
           "drawdown3m": -40.7,
           "targetRaises45d": 0,
-          "targetCuts45d": 15,
+          "targetCuts45d": 14,
           "analystCount": 59,
           "epsChange30d": -0.3,
           "epsChange60d": 4.6,
@@ -15588,6 +13339,2255 @@
           "label": "等待目标价方向确认",
           "epsDown": true,
           "revenueDown": true
+        }
+      },
+      {
+        "ticker": "SMCI",
+        "company": "Super Micro",
+        "currentPrice": 27.68,
+        "updatedAt": "2026-12-24T18:00:00+00:00",
+        "sourceName": "Yahoo Finance Analysis + Market Data",
+        "sourceUrl": "https://finance.yahoo.com/quote/SMCI/analysis/",
+        "earningsCalendar": {
+          "lastCallDate": "2026-11-03T22:00:00+00:00",
+          "nextCallDate": null,
+          "nextReportDate": "2027-02-02T21:00:00+00:00",
+          "nextDateEstimated": true
+        },
+        "earningsWindow": {
+          "status": "complete",
+          "eventDate": "2026-11-03",
+          "benchmark": "SOXX",
+          "day1": {
+            "stock": -5.7,
+            "sector": -3.1,
+            "excess": -2.6
+          },
+          "day5": {
+            "stock": -11.5,
+            "sector": -5.4,
+            "excess": -6.1
+          },
+          "day20": {
+            "stock": -18.5,
+            "sector": -8.9,
+            "excess": -9.6
+          },
+          "reactionVolumeRatio": 2.47,
+          "classification": "company_specific_distribution",
+          "label": "公司特异性派发",
+          "explanation": "财报后显著跑输SOXX且反应日放量，不能仅用行业去杠杆解释。"
+        },
+        "downgradeLag": {
+          "status": "waiting_for_cut",
+          "peakDate": "2026-10-07",
+          "breakDate": "2026-10-14",
+          "firstCutDate": null,
+          "lagDays": null,
+          "waitingDays": 72,
+          "label": "股价已先跌72天，机构尚未下调"
+        },
+        "targetEvents": [
+          {
+            "date": "2026-05-06T10:39:29+00:00",
+            "epoch": 1778063969,
+            "firm": "Needham",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 40.0,
+            "priorTarget": 40.0
+          },
+          {
+            "date": "2026-05-06T12:53:40+00:00",
+            "epoch": 1778072020,
+            "firm": "Wedbush",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 34.0,
+            "priorTarget": 42.0
+          },
+          {
+            "date": "2026-05-06T17:54:08+00:00",
+            "epoch": 1778090048,
+            "firm": "CJS Securities",
+            "type": "rating_change",
+            "label": "评级调整",
+            "toGrade": "Market Perform",
+            "fromGrade": "Market Underperform",
+            "currentTarget": 0.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-05-06T18:33:04+00:00",
+            "epoch": 1778092384,
+            "firm": "Citigroup",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 31.0,
+            "priorTarget": 25.0
+          },
+          {
+            "date": "2026-05-06T20:05:42+00:00",
+            "epoch": 1778097942,
+            "firm": "JP Morgan",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 32.0,
+            "priorTarget": 28.0
+          },
+          {
+            "date": "2026-05-06T23:24:30+00:00",
+            "epoch": 1778109870,
+            "firm": "Rosenblatt",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 40.0,
+            "priorTarget": 32.0
+          },
+          {
+            "date": "2026-05-07T18:08:04+00:00",
+            "epoch": 1778177284,
+            "firm": "Barclays",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Equal-Weight",
+            "fromGrade": "Equal-Weight",
+            "currentTarget": 34.0,
+            "priorTarget": 38.0
+          },
+          {
+            "date": "2026-05-12T12:38:26+00:00",
+            "epoch": 1778589506,
+            "firm": "Mizuho",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 36.0,
+            "priorTarget": 30.0
+          },
+          {
+            "date": "2026-06-01T11:50:02+00:00",
+            "epoch": 1780314602,
+            "firm": "Mizuho",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 44.0,
+            "priorTarget": 36.0
+          },
+          {
+            "date": "2026-06-11T11:58:13+00:00",
+            "epoch": 1781179093,
+            "firm": "Wolfe Research",
+            "type": "rating_change",
+            "label": "评级调整",
+            "toGrade": "Peer Perform",
+            "fromGrade": "",
+            "currentTarget": 0.0,
+            "priorTarget": 0.0
+          },
+          {
+            "date": "2026-07-13T17:55:28+00:00",
+            "epoch": 1783965328,
+            "firm": "Citigroup",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 33.0,
+            "priorTarget": 31.0
+          },
+          {
+            "date": "2026-07-22T10:08:40+00:00",
+            "epoch": 1784714920,
+            "firm": "Needham",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 46.0,
+            "priorTarget": 40.0
+          },
+          {
+            "date": "2026-07-22T13:21:50+00:00",
+            "epoch": 1784726510,
+            "firm": "Barclays",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Equal-Weight",
+            "fromGrade": "Equal-Weight",
+            "currentTarget": 38.0,
+            "priorTarget": 34.0
+          },
+          {
+            "date": "2026-07-22T16:35:15+00:00",
+            "epoch": 1784738115,
+            "firm": "Rosenblatt",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 45.0,
+            "priorTarget": 40.0
+          },
+          {
+            "date": "2026-07-23T17:21:42+00:00",
+            "epoch": 1784827302,
+            "firm": "Mizuho",
+            "type": "target_cut",
+            "label": "下调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 34.0,
+            "priorTarget": 44.0
+          },
+          {
+            "date": "2026-08-12T12:10:31+00:00",
+            "epoch": 1786536631,
+            "firm": "Rosenblatt",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 51.0,
+            "priorTarget": 45.0
+          },
+          {
+            "date": "2026-08-12T12:38:41+00:00",
+            "epoch": 1786538321,
+            "firm": "Barclays",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Equal-Weight",
+            "fromGrade": "Equal-Weight",
+            "currentTarget": 39.0,
+            "priorTarget": 38.0
+          },
+          {
+            "date": "2026-08-12T12:38:49+00:00",
+            "epoch": 1786538329,
+            "firm": "Needham",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 46.0,
+            "priorTarget": 46.0
+          },
+          {
+            "date": "2026-08-12T12:45:49+00:00",
+            "epoch": 1786538749,
+            "firm": "Wedbush",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 40.0,
+            "priorTarget": 34.0
+          },
+          {
+            "date": "2026-08-12T14:18:50+00:00",
+            "epoch": 1786544330,
+            "firm": "Mizuho",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 35.0,
+            "priorTarget": 34.0
+          },
+          {
+            "date": "2026-08-12T18:18:14+00:00",
+            "epoch": 1786558694,
+            "firm": "Goldman Sachs",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Sell",
+            "fromGrade": "Sell",
+            "currentTarget": 34.0,
+            "priorTarget": 30.0
+          },
+          {
+            "date": "2026-08-12T18:32:29+00:00",
+            "epoch": 1786559549,
+            "firm": "Citigroup",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 39.0,
+            "priorTarget": 33.0
+          },
+          {
+            "date": "2026-10-06T12:59:38+00:00",
+            "epoch": 1791291578,
+            "firm": "Mizuho",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 43.0,
+            "priorTarget": 35.0
+          },
+          {
+            "date": "2026-10-08T21:25:51+00:00",
+            "epoch": 1791494751,
+            "firm": "Citigroup",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Neutral",
+            "fromGrade": "Neutral",
+            "currentTarget": 45.0,
+            "priorTarget": 39.0
+          },
+          {
+            "date": "2026-10-16T11:45:07+00:00",
+            "epoch": 1792151107,
+            "firm": "Rosenblatt",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 51.0,
+            "priorTarget": 51.0
+          },
+          {
+            "date": "2026-10-21T11:44:47+00:00",
+            "epoch": 1792583087,
+            "firm": "Rosenblatt",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 57.0,
+            "priorTarget": 51.0
+          },
+          {
+            "date": "2026-11-04T12:03:38+00:00",
+            "epoch": 1793793818,
+            "firm": "B of A Securities",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Underperform",
+            "fromGrade": "Underperform",
+            "currentTarget": 39.0,
+            "priorTarget": 38.0
+          },
+          {
+            "date": "2026-11-04T13:00:48+00:00",
+            "epoch": 1793797248,
+            "firm": "Rosenblatt",
+            "type": "reiterate",
+            "label": "维持评级",
+            "toGrade": "Buy",
+            "fromGrade": "Buy",
+            "currentTarget": 57.0,
+            "priorTarget": 57.0
+          },
+          {
+            "date": "2026-11-10T13:06:29+00:00",
+            "epoch": 1794315989,
+            "firm": "Susquehanna",
+            "type": "target_raise",
+            "label": "上调目标价",
+            "toGrade": "Negative",
+            "fromGrade": "Negative",
+            "currentTarget": 18.0,
+            "priorTarget": 15.0
+          }
+        ],
+        "priceTimeline": [
+          {
+            "date": "2026-08-05",
+            "price": 30.32,
+            "priceIndex": 100.0,
+            "sectorIndex": 100.0,
+            "volume": 35605000
+          },
+          {
+            "date": "2026-08-06",
+            "price": 29.38,
+            "priceIndex": 96.9,
+            "sectorIndex": 100.34,
+            "volume": 26698000
+          },
+          {
+            "date": "2026-08-07",
+            "price": 31.13,
+            "priceIndex": 102.67,
+            "sectorIndex": 102.37,
+            "volume": 32380700
+          },
+          {
+            "date": "2026-08-10",
+            "price": 31.46,
+            "priceIndex": 103.76,
+            "sectorIndex": 99.75,
+            "volume": 56320400
+          },
+          {
+            "date": "2026-08-11",
+            "price": 31.6,
+            "priceIndex": 104.22,
+            "sectorIndex": 100.66,
+            "volume": 95520500
+          },
+          {
+            "date": "2026-08-12",
+            "price": 37.61,
+            "priceIndex": 124.04,
+            "sectorIndex": 103.0,
+            "volume": 165736400
+          },
+          {
+            "date": "2026-08-13",
+            "price": 39.16,
+            "priceIndex": 129.16,
+            "sectorIndex": 103.78,
+            "volume": 122775700
+          },
+          {
+            "date": "2026-08-14",
+            "price": 39.84,
+            "priceIndex": 131.4,
+            "sectorIndex": 103.72,
+            "volume": 61990900
+          },
+          {
+            "date": "2026-08-17",
+            "price": 38.28,
+            "priceIndex": 126.25,
+            "sectorIndex": 105.36,
+            "volume": 55467000
+          },
+          {
+            "date": "2026-08-18",
+            "price": 37.41,
+            "priceIndex": 123.38,
+            "sectorIndex": 100.13,
+            "volume": 52260100
+          },
+          {
+            "date": "2026-08-19",
+            "price": 36.58,
+            "priceIndex": 120.65,
+            "sectorIndex": 97.92,
+            "volume": 35466200
+          },
+          {
+            "date": "2026-08-20",
+            "price": 36.5,
+            "priceIndex": 120.38,
+            "sectorIndex": 98.43,
+            "volume": 51286600
+          },
+          {
+            "date": "2026-08-21",
+            "price": 37.24,
+            "priceIndex": 122.82,
+            "sectorIndex": 97.99,
+            "volume": 36474300
+          },
+          {
+            "date": "2026-08-24",
+            "price": 35.17,
+            "priceIndex": 116.0,
+            "sectorIndex": 95.38,
+            "volume": 39934900
+          },
+          {
+            "date": "2026-08-25",
+            "price": 38.46,
+            "priceIndex": 126.85,
+            "sectorIndex": 96.86,
+            "volume": 48106900
+          },
+          {
+            "date": "2026-08-26",
+            "price": 37.39,
+            "priceIndex": 123.32,
+            "sectorIndex": 97.12,
+            "volume": 33723200
+          },
+          {
+            "date": "2026-08-27",
+            "price": 38.46,
+            "priceIndex": 126.85,
+            "sectorIndex": 99.01,
+            "volume": 41662100
+          },
+          {
+            "date": "2026-08-28",
+            "price": 37.08,
+            "priceIndex": 122.3,
+            "sectorIndex": 95.84,
+            "volume": 29132900
+          },
+          {
+            "date": "2026-08-31",
+            "price": 37.28,
+            "priceIndex": 122.96,
+            "sectorIndex": 96.3,
+            "volume": 22915000
+          },
+          {
+            "date": "2026-09-01",
+            "price": 36.71,
+            "priceIndex": 121.08,
+            "sectorIndex": 94.27,
+            "volume": 26862900
+          },
+          {
+            "date": "2026-09-02",
+            "price": 37.0,
+            "priceIndex": 122.03,
+            "sectorIndex": 94.49,
+            "volume": 33258800
+          },
+          {
+            "date": "2026-09-03",
+            "price": 37.87,
+            "priceIndex": 124.9,
+            "sectorIndex": 94.63,
+            "volume": 34436400
+          },
+          {
+            "date": "2026-09-04",
+            "price": 39.59,
+            "priceIndex": 130.57,
+            "sectorIndex": 97.96,
+            "volume": 53633200
+          },
+          {
+            "date": "2026-09-08",
+            "price": 40.26,
+            "priceIndex": 132.78,
+            "sectorIndex": 99.57,
+            "volume": 42400700
+          },
+          {
+            "date": "2026-09-09",
+            "price": 38.93,
+            "priceIndex": 128.4,
+            "sectorIndex": 100.24,
+            "volume": 31197000
+          },
+          {
+            "date": "2026-09-10",
+            "price": 37.38,
+            "priceIndex": 123.28,
+            "sectorIndex": 97.5,
+            "volume": 26771400
+          },
+          {
+            "date": "2026-09-11",
+            "price": 40.1,
+            "priceIndex": 132.26,
+            "sectorIndex": 99.32,
+            "volume": 46492700
+          },
+          {
+            "date": "2026-09-14",
+            "price": 36.74,
+            "priceIndex": 121.17,
+            "sectorIndex": 93.73,
+            "volume": 39892500
+          },
+          {
+            "date": "2026-09-15",
+            "price": 35.64,
+            "priceIndex": 117.55,
+            "sectorIndex": 94.0,
+            "volume": 26725900
+          },
+          {
+            "date": "2026-09-16",
+            "price": 36.85,
+            "priceIndex": 121.54,
+            "sectorIndex": 94.6,
+            "volume": 31390500
+          },
+          {
+            "date": "2026-09-17",
+            "price": 40.35,
+            "priceIndex": 133.08,
+            "sectorIndex": 97.81,
+            "volume": 62517100
+          },
+          {
+            "date": "2026-09-18",
+            "price": 39.09,
+            "priceIndex": 128.92,
+            "sectorIndex": 100.45,
+            "volume": 48079300
+          },
+          {
+            "date": "2026-09-21",
+            "price": 41.2,
+            "priceIndex": 135.88,
+            "sectorIndex": 105.4,
+            "volume": 48218400
+          },
+          {
+            "date": "2026-09-22",
+            "price": 41.54,
+            "priceIndex": 137.01,
+            "sectorIndex": 107.93,
+            "volume": 30249800
+          },
+          {
+            "date": "2026-09-23",
+            "price": 41.44,
+            "priceIndex": 136.68,
+            "sectorIndex": 106.6,
+            "volume": 40871500
+          },
+          {
+            "date": "2026-09-24",
+            "price": 41.51,
+            "priceIndex": 136.91,
+            "sectorIndex": 106.66,
+            "volume": 34885600
+          },
+          {
+            "date": "2026-09-25",
+            "price": 43.26,
+            "priceIndex": 142.68,
+            "sectorIndex": 107.91,
+            "volume": 49323200
+          },
+          {
+            "date": "2026-09-28",
+            "price": 41.78,
+            "priceIndex": 137.8,
+            "sectorIndex": 105.67,
+            "volume": 29494500
+          },
+          {
+            "date": "2026-09-29",
+            "price": 41.02,
+            "priceIndex": 135.29,
+            "sectorIndex": 106.92,
+            "volume": 25272900
+          },
+          {
+            "date": "2026-09-30",
+            "price": 41.07,
+            "priceIndex": 135.46,
+            "sectorIndex": 107.15,
+            "volume": 31947800
+          },
+          {
+            "date": "2026-10-01",
+            "price": 41.92,
+            "priceIndex": 138.26,
+            "sectorIndex": 108.6,
+            "volume": 26504300
+          },
+          {
+            "date": "2026-10-02",
+            "price": 43.69,
+            "priceIndex": 144.1,
+            "sectorIndex": 110.97,
+            "volume": 44497400
+          },
+          {
+            "date": "2026-10-05",
+            "price": 43.19,
+            "priceIndex": 142.45,
+            "sectorIndex": 111.08,
+            "volume": 22119800
+          },
+          {
+            "date": "2026-10-06",
+            "price": 43.46,
+            "priceIndex": 143.34,
+            "sectorIndex": 111.07,
+            "volume": 27806300
+          },
+          {
+            "date": "2026-10-07",
+            "price": 44.94,
+            "priceIndex": 148.22,
+            "sectorIndex": 109.82,
+            "volume": 40541100
+          },
+          {
+            "date": "2026-10-08",
+            "price": 42.77,
+            "priceIndex": 141.06,
+            "sectorIndex": 106.14,
+            "volume": 38837000
+          },
+          {
+            "date": "2026-10-09",
+            "price": 41.86,
+            "priceIndex": 138.06,
+            "sectorIndex": 105.41,
+            "volume": 27320000
+          },
+          {
+            "date": "2026-10-12",
+            "price": 39.98,
+            "priceIndex": 131.86,
+            "sectorIndex": 102.67,
+            "volume": 25516200
+          },
+          {
+            "date": "2026-10-13",
+            "price": 39.07,
+            "priceIndex": 128.86,
+            "sectorIndex": 102.49,
+            "volume": 25223100
+          },
+          {
+            "date": "2026-10-14",
+            "price": 35.78,
+            "priceIndex": 118.01,
+            "sectorIndex": 97.87,
+            "volume": 33239900
+          },
+          {
+            "date": "2026-10-15",
+            "price": 35.09,
+            "priceIndex": 115.73,
+            "sectorIndex": 96.99,
+            "volume": 37696900
+          },
+          {
+            "date": "2026-10-16",
+            "price": 31.63,
+            "priceIndex": 104.32,
+            "sectorIndex": 92.97,
+            "volume": 44217900
+          },
+          {
+            "date": "2026-10-19",
+            "price": 32.1,
+            "priceIndex": 105.87,
+            "sectorIndex": 94.58,
+            "volume": 30394800
+          },
+          {
+            "date": "2026-10-20",
+            "price": 32.47,
+            "priceIndex": 107.09,
+            "sectorIndex": 94.22,
+            "volume": 42353100
+          },
+          {
+            "date": "2026-10-21",
+            "price": 35.57,
+            "priceIndex": 117.32,
+            "sectorIndex": 96.17,
+            "volume": 82415700
+          },
+          {
+            "date": "2026-10-22",
+            "price": 33.72,
+            "priceIndex": 111.21,
+            "sectorIndex": 89.63,
+            "volume": 44007200
+          },
+          {
+            "date": "2026-10-23",
+            "price": 32.94,
+            "priceIndex": 108.64,
+            "sectorIndex": 90.11,
+            "volume": 29728000
+          },
+          {
+            "date": "2026-10-26",
+            "price": 32.69,
+            "priceIndex": 107.82,
+            "sectorIndex": 92.68,
+            "volume": 23286400
+          },
+          {
+            "date": "2026-10-27",
+            "price": 35.09,
+            "priceIndex": 115.73,
+            "sectorIndex": 96.3,
+            "volume": 31443600
+          },
+          {
+            "date": "2026-10-28",
+            "price": 35.81,
+            "priceIndex": 118.11,
+            "sectorIndex": 98.35,
+            "volume": 30016200
+          },
+          {
+            "date": "2026-10-29",
+            "price": 34.43,
+            "priceIndex": 113.56,
+            "sectorIndex": 96.83,
+            "volume": 25307500
+          },
+          {
+            "date": "2026-10-30",
+            "price": 32.95,
+            "priceIndex": 108.67,
+            "sectorIndex": 88.85,
+            "volume": 38349900
+          },
+          {
+            "date": "2026-11-02",
+            "price": 30.44,
+            "priceIndex": 100.4,
+            "sectorIndex": 85.48,
+            "volume": 41257200
+          },
+          {
+            "date": "2026-11-03",
+            "price": 31.39,
+            "priceIndex": 103.53,
+            "sectorIndex": 87.62,
+            "volume": 63878300
+          },
+          {
+            "date": "2026-11-04",
+            "price": 29.6,
+            "priceIndex": 97.63,
+            "sectorIndex": 84.87,
+            "volume": 88731500
+          },
+          {
+            "date": "2026-11-05",
+            "price": 27.08,
+            "priceIndex": 89.31,
+            "sectorIndex": 74.56,
+            "volume": 62938500
+          },
+          {
+            "date": "2026-11-06",
+            "price": 28.76,
+            "priceIndex": 94.85,
+            "sectorIndex": 77.18,
+            "volume": 37178600
+          },
+          {
+            "date": "2026-11-09",
+            "price": 28.6,
+            "priceIndex": 94.33,
+            "sectorIndex": 82.96,
+            "volume": 41827700
+          },
+          {
+            "date": "2026-11-10",
+            "price": 27.79,
+            "priceIndex": 91.66,
+            "sectorIndex": 82.87,
+            "volume": 46061300
+          },
+          {
+            "date": "2026-11-11",
+            "price": 30.43,
+            "priceIndex": 100.36,
+            "sectorIndex": 87.85,
+            "volume": 42851000
+          },
+          {
+            "date": "2026-11-12",
+            "price": 26.99,
+            "priceIndex": 89.02,
+            "sectorIndex": 87.61,
+            "volume": 115264000
+          },
+          {
+            "date": "2026-11-13",
+            "price": 26.87,
+            "priceIndex": 88.62,
+            "sectorIndex": 84.4,
+            "volume": 45568100
+          },
+          {
+            "date": "2026-11-16",
+            "price": 25.03,
+            "priceIndex": 82.55,
+            "sectorIndex": 79.83,
+            "volume": 34333000
+          },
+          {
+            "date": "2026-11-17",
+            "price": 24.14,
+            "priceIndex": 79.62,
+            "sectorIndex": 79.97,
+            "volume": 50270400
+          },
+          {
+            "date": "2026-11-18",
+            "price": 24.37,
+            "priceIndex": 80.38,
+            "sectorIndex": 80.19,
+            "volume": 27217000
+          },
+          {
+            "date": "2026-11-19",
+            "price": 23.84,
+            "priceIndex": 78.63,
+            "sectorIndex": 77.98,
+            "volume": 36206500
+          },
+          {
+            "date": "2026-11-20",
+            "price": 21.65,
+            "priceIndex": 71.41,
+            "sectorIndex": 69.76,
+            "volume": 48447600
+          },
+          {
+            "date": "2026-11-23",
+            "price": 24.53,
+            "priceIndex": 80.9,
+            "sectorIndex": 79.27,
+            "volume": 62563600
+          },
+          {
+            "date": "2026-11-24",
+            "price": 22.62,
+            "priceIndex": 74.6,
+            "sectorIndex": 72.71,
+            "volume": 39375300
+          },
+          {
+            "date": "2026-11-25",
+            "price": 23.31,
+            "priceIndex": 76.88,
+            "sectorIndex": 72.35,
+            "volume": 43383900
+          },
+          {
+            "date": "2026-11-27",
+            "price": 23.76,
+            "priceIndex": 78.36,
+            "sectorIndex": 75.79,
+            "volume": 21711500
+          },
+          {
+            "date": "2026-11-30",
+            "price": 23.78,
+            "priceIndex": 78.43,
+            "sectorIndex": 77.96,
+            "volume": 35510900
+          },
+          {
+            "date": "2026-12-01",
+            "price": 25.63,
+            "priceIndex": 84.53,
+            "sectorIndex": 81.89,
+            "volume": 30732100
+          },
+          {
+            "date": "2026-12-02",
+            "price": 25.58,
+            "priceIndex": 84.37,
+            "sectorIndex": 79.8,
+            "volume": 27409000
+          },
+          {
+            "date": "2026-12-03",
+            "price": 25.93,
+            "priceIndex": 85.52,
+            "sectorIndex": 83.27,
+            "volume": 36277400
+          },
+          {
+            "date": "2026-12-04",
+            "price": 24.53,
+            "priceIndex": 80.9,
+            "sectorIndex": 77.78,
+            "volume": 27721600
+          },
+          {
+            "date": "2026-12-07",
+            "price": 23.08,
+            "priceIndex": 76.12,
+            "sectorIndex": 74.54,
+            "volume": 28824000
+          },
+          {
+            "date": "2026-12-08",
+            "price": 22.34,
+            "priceIndex": 73.68,
+            "sectorIndex": 74.02,
+            "volume": 49252300
+          },
+          {
+            "date": "2026-12-09",
+            "price": 23.87,
+            "priceIndex": 78.73,
+            "sectorIndex": 76.63,
+            "volume": 34542100
+          },
+          {
+            "date": "2026-12-10",
+            "price": 22.37,
+            "priceIndex": 73.78,
+            "sectorIndex": 72.78,
+            "volume": 37411300
+          },
+          {
+            "date": "2026-12-11",
+            "price": 21.58,
+            "priceIndex": 71.17,
+            "sectorIndex": 75.61,
+            "volume": 34350800
+          },
+          {
+            "date": "2026-12-14",
+            "price": 21.2,
+            "priceIndex": 69.92,
+            "sectorIndex": 73.13,
+            "volume": 24901300
+          },
+          {
+            "date": "2026-12-15",
+            "price": 21.09,
+            "priceIndex": 69.56,
+            "sectorIndex": 72.58,
+            "volume": 22459700
+          },
+          {
+            "date": "2026-12-16",
+            "price": 23.04,
+            "priceIndex": 75.99,
+            "sectorIndex": 77.35,
+            "volume": 33093800
+          },
+          {
+            "date": "2026-12-17",
+            "price": 25.44,
+            "priceIndex": 83.91,
+            "sectorIndex": 84.1,
+            "volume": 36133200
+          },
+          {
+            "date": "2026-12-18",
+            "price": 26.06,
+            "priceIndex": 85.95,
+            "sectorIndex": 84.08,
+            "volume": 44416200
+          },
+          {
+            "date": "2026-12-21",
+            "price": 26.45,
+            "priceIndex": 87.24,
+            "sectorIndex": 83.39,
+            "volume": 24556700
+          },
+          {
+            "date": "2026-12-22",
+            "price": 25.98,
+            "priceIndex": 85.69,
+            "sectorIndex": 79.49,
+            "volume": 21163000
+          },
+          {
+            "date": "2026-12-23",
+            "price": 27.4,
+            "priceIndex": 90.37,
+            "sectorIndex": 80.91,
+            "volume": 23152000
+          },
+          {
+            "date": "2026-12-24",
+            "price": 27.68,
+            "priceIndex": 91.29,
+            "sectorIndex": 80.14,
+            "volume": 14677700
+          }
+        ],
+        "score": 50.2,
+        "zone": "watch",
+        "label": "观察背离",
+        "evidence": [
+          "目标价隐含空间偏乐观",
+          "股价走弱但评级尚未松动"
+        ],
+        "metrics": {
+          "bullishShare": 22.2,
+          "bullishShare3mAgo": 26.3,
+          "targetMean": 43.07,
+          "targetMedian": 45.0,
+          "targetLow": 18.0,
+          "targetHigh": 65.0,
+          "targetUpside": 55.6,
+          "return5d": 8.8,
+          "return20d": 18.7,
+          "drawdown3m": -38.4,
+          "targetRaises45d": 0,
+          "targetCuts45d": 0,
+          "analystCount": 15,
+          "epsChange30d": 0.0,
+          "epsChange60d": 58.5,
+          "revenueChange30d": 0.0,
+          "revenueChange60d": 25.8
+        },
+        "expectations": {
+          "primaryPeriod": "0q",
+          "primary": {
+            "period": "0q",
+            "endDate": "2026-12-31",
+            "eps": {
+              "current": 1.78109,
+              "value30dAgo": 1.78109,
+              "value60dAgo": 1.12404,
+              "change30d": 0.0,
+              "change60d": 58.5
+            },
+            "revenue": {
+              "current": 20453681600.0,
+              "value30dAgo": 20453681600.0,
+              "value60dAgo": 16255843120.0,
+              "change30d": 0.0,
+              "change60d": 25.8,
+              "historyStatus": "ready"
+            }
+          },
+          "periods": [
+            {
+              "period": "0q",
+              "endDate": "2026-12-31",
+              "eps": {
+                "current": 1.78109,
+                "value30dAgo": 1.78109,
+                "value60dAgo": 1.12404,
+                "change30d": 0.0,
+                "change60d": 58.5
+              },
+              "revenue": {
+                "current": 20453681600.0,
+                "value30dAgo": 20453681600.0,
+                "value60dAgo": 16255843120.0,
+                "change30d": 0.0,
+                "change60d": 25.8,
+                "historyStatus": "ready"
+              }
+            },
+            {
+              "period": "+1q",
+              "endDate": "2027-03-31",
+              "eps": {
+                "current": 1.45645,
+                "value30dAgo": 1.45409,
+                "value60dAgo": 1.12934,
+                "change30d": 0.2,
+                "change60d": 29.0
+              },
+              "revenue": {
+                "current": 18367823220.0,
+                "value30dAgo": null,
+                "value60dAgo": null,
+                "change30d": null,
+                "change60d": null,
+                "historyStatus": "collecting"
+              }
+            },
+            {
+              "period": "0y",
+              "endDate": "2027-06-30",
+              "eps": {
+                "current": 6.54119,
+                "value30dAgo": 6.5223,
+                "value60dAgo": 4.66045,
+                "change30d": 0.3,
+                "change60d": 40.4
+              },
+              "revenue": {
+                "current": 77793876200.0,
+                "value30dAgo": null,
+                "value60dAgo": null,
+                "change30d": null,
+                "change60d": null,
+                "historyStatus": "collecting"
+              }
+            },
+            {
+              "period": "+1y",
+              "endDate": "2028-06-30",
+              "eps": {
+                "current": 6.99895,
+                "value30dAgo": 6.94506,
+                "value60dAgo": 5.58768,
+                "change30d": 0.8,
+                "change60d": 25.3
+              },
+              "revenue": {
+                "current": 86884093360.0,
+                "value30dAgo": null,
+                "value60dAgo": null,
+                "change30d": null,
+                "change60d": null,
+                "historyStatus": "collecting"
+              }
+            }
+          ],
+          "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
+        },
+        "scoreChange7d": -10.8,
+        "historyStatus": {
+          "points": 74,
+          "firstDate": "2026-08-04",
+          "lastDate": "2026-12-24",
+          "revenue30dReady": true,
+          "revenue60dReady": true
+        },
+        "dailyHistory": [
+          {
+            "date": "2026-08-04",
+            "ticker": "SMCI",
+            "score": 39.0,
+            "zone": "balanced",
+            "currentPrice": 31.25,
+            "targetMean": 37.81,
+            "targetMedian": 36.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 0.95748,
+            "revenueEstimate": 11562988100.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-07",
+            "ticker": "SMCI",
+            "score": 44.5,
+            "zone": "watch",
+            "currentPrice": 29.38,
+            "targetMean": 37.81,
+            "targetMedian": 36.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 0.95748,
+            "revenueEstimate": 11562988100.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-10",
+            "ticker": "SMCI",
+            "score": 34.2,
+            "zone": "balanced",
+            "currentPrice": 32.75,
+            "targetMean": 37.81,
+            "targetMedian": 36.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 0.95748,
+            "revenueEstimate": 11562988100.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-11",
+            "ticker": "SMCI",
+            "score": 38.3,
+            "zone": "balanced",
+            "currentPrice": 31.46,
+            "targetMean": 37.81,
+            "targetMedian": 36.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 0.95748,
+            "revenueEstimate": 11562988100.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-12",
+            "ticker": "SMCI",
+            "score": 37.8,
+            "zone": "balanced",
+            "currentPrice": 31.6,
+            "targetMean": 37.81,
+            "targetMedian": 36.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 0.75544,
+            "revenueEstimate": 12089437830.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-13",
+            "ticker": "SMCI",
+            "score": 23.1,
+            "zone": "balanced",
+            "currentPrice": 37.61,
+            "targetMean": 37.81,
+            "targetMedian": 36.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 0.75544,
+            "revenueEstimate": 12089437830.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-14",
+            "ticker": "SMCI",
+            "score": 22.4,
+            "zone": "balanced",
+            "currentPrice": 39.16,
+            "targetMean": 41.75,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03533,
+            "revenueEstimate": 14998863120.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-17",
+            "ticker": "SMCI",
+            "score": 25.4,
+            "zone": "balanced",
+            "currentPrice": 38.4,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-20",
+            "ticker": "SMCI",
+            "score": 30.4,
+            "zone": "balanced",
+            "currentPrice": 36.58,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-22",
+            "ticker": "SMCI",
+            "score": 28.6,
+            "zone": "balanced",
+            "currentPrice": 37.24,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-24",
+            "ticker": "SMCI",
+            "score": 28.6,
+            "zone": "balanced",
+            "currentPrice": 37.24,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-25",
+            "ticker": "SMCI",
+            "score": 34.5,
+            "zone": "balanced",
+            "currentPrice": 35.17,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-26",
+            "ticker": "SMCI",
+            "score": 25.2,
+            "zone": "balanced",
+            "currentPrice": 38.46,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-08-27",
+            "ticker": "SMCI",
+            "score": 28.1,
+            "zone": "balanced",
+            "currentPrice": 37.39,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-09-04",
+            "ticker": "SMCI",
+            "score": 21.2,
+            "zone": "balanced",
+            "currentPrice": 37.87,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-09-25",
+            "ticker": "SMCI",
+            "score": 10.0,
+            "zone": "balanced",
+            "currentPrice": 41.51,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-05",
+            "ticker": "SMCI",
+            "score": 10.3,
+            "zone": "balanced",
+            "currentPrice": 43.48,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-06",
+            "ticker": "SMCI",
+            "score": 10.4,
+            "zone": "balanced",
+            "currentPrice": 43.34,
+            "targetMean": 42.38,
+            "targetMedian": 42.5,
+            "bullishShare": 26.3,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14971092730.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-07",
+            "ticker": "SMCI",
+            "score": 10.0,
+            "zone": "balanced",
+            "currentPrice": 44.27,
+            "targetMean": 41.87,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-08",
+            "ticker": "SMCI",
+            "score": 12.1,
+            "zone": "balanced",
+            "currentPrice": 43.16,
+            "targetMean": 41.87,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-09",
+            "ticker": "SMCI",
+            "score": 18.4,
+            "zone": "balanced",
+            "currentPrice": 41.2,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-12",
+            "ticker": "SMCI",
+            "score": 22.7,
+            "zone": "balanced",
+            "currentPrice": 39.7,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-13",
+            "ticker": "SMCI",
+            "score": 25.1,
+            "zone": "balanced",
+            "currentPrice": 39.38,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-14",
+            "ticker": "SMCI",
+            "score": 36.8,
+            "zone": "balanced",
+            "currentPrice": 36.73,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 0,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-15",
+            "ticker": "SMCI",
+            "score": 54.0,
+            "zone": "watch",
+            "currentPrice": 33.09,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-16",
+            "ticker": "SMCI",
+            "score": 53.6,
+            "zone": "watch",
+            "currentPrice": 33.25,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-19",
+            "ticker": "SMCI",
+            "score": 54.7,
+            "zone": "watch",
+            "currentPrice": 32.77,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-20",
+            "ticker": "SMCI",
+            "score": 56.5,
+            "zone": "watch",
+            "currentPrice": 32.0,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03705,
+            "revenueEstimate": 14941898910.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-21",
+            "ticker": "SMCI",
+            "score": 37.2,
+            "zone": "balanced",
+            "currentPrice": 36.09,
+            "targetMean": 42.27,
+            "targetMedian": 43.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.03693,
+            "revenueEstimate": 15010652590.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-22",
+            "ticker": "SMCI",
+            "score": 48.9,
+            "zone": "watch",
+            "currentPrice": 33.26,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-23",
+            "ticker": "SMCI",
+            "score": 49.5,
+            "zone": "watch",
+            "currentPrice": 33.72,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-26",
+            "ticker": "SMCI",
+            "score": 50.4,
+            "zone": "watch",
+            "currentPrice": 32.98,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-27",
+            "ticker": "SMCI",
+            "score": 42.7,
+            "zone": "watch",
+            "currentPrice": 34.86,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-28",
+            "ticker": "SMCI",
+            "score": 42.9,
+            "zone": "watch",
+            "currentPrice": 34.81,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-29",
+            "ticker": "SMCI",
+            "score": 41.0,
+            "zone": "watch",
+            "currentPrice": 35.48,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-10-30",
+            "ticker": "SMCI",
+            "score": 55.8,
+            "zone": "watch",
+            "currentPrice": 32.28,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.19576,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-02",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 30.65,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.23458,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-03",
+            "ticker": "SMCI",
+            "score": 58.4,
+            "zone": "watch",
+            "currentPrice": 31.58,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.23458,
+            "revenueEstimate": 16255843120.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-04",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 30.07,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.22279,
+            "revenueEstimate": 18102682930.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-05",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 26.7,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.22279,
+            "revenueEstimate": 18102682930.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-06",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 28.55,
+            "targetMean": 43.27,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.22279,
+            "revenueEstimate": 18102682930.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-09",
+            "ticker": "SMCI",
+            "score": 60.4,
+            "zone": "crowded",
+            "currentPrice": 28.89,
+            "targetMean": 43.4,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.71991,
+            "revenueEstimate": 20419001720.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-10",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 27.38,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-11",
+            "ticker": "SMCI",
+            "score": 56.4,
+            "zone": "watch",
+            "currentPrice": 30.93,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-12",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 26.64,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-13",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 26.41,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-16",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 25.17,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-17",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 24.02,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-18",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 24.75,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-19",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 24.17,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 5,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-20",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 21.95,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 4,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-23",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 24.53,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-24",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 22.71,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-25",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 23.12,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-26",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 23.31,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-27",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 23.76,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-11-30",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 23.78,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-02",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 25.62,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-03",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 26.33,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-04",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 24.68,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 3,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-07",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 23.08,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-08",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 22.34,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-10",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 23.87,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-11",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 22.37,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-12",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 21.58,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-13",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 21.58,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-15",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 21.2,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-16",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 22.9,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-17",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 24.68,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-18",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 25.34,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 2,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-21",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 26.67,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 1,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-22",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 25.67,
+            "targetMean": 43.6,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 1,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-23",
+            "ticker": "SMCI",
+            "score": 61.0,
+            "zone": "crowded",
+            "currentPrice": 26.61,
+            "targetMean": 43.07,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 1,
+            "targetCuts45d": 0
+          },
+          {
+            "date": "2026-12-24",
+            "ticker": "SMCI",
+            "score": 59.8,
+            "zone": "watch",
+            "currentPrice": 27.98,
+            "targetMean": 43.07,
+            "targetMedian": 45.0,
+            "bullishShare": 22.2,
+            "epsEstimate": 1.78109,
+            "revenueEstimate": 20453681600.0,
+            "targetRaises45d": 1,
+            "targetCuts45d": 0
+          }
+        ],
+        "expectationDivergence": {
+          "status": "clear",
+          "label": "盈利预期未与目标价形成负向背离",
+          "epsDown": false,
+          "revenueDown": false
         }
       }
     ],
