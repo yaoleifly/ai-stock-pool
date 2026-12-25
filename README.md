@@ -114,6 +114,7 @@ Cloudflare 会执行 `npm run build`，把页面、数据快照和日报整理�
 - `/api/policy`：读取本仓库 main 分支的最新政策快照，与部署快照比较后选较新数据；超出三小时提示过期。
 - GitHub Actions `Refresh policy snapshot` 每小时运行原 Python 算法，保留政策压力和机构拥挤度计算；第三方数据源失败时保留原降级标记。
 - `/api/mobile/briefing` 和 `/api/mobile/feed` 在 Worker 内运行。
+- 正式站要登录 Monk 账号才能用（`cloudflare/auth.js`）：没登录时首页是介绍和登录入口（`gate.html`），数据文件和接口返回 401，只有 `/api/health` 和样式、图标公开。自己部署时把环境变量 `REQUIRE_LOGIN` 设为 `0` 就不检查登录。
 - `/api/mobile/analyze` 需要通过 `npx wrangler secret put DEEPSEEK_API_KEY` 配置密钥；未配置时返回明确的 503 状态。可选 `DEEPSEEK_MODEL`，不要将密钥写进代码。
 - GitHub 数据任务与 Cloudflare 部署互相独立；政策接口缓存最多五分钟。
 

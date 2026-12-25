@@ -53,7 +53,7 @@ function linkedResearchMarkup(ticker) {
   const links = readLinks(linkStorage).filter(entry => entry.ticker === ticker);
   const centerHint = monkAccount.user
     ? '<p>已登录 Monk，分析报告、追问与关注均自动云端同步 · <a href="/me/#invest" style="color:var(--mk-flame)">在用户中心查看全部 ↗</a></p>'
-    : '<p>挖过的报告与关注标的登录后可云端保存 · <a href="/me/?next=/invest/pool/" style="color:var(--mk-flame)">登录 Monk 用户中心</a></p>';
+    : '';
   return `<section class="linked-research"><h3>关联研究</h3>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || centerHint}${links.length ? '<small>以前存的报告入口，报告保存在生成时的浏览器。</small>' : ''}<p id="reportLinkStatus" role="status"></p></section>`;
 }
 const stockRows = [
@@ -421,8 +421,14 @@ function rebuildDataModel() {
   relationships = [...baseRelationships, ...mappedRelationships];
 }
 
+// 登录过期（接口回 401）时刷新一次，服务器会换成登录页
+function expired(response) {
+  if (onMonk && response.status === 401) location.reload();
+  return response;
+}
+
 async function loadStockPool() {
-  const response = await fetch("stock-pool.csv", { cache: "no-store" });
+  const response = expired(await fetch("stock-pool.csv", { cache: "no-store" }));
   if (!response.ok) throw new Error("股票池数据加载失败");
   const rows = parseCsv(await response.text());
   const normalized = rows.map((row) => ({
@@ -2712,7 +2718,7 @@ async function loadQuotes(force = false) {
   marketState.stale = false;
   updateConnectionUi();
   try {
-    const response = await fetch(`api/quotes${force ? "?refresh=1" : ""}`, { cache: "no-store" });
+    const response = expired(await fetch(`api/quotes${force ? "?refresh=1" : ""}`, { cache: "no-store" }));
     const payload = await response.json();
     if (!response.ok) throw new Error(payload.error || "行情暂时不可用");
     marketState.quotes = payload.quotes || {};

@@ -6,6 +6,7 @@ const root = resolve(import.meta.dirname, "..");
 const output = resolve(root, "dist");
 const files = [
   "index.html",
+  "gate.html",
   "app.js",
   "styles.css",
   "monk-skin.css",
@@ -50,10 +51,17 @@ for (const asset of ["app.js", "styles.css", "monk-skin.css", "monk-dark.css", "
 }
 await writeFile(resolve(output, "index.html"), html);
 
+// 登录页：填上股票池里现在有多少只
+const { buildHealthPayload, parseCsvRows } = await import("../cloudflare/worker.js");
+const { markets } = buildHealthPayload(parseCsvRows(await readFile(resolve(root, "stock-pool.csv"), "utf8")));
+const gate = (await readFile(resolve(output, "gate.html"), "utf8")).replace("{{US}} 只", `${markets["美股"] || 0} 只`).replace("{{A}} 只", `${markets["A股"] || 0} 只`);
+await writeFile(resolve(output, "gate.html"), gate);
+
 // 安全响应头（静态文件；/api/* 由 Worker 自己加）
-const inlineHashes = [...html.matchAll(/<script(\s[^>]*)?>([\s\S]*?)<\/script>/gi)]
+const inlineHashes = [...(html + gate).matchAll(/<script(\s[^>]*)?>([\s\S]*?)<\/script>/gi)]
   .filter((m) => !/\bsrc\s*=/.test(m[1] || "") && !/type\s*=\s*["']?application\/(ld\+)?json/i.test(m[1] || "") && m[2].trim())
-  .map((m) => `'sha256-${sha(m[2], "base64")}'`);
+  .map((m) => `'sha256-${sha(m[2], "base64")}'`)
+  .filter((hash, i, all) => all.indexOf(hash) === i);
 const csp = [
   "default-src 'self'",
   // universe.monk.party：monk 宇宙统一切换菜单（/switcher.js）和它读的 /api/universe
