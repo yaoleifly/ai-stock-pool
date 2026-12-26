@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26T07:26:01.849360+00:00",
+  "asOf": "2026-12-26T14:58:49.413767+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -242,7 +242,111 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-26T07:26:01.000758+00:00",
+      "updatedAt": "2026-12-26T14:58:48.681449+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
+    },
+    {
+      "id": "technology",
+      "name": "科技与出口管制",
+      "phase": "escalation",
+      "phaseCounts": {
+        "escalation": 1,
+        "softening": 0,
+        "execution": 0,
+        "monitoring": 7
+      },
+      "items": [
+        {
+          "title": "Trump will sign sweeping export controls bill despite reservations - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+          "source": "NBC News",
+          "publishedAt": "2026-12-24T17:38:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Trump says he’ll sign bill restricting export of advanced chips - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
+          "source": "CNN",
+          "publishedAt": "2026-12-24T18:15:16+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Trump says he will sign export controls bill into law - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0psOUt2N21vUVBXQTZPSzNRSDZjWU04S3hDcEFyTTdKVlA3YmIyd2w5NmZmSTNpQmYzUjYwYU1YcXYtTUw4V0wwOVhGQUNsVUhaRU1IMUd6aHlXMWJadUhLcy1EZ2hxcDVWQXNnQ1kzWkhrUDFGcjNINjNQZFJnZFVzM1pZSWExdUdr?oc=5",
+          "source": "CBS News",
+          "publishedAt": "2026-12-24T18:32:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
+          "source": "PBS",
+          "publishedAt": "2026-12-24T19:51:30+00:00",
+          "phase": "monitoring"
+        }
+      ],
+      "poolCategories": [
+        "AI算力与服务器",
+        "半导体与设备",
+        "ASIC与网络芯片",
+        "数据存储"
+      ],
+      "sourceName": "Google News RSS",
+      "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
+      "updatedAt": "2026-12-26T14:58:48.629665+00:00",
+      "phaseLabel": "强硬升级",
+      "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
+    },
+    {
+      "id": "geopolitical",
+      "name": "军事与地缘",
+      "phase": "escalation",
+      "phaseCounts": {
+        "escalation": 5,
+        "softening": 3,
+        "execution": 0,
+        "monitoring": 0
+      },
+      "items": [
+        {
+          "title": "U.S. military strikes Iranian targets in first military action in a month - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3ZaTmR4OEVQWjVMZWRibUo2TGJTRDMtUVl6SmdLblprZlRsOXNPeTNvVmJRX2VUbU5JX3dCeXFfbUtqaExPa2pxZzByOEl4aDNNOThMajlXMnNHdFhFVlViTmIzTVZqMmh4RnVsMkdNTmV5ZGNVUThJYjZBRHpfdmFTY0QzYVpuUDdXUFl4c21VWDhvNWZib3NFbE00QQ?oc=5",
+          "source": "CBS News",
+          "publishedAt": "2026-08-30T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "U.S. and Iran pause fighting, Trump dismisses concerns of dwindling stockpiles - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SzJtbzRPcjctRkx3Z0x3aGJUdm5zaEtkNExTLXYwczlGNUNxZ2V3VTZ4Wm9BOG1JUHdpM3licHFJVWU3d1RGRlE2bFlMN1NNSEFIQ3pPaS00TmpPcVdrODNaSFlWVDBSWTRqZTRn0gFzQVVfeXFMUDNxZFJCcW1MQVBXb3JrWWxhSFVLTVBOQlhFOVl3Nm9PT2xtLURudDkydFdsaUM5RmZUWUx3S1JpUjNCZkNTLU9EVWw0MWxCRlhvNWpQRGJscFE2bmZnNVRVUUJMOFIwRnJtX25RN2EtcWJMSQ?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-07-27T07:00:00+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
+          "source": "Ynetnews",
+          "publishedAt": "2026-09-25T07:00:00+00:00",
+          "phase": "softening"
+        },
+        {
+          "title": "U.S. officials believe sanctions could hurt Iran more than bombs - Axios",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKWnotVXlUcGZSMVN3RUNfWFhlY1d2dFFQWU4talV0ZVdZc2Y2djk4bDFnd01tVTZ6VUlUSVFESWs0WjFEamFVdy02d01aMnhtYmVvWTlaZ0xsLTRZSzNWdVVET2VlUGdIdWExZ3paelQyVTlvQXdKZzFuQ1oxdjA?oc=5",
+          "source": "Axios",
+          "publishedAt": "2026-07-27T07:00:00+00:00",
+          "phase": "escalation"
+        }
+      ],
+      "poolCategories": [
+        "太空与国防",
+        "国防军工",
+        "能源",
+        "能源与核电"
+      ],
+      "sourceName": "Google News RSS",
+      "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
+      "updatedAt": "2026-12-26T14:58:48.567867+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -265,17 +369,10 @@
           "phase": "monitoring"
         },
         {
-          "title": "Trump Tax Law 2025: What Changed and How It Affects Your Taxes - Kiplinger",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMWNMMWpEVkt4bFBZdUZCNDNUOWg3UndTbnZzOElhN3hxS3B6UXEtUktIb2FLa3daSUxlNGE5QWRpcFlBZ1Nwc3pINERwSEd0cEZsSWpyaUZadnp4cHZRQkVVd0M?oc=5",
-          "source": "Kiplinger",
-          "publishedAt": "2026-11-13T08:00:00+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Fossil-fuel firms in line for billions in benefits after answering Trump’s donation call | US politics - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFNsVnMtdHZtLWlfWXZtMDZTQ1lmeFN6X2pFVjFBOXV3bXFxRFdOcE5hdkVyWnYzaG9PTWUxMHlId0oxT0l1b1Z6WFJfYzZYNEZ6X0lxczBQWjBsU1h6bm5BVnZHd3dOUmRHdGpJc19hTnh1bmhnVnZLQlJVQmw5VFlR?oc=5",
-          "source": "The Guardian",
-          "publishedAt": "2026-09-24T07:00:00+00:00",
+          "title": "Opinion | Hollywood loves to hate Trump. But it loves money more. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTJUSXZOeDdlTXExLXEzSHplQUVsTlY4Nkp0TFNFTjRPc2NqT3NGb0pkZ3FmM3RxS0FaR0Q2eGJyLVRFN3hvTGFsQkFUNmF5c056QWdmYmlrZFg5WU5LSkM4aWt3ak1FVFBFQ0xwT3ZPeUlZcEFGbTVmTzBxZjhQRHlaZ3lDWlNFMFd4TTRpVHR0d2VBUGF1V0NuMnNsWXJmWHFBM0c4UEh5QjZURU5WUTNkLVdudw?oc=5",
+          "source": "The Washington Post",
+          "publishedAt": "2026-09-05T07:00:00+00:00",
           "phase": "monitoring"
         },
         {
@@ -283,6 +380,13 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmhGejlFclBFVFBOOEhLVWU4eTlrbE5wMDNta3ZqQzB4ZElpMXpsS0JjdjkzSnVSRWVCZ1NLWm1HWkhGTGx6bnJFdW9iYVlBbXBxeXNUcEFMamJ5dVBCUzJoaTZIZnZUV3ROZ3dMbS0wa0F2WFJJa3I2cnU0NVhkZmZLVUxLbktodEJWcWRHZW9QOFB5Sy0xNGVWSFNId05yT3R0SlBZOHkxZWJOYmlDWGpLdHEzbG9hX1E?oc=5",
           "source": "Center on Budget and Policy Priorities",
           "publishedAt": "2026-02-11T08:00:00+00:00",
+          "phase": "monitoring"
+        },
+        {
+          "title": "Federal Government Spending Is a Leaky Bucket - Cato Institute",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzFqcUJhUVdZVU8zc0pwZFBuQmI5S1VIb2ZLR29FdmhlQ1g5blBfWjZiR0NyYXhBMURJcE81d0prY2p2SDB5V2ZNU2xRQTFuamZCTU5LaFROcG9rVnRUTVB5Wk1md21tbVpyX0dZSlVCbTJZVmRfbkR5OUVSRFpOUElKTQ?oc=5",
+          "source": "Cato Institute",
+          "publishedAt": "2026-06-23T07:00:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,18 +398,15 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-26T07:26:00.930822+00:00",
+      "updatedAt": "2026-12-26T14:58:48.764311+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     }
   ],
-  "policyEventErrors": {
-    "technology": "HTTP Error 429: ",
-    "geopolitical": "HTTP Error 429: "
-  },
+  "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-26T07:26:01.847814+00:00",
+    "asOf": "2026-12-26T14:58:49.411985+00:00",
     "aggregateScore": 64.4,
     "aggregateLabel": "偏高",
     "highRiskCount": 3,
@@ -12191,7 +12292,7 @@
           "return20d": -5.0,
           "drawdown3m": -40.7,
           "targetRaises45d": 0,
-          "targetCuts45d": 13,
+          "targetCuts45d": 12,
           "analystCount": 59,
           "epsChange30d": -0.3,
           "epsChange60d": 4.6,
@@ -15825,10 +15926,7 @@
       "sourceUrl": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     }
   ],
-  "errors": {
-    "event_technology": "HTTP Error 429: ",
-    "event_geopolitical": "HTTP Error 429: "
-  },
+  "errors": {},
   "method": {
     "weights": "民调25% / 标普20% / 美债15% / MOVE15% / VIX15% / CPI Nowcast10%",
     "marketRefresh": "5分钟缓存，跟随最近交易时点",
