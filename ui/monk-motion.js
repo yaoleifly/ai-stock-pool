@@ -1,4 +1,5 @@
-/* Monk 动效层 monk-motion v2（2026-11-28）—— monk 宇宙所有页面共用。规范见 ui/README.md「动效」。
+/* Monk 动效层 monk-motion v3（2026-12-22）—— monk 宇宙所有页面共用。规范见 ui/README.md「动效」。
+   一句话分工：自己动的东西按引力走（长而平的减速），手碰到的东西按像素走（方块、一格一格）。首屏的星球在 monk-sky.js。
    引用（放在页面自己的脚本前面）：
      <link rel="stylesheet" href="…/monk-motion.css">
      <script src="…/monk-motion.js" data-mm="auto" defer></script>      前台：自动进场、像素卡、火花、解密眉标…
@@ -33,6 +34,8 @@
 
   function dark() { return root.classList.contains('dark') || root.getAttribute('data-theme') === 'dark'; }
   function palette() { return dark() ? ['#F97316', '#FDE047', '#FB923C', '#FFF7ED'] : ['#EA580C', '#F97316', '#C2410C', '#FDBA74']; }
+  // 悬停点亮用这一页星球的颜色（monk-cosmos.css 的 --planet）；点击火花永远是火焰橙
+  function planetPalette() { var p = getComputedStyle(root).getPropertyValue('--planet').trim(), f = palette(); return p ? [p, p, f[0], p] : f; }
   function skipped(el) { return !!(el.closest && el.closest('[data-mm-skip]')); }
 
   /* ---------- 滚动进场：上移 + 淡入，只播一次；播完把临时类拿掉，页面自己的过渡照常 ---------- */
@@ -156,7 +159,7 @@
     function loop() { if (!st.raf) st.raf = requestAnimationFrame(draw); }
     card.addEventListener('pointerenter', function (e) {
       if (e.pointerType !== 'mouse') return;
-      var b = build(); st.cols = palette();
+      var b = build(); st.cols = planetPalette();
       st.on = true; st.t0 = performance.now();
       st.ox = e.clientX - b.left; st.oy = e.clientY - b.top; st.mx = st.ox; st.my = st.oy;
       loop();
@@ -217,7 +220,7 @@
       if (getComputedStyle(box).position === 'static') box.classList.add('mm-rel');
       box.insertBefore(ind, box.firstChild);
     }
-    if (!item || !item.offsetWidth) { if (ind.classList.contains('is-on')) ind.classList.remove('is-on'); return; }
+    if (!item || item === ind || !item.offsetWidth) { if (ind.classList.contains('is-on')) ind.classList.remove('is-on'); return; }
     var first = !ind.classList.contains('is-on');
     if (first) ind.classList.add('no-tr');
     ind.style.setProperty('--gx', item.offsetLeft + 'px');
@@ -234,10 +237,11 @@
     var line = !box.hasAttribute('data-glide') || box.getAttribute('data-glide') === 'line';
     function sync() {
       var on = null;
-      for (var i = 0; i < box.children.length; i++) { var c = box.children[i]; if (c.matches(ACTIVE)) { on = c; break; } }
+      for (var i = 0; i < box.children.length; i++) { var c = box.children[i]; if (!c.classList.contains('mm-glide') && c.matches(ACTIVE)) { on = c; break; } }
       glide(box, on, { line: line });
     }
     sync();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
     // 只看选项本身的变化；滑块自己（.mm-glide）的变化不算，否则会自己触发自己
     new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) { var t = ms[i].target; if (t !== box && t.parentNode === box && !t.classList.contains('mm-glide')) { sync(); return; } } })
       .observe(box, { attributes: true, subtree: true, attributeFilter: ['class', 'aria-selected', 'aria-current', 'aria-pressed'] });

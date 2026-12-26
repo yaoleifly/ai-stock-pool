@@ -1,0 +1,38 @@
+/* monk.party 像素风页面（/opus、/skill、/skill/make、/skill/admin.html…）的白天 / 黑夜模式（2026-11-22）。
+   跟首页 monk.party 一样：<html class="dark"> 是黑夜，没有 .dark 是白天；默认跟随系统，用户点过就记在 localStorage 'theme'。
+   每页 :root 里是黑夜的颜色；这里补上黑夜下的共用变量，再用 html:not(.dark) 换成白天的一套（优先级比 :root 高，不怕加载顺序）。
+   新页面：页面里只用变量，不要写死深色专用的颜色；半透明白色叠层写成 rgba(var(--wa), .06)，顶栏底色写成 rgba(var(--bga), .72)。 */
+:root {
+  --wa: 255, 255, 255;          /* 叠在背景上的「亮色半透明」：边框、悬停、分隔线 */
+  --bga: 7, 8, 11;              /* 顶栏、浮层的半透明底色 */
+  --code-bg: #05060A; --code-ink: #E5E7EB; --code-ink-2: #D1D5DB;
+  --info-ink: #BFDBFE; --info-ink-2: #93C5FD; --warn-ink: #FDE68A; --err-ink: #FCA5A5; --err-ink-2: #FECACA; --ok-ink: #BBF7D0;
+  --soft-ink: #C9C6D0; --soft-ink-2: #D9D6DE; --soft-ink-3: #B8B5BF; --peach: #FDBA74;
+  --sel-bg: #121826; --on-info: #06101F; --best-bg: #1E1710; --opus-bg: #1A1510; --flame-hover: #FB8A3C;
+  --on-flame: #1A0B02; --grad-hi: #FDE047; --glow-a: .16; --a4-cream: #ECE6D6;
+}
+/* v3（2026-12-22）：切角改圆角；黑夜的文字换成和首页、星图一样的暖白。写两遍 :root 是为了盖过各页自己的 :root */
+:root:root { --rad: 12px; --notch: inset(0 round var(--rad)); }
+html.dark:root { --void: #07080B; --ink: #F6F1E9; --muted: #A39D98; --dim: #827C77; }
+html:not(.dark) {
+  color-scheme: light;
+  --void: #F5F1EA; --deep: #EFEAE1; --panel: #FFFDF9; --panel-2: #EFEAE1; --panel-3: #E6DFD3; --line: #D8CFC1;
+  --ink: #1D1712; --muted: #5A5047; --dim: #746A5F;
+  --flame: #C2410C; --flame-hi: #B45309; --flame-lo: #A93508; --ok: #15803D; --err: #DC2626; --info: #2563EB; --warn: #B45309; --opus: #7C3AED; --cool: #0E7490;
+  --wa: 40, 30, 20; --bga: 245, 241, 234;
+  --code-bg: #F3F0EA; --code-ink: #292524; --code-ink-2: #44403C;
+  --info-ink: #1D4ED8; --info-ink-2: #1E40AF; --warn-ink: #92400E; --err-ink: #B91C1C; --err-ink-2: #991B1B; --ok-ink: #166534;
+  --soft-ink: #44403C; --soft-ink-2: #3F3A36; --soft-ink-3: #57534E; --peach: #C2410C;
+  --sel-bg: #EFF4FF; --on-info: #FFFFFF; --best-bg: #FFF4EA; --opus-bg: #F6F1FF; --flame-hover: #A93508;
+  --on-flame: #FFFFFF; --grad-hi: #F59E0B; --glow-a: .10; --a4-cream: #3F3A36;
+}
+html:not(.dark) ::selection { background: rgba(249, 115, 22, .22); }
+
+/* 切换按钮：放在顶栏里，<button class="theme-btn" data-theme-toggle aria-label="切换白天 / 黑夜">…两个图标…</button> */
+.theme-btn { display: inline-grid; place-items: center; width: 34px; height: 34px; flex: none; padding: 0; border: 0; cursor: pointer; color: var(--muted);
+  background: rgba(var(--wa), .06); border-radius: var(--rad, 12px); clip-path: var(--notch, none); transition: color .2s, background .2s; }
+.theme-btn:hover { color: var(--ink); background: rgba(var(--wa), .12); }
+.theme-btn svg { width: 18px; height: 18px; }
+.theme-btn .t-moon { display: none; }
+html:not(.dark) .theme-btn .t-sun { display: none; }
+html:not(.dark) .theme-btn .t-moon { display: block; }

@@ -80,7 +80,7 @@ test('logged out: the page is the login page, every data file and API answers 40
   assert.equal((await worker.fetch(as(null, '/api/mobile/analyze', { method: 'POST', body: '{"input":"NVDA"}' }), env)).status, 401);
   assert.equal((await worker.fetch(as(BAD, '/stock-pool.csv'), env)).status, 401);
   assert.deepEqual(seen, []);
-  for (const path of ['/styles.css', '/ui/monk-motion.js', '/vendor/fonts/inter-var-latin.woff2', '/og.png', '/robots.txt', '/llms.txt']) assert.equal((await worker.fetch(as(null, path), env)).status, 200, path);
+  for (const path of ['/pool.css', '/ui/monk-motion.js', '/vendor/fonts/inter-var-latin.woff2', '/og.png', '/robots.txt', '/llms.txt']) assert.equal((await worker.fetch(as(null, path), env)).status, 200, path);
 });
 
 test('logged in: files are served for this browser only, and only the session cookie goes to the account service', async () => {

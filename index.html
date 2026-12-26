@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="dark" data-planet="invest">
   <head>
     <meta charset="utf-8" />
     <script>/* monk 白天/黑夜 统一写法 v1：见 monk-universe/ui/theme-init.js */(function () {
   var d = document.documentElement, mq = window.matchMedia ? matchMedia('(prefers-color-scheme: light)') : null;
-  var LIGHT = '#FAF8F4', DARK = '#07080B';
+  var LIGHT = '#F5F1EA', DARK = '#07080B';
   function saved() { try { var t = localStorage.getItem('theme') || localStorage.getItem('mk-theme'); return t === 'light' || t === 'dark' ? t : null; } catch (e) { return null; } }
   function meta() { var ms = document.querySelectorAll('meta[name="theme-color"]'), c = d.classList.contains('dark') ? DARK : LIGHT; for (var i = 0; i < ms.length; i++) { ms[i].setAttribute('content', c); ms[i].removeAttribute('media'); } }
   function apply(k) { d.classList.toggle('dark', k === 'dark'); if (d.getAttribute('data-theme') !== k) d.setAttribute('data-theme', k); meta(); }
@@ -20,7 +20,6 @@
     toggle: function () { set(d.classList.contains('dark') ? 'light' : 'dark', true); }
   };
   if (mq && mq.addEventListener) mq.addEventListener('change', function (e) { if (!saved()) set(e.matches ? 'light' : 'dark', false); });
-  // 兼容旧代码：直接改 data-theme 的（monk-ui 老按钮）→ 同步 html.dark 并存 'theme'；直接改 html.dark 的（首页老按钮，自己存了 'theme'）→ 同步镜像和顶栏颜色
   if (window.MutationObserver) new MutationObserver(function (ms) {
     for (var i = 0; i < ms.length; i++) {
       var dark = d.classList.contains('dark'), k = d.getAttribute('data-theme');
@@ -31,8 +30,8 @@
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-theme-toggle]'); if (b) { e.preventDefault(); window.monkTheme.toggle(); } });
   document.addEventListener('DOMContentLoaded', meta);
 })();</script>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
     <title>AI 产业链股票池 · 美股 / A 股产业链研究台 · Monk 投研</title>
     <meta name="description" content="把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力，看到线索一键带进挖掘机深度研究。登录 Monk 后免费使用。" />
     <meta name="keywords" content="AI 产业链,股票池,美股,A股,产业图谱,英伟达产业链,算力,HBM,CPO,光模块,投资研究" />
@@ -55,282 +54,292 @@
     <meta name="theme-color" content="#07080B" />
     <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt：给 AI 读的站点说明" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://monk.party/#org","name":"monk.party","alternateName":["Monk","monk 宇宙"],"url":"https://monk.party/","logo":"https://monk.party/favicon.svg","sameAs":["https://universe.monk.party/"]},{"@type":"WebSite","@id":"https://monk.party/invest/pool/#website","url":"https://monk.party/invest/pool/","name":"AI 产业链股票池","inLanguage":"zh-CN","publisher":{"@id":"https://monk.party/#org"},"isPartOf":{"@id":"https://universe.monk.party/#website"}},{"@type":"WebApplication","@id":"https://monk.party/invest/pool/#app","name":"AI 产业链股票池","url":"https://monk.party/invest/pool/","description":"把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力，看到线索一键带进挖掘机深度研究。登录 Monk 后免费使用。","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"zh-CN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"image":"https://monk.party/invest/pool/og.png","publisher":{"@id":"https://monk.party/#org"},"featureList":["美股和 A 股 AI 产业链关系图谱（上游 / 中游 / 下游）","主动发现：新冒出来的候选和论文信号","实时行情位置","政策压力站","一键带进股市挖掘机（monk.party/invest）深度研究"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"monk 宇宙","item":"https://universe.monk.party/"},{"@type":"ListItem","position":2,"name":"Monk 投研","item":"https://monk.party/invest/"},{"@type":"ListItem","position":3,"name":"AI 产业链股票池","item":"https://monk.party/invest/pool/"}]}]}</script>
+    <link rel="icon" href="/icons/invest/favicon.svg?v=3" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/invest/apple-touch-icon.png?v=3" />
+    <link rel="manifest" href="/icons/invest/manifest.webmanifest?v=3" />
+    <link rel="preload" href="vendor/fonts/silkscreen-400-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="vendor/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="icon" type="image/svg+xml" href="brand.svg" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="monk-skin.css" />
-    <link rel="stylesheet" href="monk-dark.css" />
-    <link rel="stylesheet" href="monk-dark-fix.css" />
-    <link rel="stylesheet" href="monk-pixel.css" />
+    <script src="https://universe.monk.party/switcher.js" data-site="invest" defer></script>
+    <link rel="stylesheet" href="ui/theme.css" />
+    <link rel="stylesheet" href="pool.css" />
+    <link rel="stylesheet" href="ui/monk-cosmos.css" />
     <link rel="stylesheet" href="ui/monk-motion.css" />
     <script src="ui/monk-motion.js" data-mm="auto" defer></script>
+    <script src="ui/monk-sky.js" defer></script>
     <script defer src="vendor/lucide-0.475.0.min.js"></script>
     <script type="module" src="app.js"></script>
-    <script src="https://universe.monk.party/switcher.js" data-site="invest" defer></script>
   </head>
   <body>
-    <svg class="mk-sprite" aria-hidden="true"><defs>
-      <linearGradient id="mkFlame" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#EA580C"/><stop offset="50%" stop-color="#F97316"/><stop offset="100%" stop-color="#FDE047"/></linearGradient>
-      <symbol id="i-flame" viewBox="0 0 64 64"><circle cx="32" cy="18" r="5" fill="url(#mkFlame)"/><path d="M21 50 26 28 32 36 28 50Z" fill="url(#mkFlame)"/><path d="M43 50 38 28 32 36 36 50Z" fill="url(#mkFlame)"/><path d="M32 27 35 37 32 48 29 37Z" fill="#fff"/></symbol>
+    <svg class="sprite" aria-hidden="true"><defs>
+      <symbol id="i-flame" viewBox="40 40 432 432"><defs><linearGradient id="mk-invest-0" gradientUnits="userSpaceOnUse" x1="400" y1="70" x2="120" y2="450"><stop offset="0" stop-color="#FFC9B5"/><stop offset="0.45" stop-color="#E2553B"/><stop offset="1" stop-color="#A32A15"/></linearGradient></defs><path fill-rule="evenodd" d="M56 256C56 145.5 145.5 56 256 56C366.5 56 456 145.5 456 256C456 366.5 366.5 456 256 456C145.5 456 56 366.5 56 256Z" fill="url(#mk-invest-0)"/><path fill-rule="evenodd" d="M384 140C359.7 140 340 159.7 340 184C340 189.1 340.9 194.2 342.6 199L265.9 290.3L210.9 239.8C202.4 232 189.5 232.1 181.1 239.8L101.1 313.8C96.8 317.8 94.2 323.3 94 329.1C93.8 335 95.9 340.7 99.8 344.9C103.8 349.2 109.3 351.8 115.1 352C121 352.2 126.7 350.1 130.9 346.2L196.1 285.9L253.1 338.2C257.4 342.2 263.1 344.2 269 344C274.8 343.7 280.3 341.2 284.2 336.9C284.4 336.6 284.6 336.4 284.8 336.2L376.3 227.3C378.9 227.8 381.4 228 384 228C408.3 228 428 208.3 428 184C428 159.7 408.3 140 384 140Z" fill="#F5F1EA"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 3v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 3v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-max" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-sort" viewBox="0 0 24 24"><path d="m8 9 4-4 4 4M16 15l-4 4-4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     </defs></svg>
-    <!-- monk 投研顶栏：和 monk.party/invest 同一条 -->
-    <header class="mk-top">
-      <div class="mk-wrap">
-        <a class="mk-brand" href="https://monk.party/invest/" aria-label="Monk 投研"><span class="mk-ic"><svg><use href="#i-flame"/></svg></span><b>MONK</b><span class="mk-tag">INVEST</span></a>
-        <span class="mk-spacer"></span>
-        <a class="mk-link" href="https://monk.party/invest/">挖掘机</a>
-        <a class="mk-link opt" href="https://monk.party/invest/#discSec">今日发现</a>
-        <a class="mk-link opt" href="https://monk.party/news/">Monk News</a>
-        <a class="mk-link on" href="./" aria-current="page">产业链股票池</a>
-        <a class="mk-link opt" href="https://radar.monk.party/">持仓雷达</a>
-        <a class="mk-auth" id="mkAuthBtn" href="https://monk.party/me/#invest">用户中心</a>
-        <button class="mk-theme" type="button" data-theme-toggle aria-label="切换白天 / 黑夜" title="切换白天 / 黑夜"><svg class="t-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="t-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.4 15.4A9 9 0 0 1 8.6 3.6 9 9 0 1 0 20.4 15.4Z"/></svg></button>
+
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="./" aria-label="Monk AI 产业链股票池">
+          <span class="ic"><svg><use href="#i-flame"/></svg></span>
+          <b>MONK</b>
+          <span class="tag">股票池</span>
+        </a>
+        <span class="spacer"></span>
+        <a class="toplink" href="/invest/">股市挖掘机</a>
+        <a class="toplink opt" href="/news/">Monk News</a>
+        <a class="btn" id="mkAuthBtn" href="/me/#invest">用户中心</a>
+        <button class="theme-btn" type="button" data-theme-toggle aria-label="切换白天 / 黑夜" title="切换白天 / 黑夜"><svg class="t-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="t-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.4 15.4A9 9 0 0 1 8.6 3.6 9 9 0 1 0 20.4 15.4Z"/></svg></button>
         <a data-monk-switcher hidden href="https://universe.monk.party/"></a>
       </div>
     </header>
-    <div class="app-shell">
-      <header class="topbar">
-        <div class="brand-block">
-          <div>
-            <div class="mk-eyebrow">AI SUPPLY CHAIN · STOCK POOL</div>
-            <h1>产业链股票池</h1>
-            <p>AI 产业链上的美股和 A 股放进一张关系图：从产业关系发现线索，看中哪只就丢进挖掘机深挖。</p>
+
+    <main>
+      <section class="wrap hero">
+        <h1>AI 产业链股票池，<br /><em>一张关系图看清。</em></h1>
+        <p class="lede">美股与 A 股上下游关系、每日主动发现与政策压力信号。选中哪只，一键带进股市挖掘机深挖。</p>
+
+        <section class="mk-ask" id="mkAsk" aria-label="问股票池" hidden>
+          <form class="digbox" id="mkAskForm" autocomplete="off">
+            <label class="sr" for="mkAskQ">问股票池</label>
+            <input id="mkAskQ" maxlength="200" placeholder="用一句话问这个股票池，比如：光模块里哪些还没怎么涨？" />
+            <div class="digrow">
+              <span class="quota" id="mkPoolSyncHint">关注与讨论会存到你的 Monk 账号</span>
+              <button class="btn primary" type="submit" data-spark>问 Monk</button>
+            </div>
+          </form>
+          <div class="try mk-ask-sugg" id="mkAskSugg" aria-label="试试这些"></div>
+          <div class="mk-ask-out" id="mkAskOut" hidden></div>
+        </section>
+
+        <div class="status-strip" aria-label="股票池摘要与行情状态">
+          <div class="status-counts">
+            <span>当前 <strong class="mono" id="visibleMetric">--</strong></span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>行情 <strong class="mono" id="sectorMetric">--</strong></span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="stat-up">涨 <strong class="mono" id="analyzedMetric">--</strong></span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="stat-down">跌 <strong class="mono" id="relationMetric">--</strong></span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="visible-label">显示 <strong class="mono" id="visibleCount">--</strong> / <span class="mono" id="totalCount">--</span></span>
+          </div>
+          <div class="status-live" id="statusLive">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="connectionStatus">行情未连接</span>
+            <strong class="mono" id="marketAsOf">--:--</strong>
+            <button id="refreshQuotes" class="icon-btn" type="button" title="刷新行情" aria-label="刷新行情">
+              <svg width="14" height="14" aria-hidden="true"><use href="#i-refresh"/></svg>
+            </button>
           </div>
         </div>
-        <nav class="topbar-nav" aria-label="站点导航">
-          <a class="topbar-nav-link" href="#policyView" data-open-view="policyView">
-            <i data-lucide="activity" aria-hidden="true"></i>
-            <span>政策压力站</span>
-          </a>
-          <a class="topbar-nav-link" href="https://monk.party/invest/">
-            <i data-lucide="pickaxe" aria-hidden="true"></i>
-            <span>挖掘机</span>
-          </a>
-        </nav>
-        <div class="topbar-meta">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span id="connectionStatus">行情未连接</span>
-          <strong id="marketAsOf">--:--</strong>
-          <button id="refreshQuotes" class="topbar-refresh" type="button" title="刷新行情" aria-label="刷新行情">
-            <i data-lucide="refresh-cw" aria-hidden="true"></i>
+      </section>
+
+      <div class="workbench wrap">
+        <div class="workspace-head">
+          <nav id="view-tabs" class="view-tabs" role="tablist" data-glide="line" aria-label="信息视图">
+            <button type="button" role="tab" aria-selected="true" class="is-active" data-view="graphView">关联图谱</button>
+            <button type="button" role="tab" aria-selected="false" data-view="listView">股票列表</button>
+            <button type="button" role="tab" aria-selected="false" data-view="matrixView">特征矩阵</button>
+            <button type="button" role="tab" aria-selected="false" data-view="discoveryView">主动发现</button>
+            <button type="button" role="tab" aria-selected="false" data-view="policyView">政策压力</button>
+          </nav>
+          <button type="button" id="healthToggle" class="health-trigger" aria-expanded="false" aria-controls="decisionDrawer">
+            <span>今日健康</span>
+            <svg width="14" height="14" aria-hidden="true"><use href="#i-chev"/></svg>
           </button>
         </div>
-      </header>
 
-      <div class="workbench">
-        <aside class="filter-panel" aria-label="股票池筛选">
-          <div class="search-row">
-            <i data-lucide="search" aria-hidden="true"></i>
-            <input id="searchInput" type="search" placeholder="代码、公司、定位" autocomplete="off" />
-            <button id="resetButton" class="icon-button" type="button" title="重置筛选" aria-label="重置筛选">
-              <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+        <div id="decisionDrawer" class="decision-drawer" hidden>
+          <section id="decisionPanel" class="decision-panel" aria-label="今日决策面板">
+            <div class="decision-loading">今日决策面板加载中</div>
+          </section>
+        </div>
+
+        <div class="filter-bar" id="filterBar" aria-label="股票池筛选">
+          <div class="search-box">
+            <svg width="15" height="15" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="searchInput" type="search" placeholder="代码、公司或定位" autocomplete="off" />
+            <button id="resetButton" class="icon-btn" type="button" title="重置筛选" aria-label="重置筛选">
+              <svg width="14" height="14" aria-hidden="true"><use href="#i-reset"/></svg>
             </button>
           </div>
 
-          <section class="filter-group market-group">
-            <h2>市场</h2>
-            <div id="marketFilter" class="segmented market-segmented" role="group" aria-label="市场">
-              <button type="button" class="is-active" data-value="全部">全部</button>
-              <button type="button" data-value="美股">美股</button>
-              <button type="button" data-value="A股">A股</button>
-            </div>
-          </section>
-
-          <section class="filter-group mk-watch-group">
-            <button type="button" id="watchOnlyBtn" class="mk-watch-filter">★ 我的关注 <span id="watchOnlyCount">0</span></button>
-            <p class="mk-sync-hint" id="mkPoolSyncHint">关注与讨论会存到你的 Monk 账号</p>
-          </section>
-
-          <section class="filter-group">
-            <h2>产业链位置</h2>
-            <div id="layerFilter" class="segmented" role="group" aria-label="产业链位置">
-              <button type="button" class="is-active" data-value="全部">全部</button>
-              <button type="button" data-value="上游">上游</button>
-              <button type="button" data-value="中游">中游</button>
-              <button type="button" data-value="下游">下游</button>
-            </div>
-          </section>
-
-          <details class="filter-group sector-group"><summary>板块筛选</summary>
-            <div class="filter-heading">
-              <h2>板块</h2>
-              <span id="sectorCount">16</span>
-            </div>
-            <div id="sectorFilters" class="sector-filters"></div>
-          </details>
-
-          <details class="filter-group"><summary>研究状态</summary>
-            <div id="statusFilter" class="status-filter"></div>
-          </details>
-
-          <div class="source-block">
-            <span>来源</span>
-            <p>美股研究池、过往个股分析及 A 股产业链映射池</p>
-          </div>
-        </aside>
-
-        <main class="main-panel">
-          <section class="mk-ask" id="mkAsk" aria-label="问股票池" hidden>
-            <form id="mkAskForm" autocomplete="off">
-              <span class="mk-ask-tag">ASK THE POOL</span>
-              <label class="mk-sprite" for="mkAskQ">问股票池</label>
-              <input id="mkAskQ" maxlength="200" placeholder="用一句话问这个股票池，比如：光模块里哪些还没怎么涨？" />
-              <button type="submit">问 Monk</button>
-            </form>
-            <div class="mk-ask-sugg" id="mkAskSugg"></div>
-            <div class="mk-ask-out" id="mkAskOut" hidden></div>
-          </section>
-          <section class="summary-strip" aria-label="股票池摘要">
-            <div class="summary-item">
-              <span>当前标的</span>
-              <strong id="visibleMetric">--</strong>
-            </div>
-            <div class="summary-item">
-              <span>行情覆盖</span>
-              <strong id="sectorMetric">--</strong>
-            </div>
-            <div class="summary-item">
-              <span>上涨标的</span>
-              <strong id="analyzedMetric">--</strong>
-            </div>
-            <div class="summary-item accent">
-              <span>下跌标的</span>
-              <strong id="relationMetric">--</strong>
-            </div>
-          </section>
-
-          <details class="decision-disclosure"><summary>今日发现与数据健康 <span>展开查看</span></summary><section id="decisionPanel" class="decision-panel" aria-label="今日决策面板">
-            <div class="decision-loading">今日决策面板加载中</div>
-          </section>
-
-          </details>
-          <div class="view-bar">
-            <nav class="view-tabs" aria-label="信息视图">
-              <button type="button" class="is-active" data-view="graphView" aria-label="关联图谱">
-                <i data-lucide="network" aria-hidden="true"></i><span>关联图谱</span>
-              </button>
-              <button type="button" data-view="matrixView" aria-label="特征矩阵">
-                <i data-lucide="table-2" aria-hidden="true"></i><span>特征矩阵</span>
-              </button>
-              <button type="button" data-view="listView" aria-label="股票列表">
-                <i data-lucide="columns-3" aria-hidden="true"></i><span>股票列表</span>
-              </button>
-              <button type="button" data-view="discoveryView" aria-label="主动发现">
-                <i data-lucide="radar" aria-hidden="true"></i><span>主动发现</span>
-              </button>
-              <button type="button" data-view="policyView" aria-label="政策压力">
-                <i data-lucide="activity" aria-hidden="true"></i><span>政策压力</span>
-              </button>
-            </nav>
-            <div class="visible-label">显示 <strong id="visibleCount">--</strong> / <span id="totalCount">--</span></div>
+          <div id="marketFilter" class="seg" role="group" aria-label="市场">
+            <button type="button" class="is-active" data-value="全部">全部</button>
+            <button type="button" data-value="美股">美股</button>
+            <button type="button" data-value="A股">A股</button>
           </div>
 
-          <section id="graphView" class="content-view is-active" aria-label="关联图谱">
-            <div class="graph-layout">
-              <div class="graph-pane">
-                <div class="graph-toolbar">
-                  <div id="relationFilter" class="relation-filter" role="group" aria-label="关系类型">
-                    <button type="button" class="is-active" data-value="全部">全部关系</button>
-                    <button type="button" data-value="产业链">产业链</button>
-                    <button type="button" data-value="资本开支">资本开支</button>
-                    <button type="button" data-value="电力映射">电力映射</button>
-                    <button type="button" data-value="主题关联">主题关联</button>
-                    <button type="button" data-value="A股映射">A股映射</button>
-                  </div>
-                  <div id="graphFocusFilter" class="graph-focus-filter" role="group" aria-label="主题速筛">
-                    <button type="button" class="is-active" data-value="全部">全部主题</button>
-                    <button type="button" data-value="HBM/存储">HBM/存储</button>
-                    <button type="button" data-value="CPO/光互联">CPO/光互联</button>
-                    <button type="button" data-value="电力/液冷">电力/液冷</button>
-                    <button type="button" data-value="先进封装">先进封装</button>
-                    <button type="button" data-value="机器人">机器人</button>
-                  </div>
-                  <div id="graphModeFilter" class="graph-mode-filter" role="group" aria-label="图谱降噪">
-                    <button type="button" class="is-active" data-value="全部">全部图</button>
-                    <button type="button" data-value="一度关系">一度关系</button>
-                    <button type="button" data-value="隐藏弱关系">隐藏弱关系</button>
-                  </div>
+          <div id="layerFilter" class="seg" role="group" aria-label="产业链位置">
+            <button type="button" class="is-active" data-value="全部">全部</button>
+            <button type="button" data-value="上游">上游</button>
+            <button type="button" data-value="中游">中游</button>
+            <button type="button" data-value="下游">下游</button>
+          </div>
+
+          <button type="button" id="watchOnlyBtn" class="filter-pill">
+            <span>★ 关注</span>
+            <span class="mono" id="watchOnlyCount">0</span>
+          </button>
+
+          <details class="filter-drop" id="sectorDrop">
+            <summary>
+              <span>板块</span>
+              <em class="drop-badge" id="sectorBadge" hidden></em>
+              <span class="sr" id="sectorCount">16</span>
+              <svg width="13" height="13" aria-hidden="true"><use href="#i-chev"/></svg>
+            </summary>
+            <div class="drop-menu">
+              <div id="sectorFilters" class="sector-filters"></div>
+            </div>
+          </details>
+
+          <details class="filter-drop" id="statusDrop">
+            <summary>
+              <span>状态</span>
+              <em class="drop-badge" id="statusBadge" hidden></em>
+              <svg width="13" height="13" aria-hidden="true"><use href="#i-chev"/></svg>
+            </summary>
+            <div class="drop-menu">
+              <div id="statusFilter" class="status-filter"></div>
+            </div>
+          </details>
+        </div>
+
+        <section id="graphView" class="content-view is-active" aria-label="关联图谱">
+          <div class="graph-layout">
+            <div class="graph-pane">
+              <div class="graph-toolbar">
+                <div id="graphFocusFilter" class="graph-focus-filter" role="group" aria-label="主题速筛">
+                  <button type="button" class="is-active" data-value="全部">全部主题</button>
+                  <button type="button" data-value="HBM/存储">HBM/存储</button>
+                  <button type="button" data-value="CPO/光互联">CPO/光互联</button>
+                  <button type="button" data-value="电力/液冷">电力/液冷</button>
+                  <button type="button" data-value="先进封装">先进封装</button>
+                  <button type="button" data-value="机器人">机器人</button>
                 </div>
 
-                <div class="network-stage" id="networkStage" tabindex="0" aria-label="关系图谱画布，支持滚轮缩放、拖拽平移和全屏查看">
-                  <div class="graph-controls" aria-label="图谱缩放控制">
-                    <button id="graphZoomOut" type="button" title="缩小图谱" aria-label="缩小图谱">
-                      <i data-lucide="minus" aria-hidden="true"></i>
-                    </button>
-                    <button id="graphZoomReset" class="graph-zoom-reset" type="button" title="重置图谱视图" aria-label="重置图谱视图">
-                      <span id="graphZoomValue">100%</span>
-                    </button>
-                    <button id="graphZoomIn" type="button" title="放大图谱" aria-label="放大图谱">
-                      <i data-lucide="plus" aria-hidden="true"></i>
-                    </button>
-                    <button id="graphFullscreen" type="button" title="全屏查看图谱" aria-label="全屏查看图谱">
-                      <i data-lucide="maximize-2" aria-hidden="true"></i>
-                    </button>
+                <details class="filter-drop graph-drop" id="graphRelDrop">
+                  <summary>
+                    <span>关系筛选</span>
+                    <em class="drop-badge" id="graphRelBadge" hidden></em>
+                    <svg width="13" height="13" aria-hidden="true"><use href="#i-chev"/></svg>
+                  </summary>
+                  <div class="drop-menu drop-menu-right">
+                    <div class="drop-section">
+                      <span class="drop-label">图谱范围</span>
+                      <div id="graphModeFilter" class="drop-pills" role="group" aria-label="图谱降噪">
+                        <button type="button" data-value="全部">全部图</button>
+                        <button type="button" class="is-active" data-value="一度关系">一度关系</button>
+                        <button type="button" data-value="隐藏弱关系">隐藏弱关系</button>
+                      </div>
+                    </div>
+                    <div class="drop-section">
+                      <span class="drop-label">关系类型</span>
+                      <div id="relationFilter" class="drop-pills" role="group" aria-label="关系类型">
+                        <button type="button" class="is-active" data-value="全部">全部关系</button>
+                        <button type="button" data-value="产业链">产业链</button>
+                        <button type="button" data-value="资本开支">资本开支</button>
+                        <button type="button" data-value="电力映射">电力映射</button>
+                        <button type="button" data-value="主题关联">主题关联</button>
+                        <button type="button" data-value="A股映射">A股映射</button>
+                      </div>
+                    </div>
                   </div>
-                  <div class="graph-hint" aria-hidden="true">滚轮缩放 · 拖动画布 · 双击复位</div>
-                  <svg id="networkGraph" viewBox="0 0 1120 650" role="img" aria-label="美股与A股产业链关联图"></svg>
-                  <div id="graphTooltip" class="graph-tooltip" hidden></div>
-                </div>
-
-                <div class="relationship-legend" aria-label="关系图例">
-                  <span><i class="line-sample chain"></i>产业链依赖</span>
-                  <span><i class="line-sample capex"></i>资本开支传导</span>
-                  <span><i class="line-sample power"></i>AI电力映射</span>
-                  <span><i class="line-sample theme"></i>同主题观察</span>
-                  <span><i class="line-sample mapping"></i>美股到A股映射</span>
-                </div>
+                </details>
               </div>
 
-              <aside id="detailPanel" class="detail-panel" aria-live="polite"></aside>
+              <div class="network-stage" id="networkStage" data-mm-skip tabindex="0" aria-label="关系图谱画布，支持滚轮缩放、拖拽平移和全屏查看">
+                <div class="graph-controls" aria-label="图谱缩放控制">
+                  <button id="graphZoomOut" type="button" title="缩小图谱" aria-label="缩小图谱">
+                    <svg width="14" height="14" aria-hidden="true"><use href="#i-minus"/></svg>
+                  </button>
+                  <button id="graphZoomReset" class="graph-zoom-reset" type="button" title="重置图谱视图" aria-label="重置图谱视图">
+                    <span class="mono" id="graphZoomValue">100%</span>
+                  </button>
+                  <button id="graphZoomIn" type="button" title="放大图谱" aria-label="放大图谱">
+                    <svg width="14" height="14" aria-hidden="true"><use href="#i-plus"/></svg>
+                  </button>
+                  <button id="graphFullscreen" type="button" title="全屏查看图谱" aria-label="全屏查看图谱">
+                    <svg width="14" height="14" aria-hidden="true"><use href="#i-max"/></svg>
+                  </button>
+                </div>
+                <div class="graph-hint" aria-hidden="true">滚轮缩放 · 拖动画布 · 双击复位</div>
+                <svg id="networkGraph" viewBox="0 0 1120 650" role="img" aria-label="美股与A股产业链关联图"></svg>
+                <div id="graphTooltip" class="graph-tooltip" hidden></div>
+              </div>
+
+              <div class="relationship-legend" aria-label="关系图例">
+                <span><i class="line-sample chain"></i>产业链</span>
+                <span><i class="line-sample capex"></i>资本开支</span>
+                <span><i class="line-sample power"></i>电力映射</span>
+                <span><i class="line-sample theme"></i>同主题</span>
+                <span><i class="line-sample mapping"></i>美股→A股</span>
+              </div>
             </div>
-            <div class="research-loop"><span>① 发现线索</span><span>→</span><span>② 丢进挖掘机深挖</span><span>→</span><span>③ 看报告，回池跟踪</span></div>
-          </section>
 
-          <section id="matrixView" class="content-view" aria-label="特征矩阵">
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th><button type="button" data-sort="ticker">代码 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th><button type="button" data-sort="company">公司 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th><button type="button" data-sort="market">市场 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th><button type="button" data-sort="chain_layer">位置 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th><button type="button" data-sort="sector">板块 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th><button type="button" data-sort="livePrice">价格 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th><button type="button" data-sort="liveChange">日涨跌 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th>核心定位</th>
-                    <th>关键观察</th>
-                    <th><button type="button" data-sort="status">状态 <i data-lucide="arrow-up-down"></i></button></th>
-                    <th>关联</th>
-                  </tr>
-                </thead>
-                <tbody id="matrixBody"></tbody>
-              </table>
-            </div>
-          </section>
+            <aside id="detailPanel" class="detail-panel" aria-live="polite"></aside>
+          </div>
+        </section>
 
-          <section id="listView" class="content-view" aria-label="股票列表">
-            <div id="chainColumns" class="chain-columns"></div>
-          </section>
+        <section id="listView" class="content-view" aria-label="股票列表">
+          <div id="chainColumns" class="chain-columns"></div>
+        </section>
 
-          <section id="discoveryView" class="content-view" aria-label="主动发现">
-            <div id="discoveryPanel" class="discovery-panel">
-              <div class="empty-state">主动发现数据加载中</div>
-            </div>
-          </section>
+        <section id="matrixView" class="content-view" aria-label="特征矩阵">
+          <div class="table-wrap">
+            <table class="tbl">
+              <thead>
+                <tr>
+                  <th><button type="button" data-sort="ticker">代码 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th><button type="button" data-sort="company">公司 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th><button type="button" data-sort="market">市场 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th><button type="button" data-sort="chain_layer">位置 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th><button type="button" data-sort="sector">板块 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th><button type="button" data-sort="livePrice">价格 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th><button type="button" data-sort="liveChange">日涨跌 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th>核心定位</th>
+                  <th>关键观察</th>
+                  <th><button type="button" data-sort="status">状态 <svg width="12" height="12" aria-hidden="true"><use href="#i-sort"/></svg></button></th>
+                  <th>关联</th>
+                </tr>
+              </thead>
+              <tbody id="matrixBody"></tbody>
+            </table>
+          </div>
+        </section>
 
-          <section id="policyView" class="content-view" aria-label="政策压力">
-            <div id="policyPanel" class="policy-panel">
-              <div class="empty-state">政策压力数据加载中</div>
-            </div>
-          </section>
+        <section id="discoveryView" class="content-view" aria-label="主动发现">
+          <div id="discoveryPanel" class="discovery-panel">
+            <div class="empty-state">主动发现数据加载中</div>
+          </div>
+        </section>
 
-          <footer class="page-footer">
-            <p>关系线、A 股映射、主动发现与政策压力信号来自研究框架，不等同于已确认客户、供应商或持仓建议。</p>
-            <span>WATCHLIST / RESEARCH MAP</span>
-          </footer>
-        </main>
+        <section id="policyView" class="content-view" aria-label="政策压力">
+          <div id="policyPanel" class="policy-panel">
+            <div class="empty-state">政策压力数据加载中</div>
+          </div>
+        </section>
       </div>
-    </div>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <nav>
+          <a href="/invest/">股市挖掘机</a>
+          <a href="/news/">Monk News</a>
+          <a href="/invest/pool/">AI 产业链股票池</a>
+          <a href="/">Monk API</a>
+          <a href="https://universe.monk.party/">monk 宇宙</a>
+          <a href="https://cf.monk.party/">服务状态</a>
+        </nav>
+        <p class="fine">关系线、A 股映射、主动发现与政策压力信号来自研究框架，不等同于已确认客户、供应商或持仓建议。研究工具，不构成投资建议，不荐股，盈亏自负。</p>
+      </div>
+    </footer>
   </body>
 </html>

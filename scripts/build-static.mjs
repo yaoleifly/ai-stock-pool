@@ -8,11 +8,7 @@ const files = [
   "index.html",
   "gate.html",
   "app.js",
-  "styles.css",
-  "monk-skin.css",
-  "monk-dark.css",
-  "monk-dark-fix.css",
-  "monk-pixel.css",
+  "pool.css",
   "og.png",
   "robots.txt",
   "sitemap.xml",
@@ -39,22 +35,46 @@ for (const file of files) {
 await cp(resolve(root, "reports"), resolve(output, "reports"), { recursive: true });
 // 第三方库放在自己站上（不在运行时依赖 unpkg 等公共 CDN）；文件名带版本号，升级时换文件名
 await cp(resolve(root, "vendor"), resolve(output, "vendor"), { recursive: true });
-// Monk 动效层（来自 monk-universe/ui，规范见那边 README 第 7 节）
+// Monk v3 主题 / 星球 / 动效层（同步自 monk-server/web/assets/ui）
 await cp(resolve(root, "ui"), resolve(output, "ui"), { recursive: true });
 
-// app.js / styles.css 加内容指纹：文件一改网址就变，所以可以让浏览器长期缓存
+// app.js / pool.css / ui/* 加内容指纹：文件一改网址就变，所以可以让浏览器长期缓存
 const sha = (buf, enc = "hex") => createHash("sha256").update(buf).digest(enc);
-let html = await readFile(resolve(output, "index.html"), "utf8");
-for (const asset of ["app.js", "styles.css", "monk-skin.css", "monk-dark.css", "monk-dark-fix.css", "monk-pixel.css", "ui/monk-motion.css", "ui/monk-motion.js"]) {
-  const version = sha(await readFile(resolve(output, asset))).slice(0, 10);
-  html = html.replace(new RegExp(`(["'])${asset.replace(/[.-]/g, "\\$&")}(\\?v=[^"']*)?\\1`, "g"), (_, q) => `${q}${asset}?v=${version}${q}`);
+const fingerprintAssets = [
+  "app.js",
+  "pool.css",
+  "ui/theme.css",
+  "ui/monk-cosmos.css",
+  "ui/monk-motion.css",
+  "ui/monk-motion.js",
+  "ui/monk-sky.js",
+];
+const assetVersions = new Map();
+for (const asset of fingerprintAssets) {
+  assetVersions.set(asset, sha(await readFile(resolve(output, asset))).slice(0, 10));
 }
+const applyFingerprints = (source) => {
+  let result = source;
+  for (const [asset, version] of assetVersions.entries()) {
+    result = result.replace(
+      new RegExp(`(["'])${asset.replace(/[.-]/g, "\\$&")}(\\?v=[^"']*)?\\1`, "g"),
+      (_, q) => `${q}${asset}?v=${version}${q}`,
+    );
+  }
+  return result;
+};
+
+const html = applyFingerprints(await readFile(resolve(output, "index.html"), "utf8"));
 await writeFile(resolve(output, "index.html"), html);
 
-// 登录页：填上股票池里现在有多少只
+// 登录页：填上股票池里现在有多少只，并指纹化本地 ui/* 资源
 const { buildHealthPayload, parseCsvRows } = await import("../cloudflare/worker.js");
 const { markets } = buildHealthPayload(parseCsvRows(await readFile(resolve(root, "stock-pool.csv"), "utf8")));
-const gate = (await readFile(resolve(output, "gate.html"), "utf8")).replace("{{US}} 只", `${markets["美股"] || 0} 只`).replace("{{A}} 只", `${markets["A股"] || 0} 只`);
+const gate = applyFingerprints(
+  (await readFile(resolve(output, "gate.html"), "utf8"))
+    .replace("{{US}} 只", `${markets["美股"] || 0} 只`)
+    .replace("{{A}} 只", `${markets["A股"] || 0} 只`),
+);
 await writeFile(resolve(output, "gate.html"), gate);
 
 // 安全响应头（静态文件；/api/* 由 Worker 自己加）
@@ -89,15 +109,7 @@ const headers = `# 由 scripts/build-static.mjs 生成
   Cache-Control: ${LONG}
 /app.js
   Cache-Control: ${LONG}
-/styles.css
-  Cache-Control: ${LONG}
-/monk-skin.css
-  Cache-Control: ${LONG}
-/monk-dark.css
-  Cache-Control: ${LONG}
-/monk-dark-fix.css
-  Cache-Control: ${LONG}
-/monk-pixel.css
+/pool.css
   Cache-Control: ${LONG}
 /ui/*
   Cache-Control: ${LONG}

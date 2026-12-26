@@ -1,0 +1,76 @@
+/* Monk 宇宙 v3（2026-12-22）：所有页面最后加载的一层。规范见 ui/README.md。
+   管四件事：大标题字体、每颗星球的颜色、首屏背后的星空层、统一的主按钮。颜色变量的值在 monk-ui.css / theme.css 里。
+   由 tools/motion.mjs（monk-server：scripts/motion-links.mjs）和动效层一起接到每个页面。 */
+@font-face { font-family: "Monk Latin X"; font-weight: 900; font-display: swap; size-adjust: 92%; src: url("../vendor/fonts/monk-latin-900.woff2") format("woff2"); unicode-range: U+0020-007E, U+00A5, U+00B7; }
+@font-face { font-family: "Monk Head X"; font-weight: 900; font-display: swap; src: url("../vendor/fonts/monk-head-zh.woff2") format("woff2"); }
+
+/* ---------- 每颗星球一种颜色：黑夜用亮的，白天用能当文字的深色 ---------- */
+:root { --planet: #EA580C; --planet-ink: #B93E06; }
+html.dark { --planet: #F97316; --planet-ink: #FB8A3C; }
+[data-planet="gpt"] { --planet: #10A37F; --planet-ink: #08704F; }        .dark[data-planet="gpt"] { --planet: #34D399; --planet-ink: #4ADEAB; }
+[data-planet="gemini"] { --planet: #7C6CF2; --planet-ink: #5B45D6; }     .dark[data-planet="gemini"] { --planet: #A78BFA; --planet-ink: #B4A0FF; }
+[data-planet="coffee"] { --planet: #C27532; --planet-ink: #8F4A12; }     .dark[data-planet="coffee"] { --planet: #E0A25C; --planet-ink: #EDB878; }
+[data-planet="skill"] { --planet: #D98A06; --planet-ink: #8F5A00; }      .dark[data-planet="skill"] { --planet: #FBBF24; --planet-ink: #FBC23C; }
+[data-planet="news"], [data-planet="mail"] { --planet: #0E9BB5; --planet-ink: #0B6B80; } .dark:is([data-planet="news"], [data-planet="mail"]) { --planet: #67E8F9; --planet-ink: #67E0F2; }
+[data-planet="edu"], [data-planet="img"] { --planet: #14A394; --planet-ink: #0B6E64; }   .dark:is([data-planet="edu"], [data-planet="img"]) { --planet: #2DD4BF; --planet-ink: #4FDCCB; }
+[data-planet="rip"] { --planet: #78716C; --planet-ink: #57504A; }        .dark[data-planet="rip"] { --planet: #C9C3BC; --planet-ink: #D6D0C8; }
+[data-planet="invest"] { --planet: #E2553B; --planet-ink: #B4301A; }     .dark[data-planet="invest"] { --planet: #FB7C6A; --planet-ink: #FF8F7D; }
+[data-planet="muse"] { --planet: #A855F7; --planet-ink: #8327CE; }       .dark[data-planet="muse"] { --planet: #C084FC; --planet-ink: #CB98FF; }
+[data-planet="store"] { --planet: #EA4335; --planet-ink: #BF2A1E; }      .dark[data-planet="store"] { --planet: #F87171; --planet-ink: #FF8A84; }
+[data-planet="whisper"], [data-planet="vps"] { --planet: #6366F1; --planet-ink: #4547C9; } .dark:is([data-planet="whisper"], [data-planet="vps"]) { --planet: #A5B4FC; --planet-ink: #ACB9FF; }
+[data-planet="esim"], [data-planet="broker"] { --planet: #0EA5E9; --planet-ink: #0A6A9C; } .dark:is([data-planet="esim"], [data-planet="broker"]) { --planet: #38BDF8; --planet-ink: #5CC8FA; }
+[data-planet="card"] { --planet: #D4A017; --planet-ink: #805C00; }       .dark[data-planet="card"] { --planet: #FBBF24; --planet-ink: #F3C64B; }
+
+/* ---------- 大标题：和首页、星图同一套字。只给有星球的首屏；繁体和日文没有对应字形，用系统字体 ---------- */
+[data-planet] h1 { font-family: "Monk Latin X", "Monk Head X", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-weight: 900; letter-spacing: -.012em; line-height: 1.14; text-wrap: balance; word-break: keep-all; overflow-wrap: anywhere; }
+[data-planet]:lang(zh-TW) h1 { font-family: "Monk Latin X", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+[data-planet]:lang(ja) h1 { font-family: "Monk Latin X", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }
+/* 关键半句：一种实色，星球的颜色。不用渐变，也不流光 */
+[data-planet] :is(h1, h2) :is(em, .mk-grad, .accent-text, .g, .ag, .sc-em, [class$="-grad"]), html .mk-grad, html .accent-text { background: none; -webkit-text-fill-color: currentColor; color: var(--planet-ink); font-style: normal; animation: none; }
+
+/* ---------- 主按钮：永远是火焰橙，全站一个样；星球的颜色不上按钮 ---------- */
+html.dark :is(.mk-btn--primary, .btn.primary, .btn-primary, .primary.wb-go) { background: #F97316; color: #1A0B02; box-shadow: none; }
+html.dark :is(.mk-btn--primary, .btn.primary, .btn-primary, .primary.wb-go):hover { background: #FF8A35; color: #1A0B02; filter: none; }
+html:not(.dark) :is(.mk-btn--primary, .btn.primary, .btn-primary, .primary.wb-go) { background: #C2410C; color: #FFF; box-shadow: none; }
+html:not(.dark) :is(.mk-btn--primary, .btn.primary, .btn-primary, .primary.wb-go):hover { background: #A93508; color: #FFF; filter: none; }
+:is(.mk-btn--primary, .btn.primary, .btn-primary) svg { color: currentColor; }
+:is(.mk-btn--primary, .btn.primary, .btn-primary)::before, .mk-btn--primary::after { display: none; } /* 扫光去掉：悬停只变深浅 */
+
+/* ---------- 星空层（monk-sky.js 生成） ---------- */
+html.mk-sky-on { background: var(--mk-sky-bg, #F5F1EA); }
+html.dark.mk-sky-on { background: var(--mk-sky-bg, #07080B); }
+html.mk-sky-on body { background: transparent; }
+html.mk-sky-on :is(.mk-glow, .glow) { display: none; }
+.mk-sky { position: absolute; inset: 0 0 auto; height: min(100vh, 940px); z-index: -1; overflow: hidden; pointer-events: none; -webkit-mask: linear-gradient(#000 58%, transparent); mask: linear-gradient(#000 58%, transparent);
+  --r: clamp(150px, 15.5vw, 250px); --x: 88%; --y: 250px; }
+.mk-sky-dust { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mk-sky-body { position: absolute; left: var(--x); top: var(--y); width: calc(var(--r) * 2 * var(--ext, 1.36)); height: calc(var(--r) * 2 * var(--ext, 1.36)); margin: calc(var(--r) * -1 * var(--ext, 1.36)) 0 0 calc(var(--r) * -1 * var(--ext, 1.36)); translate: 0 var(--sy, 0px); opacity: 0; }
+.mk-sky-body.is-hole { --w: clamp(560px, 64vw, 1080px); width: var(--w); height: calc(var(--w) * .58); margin: calc(var(--w) * -.29) 0 0 calc(var(--w) * -.5); left: 72%; }
+/* 到场：从远处靠近一点，半秒多落稳，只播一次。不遮挡、不变黑、不拦操作 */
+.mk-sky.is-in .mk-sky-body { opacity: 1; transition: opacity .7s cubic-bezier(.16, 1, .3, 1); }
+.mm .mk-sky.is-in .mk-sky-body { animation: mkSkyIn 1.1s cubic-bezier(.16, 1, .3, 1); }
+@keyframes mkSkyIn { from { opacity: 0; scale: .86; } }
+[data-planet-at="top"] .mk-sky { --r: clamp(210px, 25vw, 380px); --x: 50%; --y: calc(var(--r) * -.68); }
+[data-planet-at="side"] .mk-sky { --r: clamp(130px, 13vw, 210px); --x: 97%; --y: 210px; }
+[data-planet-at="side"] .mk-sky-body.is-hole { --w: clamp(480px, 50vw, 820px); left: 90%; }
+/* 星球从头顶探出来时，压在它上面的小标签要有实底，不然看不清 */
+html.mk-sky-on[data-planet-at="top"] :is(.mk-pill, .mk-pill--accent, .pill) { background: var(--mk-surface, #101218); }
+/* 窄屏：文字占满整行，星球收到右上角，只从导航条后面露出一角，不压标题 */
+@media (max-width: 1080px) {
+  .mk-sky { --r: 130px; --x: 95%; --y: 88px; }
+  [data-planet-at="side"] .mk-sky { --r: 120px; --x: 97%; --y: 80px; }
+  .mk-sky-body.is-hole { --w: 560px; --y: 110px; left: 86%; }
+  [data-planet-at="side"] .mk-sky-body.is-hole { --w: 420px; --y: 64px; left: 95%; }
+}
+@media (max-width: 760px) {
+  .mk-sky, [data-planet-at="side"] .mk-sky { --r: 86px; --x: 93%; --y: 46px; height: 620px; }
+  .mk-sky-body.is-hole, [data-planet-at="side"] .mk-sky-body.is-hole { --w: 400px; --y: 74px; left: 82%; }
+  [data-planet-at="top"] .mk-sky { --r: 190px; --x: 50%; --y: -110px; }
+}
+@media print { .mk-sky { display: none; } }
+
+/* ---------- 同站换页：旧页面直接淡进新页面，中间不经过空白或黑屏 ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  html:not(.mm-theming)::view-transition-group(root) { animation-duration: .22s; }
+}

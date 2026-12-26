@@ -36,7 +36,7 @@ export async function whoIs(request, now = Date.now()) {
 // 不登录也能拿到的：登录页要用的样式、字体、图标，给搜索引擎的几个文件，和只有数量的 /api/health。
 // 没列在这里的一律要登录，新加的数据文件默认就是关着的。
 const OPEN_FILES = new Set([
-  "/styles.css", "/monk-skin.css", "/monk-dark.css", "/monk-dark-fix.css", "/monk-pixel.css",
+  "/pool.css",
   "/brand.svg", "/og.png", "/robots.txt", "/sitemap.xml", "/llms.txt", "/api/health",
 ]);
 export function isOpen(pathname) {

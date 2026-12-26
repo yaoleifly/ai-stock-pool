@@ -52,9 +52,9 @@ async function toggleWatchStock(stock) {
 function linkedResearchMarkup(ticker) {
   const links = readLinks(linkStorage).filter(entry => entry.ticker === ticker);
   const centerHint = monkAccount.user
-    ? '<p>已登录 Monk，分析报告、追问与关注均自动云端同步 · <a href="/me/#invest" style="color:var(--mk-flame)">在用户中心查看全部 ↗</a></p>'
+    ? '<p>已登录 Monk，分析报告、追问与关注均自动云端同步 · <a class="link" href="/me/#invest">在用户中心查看全部 ↗</a></p>'
     : '';
-  return `<section class="linked-research"><h3>关联研究</h3>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || centerHint}${links.length ? '<small>以前存的报告入口，报告保存在生成时的浏览器。</small>' : ''}<p id="reportLinkStatus" role="status"></p></section>`;
+  return `<section class="linked-research"><div class="detail-subhead">关联研究</div>${pendingResearchLink?.ticker === ticker ? `<p>收到工作台报告入口。保存后可从此股票返回查看。</p><button id="saveReportLink" type="button">保存报告关联</button>` : ''}${links.map(entry => `<a href="${reportUrl(entry)}" target="_blank" rel="noopener">研究报告 · ${new Date(entry.reportId).toLocaleDateString('zh-CN')} ↗</a>`).join('') || centerHint}${links.length ? '<small>以前存的报告入口，报告保存在生成时的浏览器。</small>' : ''}<p id="reportLinkStatus" role="status"></p></section>`;
 }
 const stockRows = [
   ["NVDA", "NVIDIA", "半导体与设备", "上游", "AI加速卡龙头", "Rubin出货节奏与客户集中度", "PPT S6", "待评级"],
@@ -872,10 +872,12 @@ function renderSectorFilters() {
   container.querySelectorAll("button").forEach((button) => {
     button.addEventListener("click", () => {
       state.sector = button.dataset.value;
+      button.closest("details")?.removeAttribute("open");
       renderAll();
     });
   });
-  document.getElementById("sectorCount").textContent = availableSectors.length;
+  const countEl = document.getElementById("sectorCount");
+  if (countEl) countEl.textContent = availableSectors.length;
 }
 
 function renderStatusFilters() {
@@ -896,9 +898,29 @@ function renderStatusFilters() {
   container.querySelectorAll("button").forEach((button) => {
     button.addEventListener("click", () => {
       state.status = button.dataset.value;
+      button.closest("details")?.removeAttribute("open");
       renderAll();
     });
   });
+}
+
+function updateFilterDropdownUi() {
+  const syncDrop = (dropId, badgeId, activeText) => {
+    const drop = document.getElementById(dropId);
+    const badge = document.getElementById(badgeId);
+    const active = Boolean(activeText);
+    if (drop) drop.classList.toggle("has-active", active);
+    if (badge) {
+      badge.textContent = activeText || "";
+      badge.hidden = !active;
+    }
+  };
+  syncDrop("sectorDrop", "sectorBadge", state.sector !== "全部" ? state.sector : "");
+  syncDrop("statusDrop", "statusBadge", state.status !== "全部" ? state.status : "");
+  const relParts = [];
+  if (state.graphMode !== "一度关系") relParts.push(state.graphMode);
+  if (state.relation !== "全部") relParts.push(state.relation);
+  syncDrop("graphRelDrop", "graphRelBadge", relParts.join(" · "));
 }
 
 function buildPositions(visibleStocks) {
@@ -1003,7 +1025,7 @@ function renderGraph(visibleStocks) {
       y: 12,
       width: band.right - band.left,
       height: 626,
-      rx: 4,
+      rx: 12,
       class: `layer-band ${index === 1 ? "middle" : ""}`,
       "data-background": "true"
     });
@@ -1065,7 +1087,7 @@ function renderGraph(visibleStocks) {
       y: position.y - (state.graphMode === "一度关系" ? 22 : 17),
       width: state.graphMode === "一度关系" ? 96 : 68,
       height: state.graphMode === "一度关系" ? 44 : 34,
-      rx: 4,
+      rx: 8,
       fill: sectorColors[stock.category] || "#687d86"
     }));
     const label = createSvg("text", { x: position.x, y: position.y - 4, class: "node-ticker" });
@@ -1078,9 +1100,9 @@ function renderGraph(visibleStocks) {
     const statusClass = researchStatusClass(stock.status);
     if (statusClass !== "pending") {
       group.appendChild(createSvg("circle", {
-        cx: position.x + 29,
-        cy: position.y - 13,
-        r: 3.7,
+        cx: position.x + (state.graphMode === "一度关系" ? 41 : 28),
+        cy: position.y - (state.graphMode === "一度关系" ? 15 : 11),
+        r: 3.2,
         class: statusClass === "core" ? "core-ring" : statusClass === "caution" ? "caution-ring" : "analyzed-ring"
       }));
     }
@@ -1255,25 +1277,26 @@ function renderDetail(visibleStocks) {
       .map((sector) => ({ sector, count: visibleStocks.filter((stock) => stock.category === sector).length }))
       .filter((item) => item.count)
       .sort((a, b) => b.count - a.count)
-      .slice(0, 4);
+      .slice(0, 5);
     panel.innerHTML = `
-      <div class="detail-kicker"><span>Universe structure</span><span>${visibleStocks.length} stocks</span></div>
-      <h2 class="detail-title">3 × ${new Set(visibleStocks.map((stock) => stock.category)).size}</h2>
-      <p class="detail-company">产业位置 × 主题板块</p>
-      <p class="detail-role">从物理瓶颈、算力基础设施到下游变现，形成一条完整的AI资本开支观察链。</p>
-      <section class="detail-section">
-        <h3>产业层级</h3>
-        <div class="meta-grid">
-          ${layerCounts.map(([layer, count]) => `<div><span>${layer}</span><strong>${count} 个标的</strong></div>`).join("")}
-          <div><span>重点状态</span><strong>${visibleStocks.filter((stock) => researchStatusClass(stock.status) !== "pending").length} 个标的</strong></div>
-        </div>
-      </section>
-      <section class="detail-section">
-        <h3>主要板块</h3>
+      <div class="detail-head">
+        <div class="detail-kicker"><span>产业结构总览</span><span class="mono">${visibleStocks.length} 标的</span></div>
+        <h2 class="detail-title">3 × ${new Set(visibleStocks.map((stock) => stock.category)).size}</h2>
+        <p class="detail-company">产业位置 × 主题板块</p>
+      </div>
+      <div class="detail-body">
+        <p class="detail-focus">点击图谱中任意标的，即可查看定位、行情、Monk AI 解读、上下游关联并一键带入股市挖掘机。</p>
+      </div>
+      <dl class="detail-facts">
+        ${layerCounts.map(([layer, count]) => `<div><dt>${layer}</dt><dd class="mono">${count} 只</dd></div>`).join("")}
+        <div><dt>重点跟踪</dt><dd class="mono">${visibleStocks.filter((stock) => researchStatusClass(stock.status) !== "pending").length} 只</dd></div>
+      </dl>
+      <div class="detail-body">
+        <div class="detail-subhead">主要板块速筛</div>
         <div class="related-list">
-          ${largestSectors.map((item) => `<button type="button" class="peer-button" data-sector="${escapeHtml(item.sector)}"><strong>${escapeHtml(item.sector)}</strong><span>${item.count}</span></button>`).join("") || "<p>当前没有匹配板块</p>"}
+          ${largestSectors.map((item) => `<button type="button" class="peer-button" data-sector="${escapeHtml(item.sector)}"><strong>${escapeHtml(item.sector)}</strong><span class="mono">${item.count}</span></button>`).join("") || "<p class=\"empty-card\">当前没有匹配板块</p>"}
         </div>
-      </section>`;
+      </div>`;
     panel.querySelectorAll("[data-sector]").forEach((button) => {
       button.addEventListener("click", () => {
         state.sector = button.dataset.sector;
@@ -1297,87 +1320,101 @@ function renderDetail(visibleStocks) {
   const decisionStatus = getDecisionStatus(selected);
   const tradePosition = getTradePosition(selected, quote);
   const actionValue = getCandidateActionValue(selected.ticker);
+  const evidenceTotal = signalMatches.length + paperMatches.length;
+  const openResearchFold = pendingResearchLink?.ticker === selected.ticker;
   const quoteBlock = quote
     ? `<div class="live-quote"><strong>${formatPrice(quote.price, quote.currency)}</strong><span class="${quoteClass(quote.changePercent)}">${formatPercent(quote.changePercent)}</span></div>`
-    : `<div class="live-quote"><strong class="quote-missing">行情加载中</strong><span>—</span></div>`;
+    : `<div class="live-quote"><strong class="quote-missing">行情待同步</strong></div>`;
   panel.innerHTML = `
-    <div class="detail-kicker">
-      <span>${escapeHtml(selected.market)} · ${escapeHtml(selected.sector)}</span>
-      <span class="detail-status ${statusClass}">${escapeHtml(selected.status)}</span>
+    <div class="detail-head">
+      <div class="detail-kicker">
+        <span>${escapeHtml(selected.market)} · ${escapeHtml(selected.sector)} · ${escapeHtml(selected.chain_layer)}</span>
+        <span class="detail-status ${statusClass}">${escapeHtml(selected.status)}</span>
+      </div>
+      <div class="detail-title-row">
+        <h2 class="detail-title">${escapeHtml(selected.ticker)}</h2>
+        ${quoteBlock}
+      </div>
+      <p class="detail-company">${escapeHtml(selected.company)}</p>
     </div>
-    <h2 class="detail-title">${escapeHtml(selected.ticker)}</h2>
-    <p class="detail-company">${escapeHtml(selected.company)}</p>
-    ${quoteBlock}
-    ${onMonk ? `<section class="monk-take" id="monkTake" data-ticker="${escapeHtml(selected.ticker)}" aria-live="polite">${monkTakeInner(selected.ticker)}</section>` : ""}
-    <section class="research-handoff-panel">
-      <h3>带入研究的内容</h3><p>${escapeHtml(selected.company)} · ${escapeHtml(selected.ticker)}</p><p>产业主题：${escapeHtml(selected.category)}</p>
-      <label><input id="includeResearchQuestion" type="checkbox" checked /> 包含待验证问题</label><p class="handoff-question">${escapeHtml(selected.key_focus || '核对增长动力、订单与主要风险')}</p>
+
+    <div class="detail-actions-block">
       <div class="detail-research-row">
-        <a id="openResearchWorkspace" class="research-primary" href="${escapeHtml(makeResearchUrl(selected, isDesignPreview))}" target="_blank" rel="noopener">用挖掘机深挖 ↗</a>
-        <button id="toggleWatchBtn" class="mk-watch-btn ${isWatched(selected.ticker) ? "is-active" : ""}" type="button">${isWatched(selected.ticker) ? "★ 已关注" : "☆ 关注"}</button>
+        <a id="openResearchWorkspace" class="btn primary" href="${escapeHtml(makeResearchUrl(selected, isDesignPreview))}" target="_blank" rel="noopener">用挖掘机深挖 ↗</a>
+        <button id="toggleWatchBtn" class="btn ${isWatched(selected.ticker) ? "is-active" : ""}" type="button">${isWatched(selected.ticker) ? "★ 已关注" : "☆ 关注"}</button>
       </div>
-      <small>先把问题填进股市挖掘机，你确认后才开挖。免费，用 Monk API。</small>
-    </section>
-    ${linkedResearchMarkup(selected.ticker)}
-    <div class="research-card-banner">
-      <div><span>决策状态</span><strong>${escapeHtml(decisionStatus)}</strong></div>
-      <div><span>交易位置</span><strong>${escapeHtml(tradePosition)}</strong></div>
-      <div><span>发现分数</span><strong>${primaryCandidate ? Math.round(primaryCandidate.totalScore) : "—"}</strong></div>
+      <label class="handoff-check"><input id="includeResearchQuestion" type="checkbox" checked /><span>带入待验证问题</span></label>
     </div>
-    <p class="detail-role">${escapeHtml(selected.role)}</p>
-    <section class="detail-section">
-      <h3>关键观察</h3>
-      <p>${escapeHtml(selected.key_focus)}</p>
-    </section>
-    <section class="detail-section">
-      <div class="meta-grid">
-        <div><span>市场</span><strong>${escapeHtml(selected.market)}</strong></div>
-        <div><span>产业位置</span><strong>${escapeHtml(selected.chain_layer)}</strong></div>
-        <div><span>显式关联</span><strong>${connections.length}</strong></div>
-        <div><span>${selected.market === "A股" ? "美股映射" : "来源"}</span><strong>${escapeHtml(selected.source)}</strong></div>
-        <div><span>主题规模</span><strong>${stocks.filter((stock) => stock.category === selected.category).length}</strong></div>
-        <div><span>证据等级</span><strong>${escapeHtml(selected.evidence_level || "—")}</strong></div>
-        <div><span>日内高 / 低</span><strong>${quote ? `${formatPrice(quote.dayHigh, quote.currency)} / ${formatPrice(quote.dayLow, quote.currency)}` : "—"}</strong></div>
-        <div><span>成交量</span><strong>${quote ? formatVolume(quote.volume) : "—"}</strong></div>
-        <div><span>位置备注</span><strong>${escapeHtml(selected.market_state || "—")}</strong></div>
+
+    ${onMonk ? `<section class="monk-take" id="monkTake" data-ticker="${escapeHtml(selected.ticker)}" aria-live="polite">${monkTakeInner(selected.ticker)}</section>` : ""}
+
+    <div class="detail-body">
+      <p class="detail-role">${escapeHtml(selected.role)}</p>
+      <p class="detail-focus">${escapeHtml(selected.key_focus)}</p>
+    </div>
+
+    <dl class="detail-facts">
+      <div><dt>决策状态</dt><dd>${escapeHtml(decisionStatus)}</dd></div>
+      <div><dt>交易位置</dt><dd>${escapeHtml(tradePosition)}</dd></div>
+      <div><dt>发现分数</dt><dd class="mono">${primaryCandidate ? Math.round(primaryCandidate.totalScore) : "—"}</dd></div>
+      <div><dt>显式关联</dt><dd class="mono">${connections.length}</dd></div>
+      <div><dt>日内高 / 低</dt><dd class="mono">${quote ? `${formatPrice(quote.dayHigh, quote.currency)} / ${formatPrice(quote.dayLow, quote.currency)}` : "—"}</dd></div>
+      <div><dt>成交量</dt><dd class="mono">${quote ? formatVolume(quote.volume) : "—"}</dd></div>
+      <div><dt>${selected.market === "A股" ? "美股映射" : "来源"}</dt><dd>${escapeHtml(selected.source || "—")}</dd></div>
+      <div><dt>证据等级</dt><dd>${escapeHtml(selected.evidence_level || "—")}</dd></div>
+    </dl>
+
+    <details class="detail-fold">
+      <summary>关联标的与同板块 <span>${connections.length} 关联 · ${peers.length} 同板块</span></summary>
+      <div class="detail-fold-body">
+        <div>
+          <div class="detail-subhead">显式关联</div>
+          <div class="related-list">
+            ${connections.map((relation) => {
+              const otherTicker = relation.from === selected.ticker ? relation.to : relation.from;
+              return `<button type="button" class="related-item" data-select="${otherTicker}"><strong>${displayTicker(otherTicker)}</strong><span>${escapeHtml(relation.type)} · ${escapeHtml(relation.label)}</span></button>`;
+            }).join("") || "<p class=\"empty-card\">暂无显式关联</p>"}
+          </div>
+        </div>
+        <div>
+          <div class="detail-subhead">同板块标的</div>
+          <div class="peer-grid">
+            ${peers.map((peer) => `<button type="button" class="peer-button" data-select="${peer.ticker}"><strong>${displayTicker(peer.ticker)}</strong><span>${escapeHtml(peer.market)} · ${escapeHtml(peer.role)}</span></button>`).join("") || "<p class=\"empty-card\">暂无同板块标的</p>"}
+          </div>
+        </div>
       </div>
-    </section>
-    ${mappingTier ? `<section class="detail-section mapping-tier-card ${mappingTier.className}">
-      <h3>A股映射等级</h3>
-      <div class="mapping-tier-head"><strong>${escapeHtml(mappingTier.label)}</strong><span>${escapeHtml(selected.source || "—")}</span></div>
-      <p>${escapeHtml(mappingTier.note)}</p>
-    </section>` : ""}
-    <section class="detail-section">
-      <h3>候选处理</h3>
-      <div class="candidate-actions detail-actions" data-ticker="${escapeHtml(selected.ticker)}">
-        <button type="button" data-action="watch" class="${actionValue === "watch" ? "is-active" : ""}">观察</button>
-        <button type="button" data-action="promote" class="${actionValue === "promote" ? "is-active" : ""}">入池候选</button>
-        <button type="button" data-action="ignore" class="${actionValue === "ignore" ? "is-active" : ""}">忽略</button>
-        <button type="button" data-action="research" class="${actionValue === "research" ? "is-active" : ""}">研究卡</button>
+    </details>
+
+    <details class="detail-fold">
+      <summary>证据链（新闻与论文） <span>${evidenceTotal} 条</span></summary>
+      <div class="detail-fold-body">
+        <div class="evidence-grid">
+          <div><h4>新闻 / 官方信号</h4>${renderEvidenceList(signalMatches, "新闻")}</div>
+          <div><h4>arXiv 技术信号</h4>${renderEvidenceList(paperMatches, "论文")}</div>
+        </div>
       </div>
-    </section>
-    <section class="detail-section">
-      <h3>证据链</h3>
-      <div class="evidence-grid">
-        <div><h4>新闻 / 官方信号</h4>${renderEvidenceList(signalMatches, "新闻")}</div>
-        <div><h4>arXiv 技术信号</h4>${renderEvidenceList(paperMatches, "论文")}</div>
+    </details>
+
+    <details class="detail-fold" ${openResearchFold ? "open" : ""}>
+      <summary>候选操作与关联研究 <span>${escapeHtml(candidateActionLabel(actionValue))}</span></summary>
+      <div class="detail-fold-body">
+        <div>
+          <div class="detail-subhead">候选处理</div>
+          <div class="candidate-actions detail-actions" data-ticker="${escapeHtml(selected.ticker)}">
+            <button type="button" data-action="watch" class="${actionValue === "watch" ? "is-active" : ""}">观察</button>
+            <button type="button" data-action="promote" class="${actionValue === "promote" ? "is-active" : ""}">入池候选</button>
+            <button type="button" data-action="ignore" class="${actionValue === "ignore" ? "is-active" : ""}">忽略</button>
+            <button type="button" data-action="research" class="${actionValue === "research" ? "is-active" : ""}">研究卡</button>
+          </div>
+        </div>
+        ${mappingTier ? `<section class="mapping-tier-card ${mappingTier.className}">
+          <div class="detail-subhead">A 股映射等级</div>
+          <div class="mapping-tier-head"><strong>${escapeHtml(mappingTier.label)}</strong><span>${escapeHtml(selected.source || "—")}</span></div>
+          <p>${escapeHtml(mappingTier.note)}</p>
+        </section>` : ""}
+        ${linkedResearchMarkup(selected.ticker)}
       </div>
-    </section>
-    <section class="detail-section">
-      <h3>关联标的</h3>
-      <div class="related-list">
-        ${connections.map((relation) => {
-          const otherTicker = relation.from === selected.ticker ? relation.to : relation.from;
-          return `<button type="button" class="related-item" data-select="${otherTicker}"><strong>${displayTicker(otherTicker)}</strong><span>${escapeHtml(relation.type)} · ${escapeHtml(relation.label)}</span></button>`;
-        }).join("") || "<p>暂无显式关联</p>"}
-      </div>
-    </section>
-    <section class="detail-section">
-      <h3>同板块</h3>
-      <div class="peer-grid">
-        ${peers.map((peer) => `<button type="button" class="peer-button" data-select="${peer.ticker}"><strong>${displayTicker(peer.ticker)}</strong><span>${escapeHtml(peer.market)} · ${escapeHtml(peer.role)}</span></button>`).join("") || "<p>暂无同板块标的</p>"}
-      </div>
-    </section>`;
+    </details>`;
   if (onMonk) ensureMonkStock(selected.ticker);
   panel.querySelector('#includeResearchQuestion')?.addEventListener('change', event => {
     panel.querySelector('#openResearchWorkspace').href = makeResearchUrl(selected, isDesignPreview, event.target.checked);
@@ -1500,7 +1537,7 @@ function renderPoolAskHistory() {
   }
   const seen = new Set();
   const recent = monkAccount.poolAsks.filter((x) => { if (!x.q || seen.has(x.q)) return false; seen.add(x.q); return true; }).slice(0, 4);
-  wrap.innerHTML = `<span>最近问过：</span>${recent.map((x) => `<button type="button" data-ask-q="${escapeHtml(x.q)}">${escapeHtml(x.q.slice(0, 26))}${x.q.length > 26 ? "…" : ""}</button>`).join("")}<a href="/me/#invest/pool" style="color:var(--mk-flame);text-decoration:none;margin-left:auto">用户中心全部记录 ↗</a>`;
+  wrap.innerHTML = `<span>最近问过：</span>${recent.map((x) => `<button type="button" data-ask-q="${escapeHtml(x.q)}">${escapeHtml(x.q.slice(0, 26))}${x.q.length > 26 ? "…" : ""}</button>`).join("")}<a href="/me/#invest/pool">用户中心全部记录 ↗</a>`;
 }
 const ASK_EXAMPLES = ["光模块里哪些还没怎么涨？", "A 股里谁是英伟达链最纯的？", "存储涨价周期最受益的是哪些？", "技术面最强的 5 只"];
 function initMonkAsk() {
@@ -2651,14 +2688,20 @@ function activateView(viewId, syncUrl = true) {
   if (!document.getElementById(viewId)) return;
   state.view = viewId;
   document.querySelectorAll(".content-view").forEach((view) => view.classList.toggle("is-active", view.id === viewId));
-  document.querySelectorAll(".view-tabs button").forEach((button) => button.classList.toggle("is-active", button.dataset.view === viewId));
+  document.querySelectorAll(".view-tabs button").forEach((button) => {
+    const active = button.dataset.view === viewId;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-selected", String(active));
+  });
   document.querySelectorAll("[data-open-view]").forEach((link) => {
     const active = link.dataset.openView === viewId;
     link.classList.toggle("is-active", active);
     if (active) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   });
-  document.querySelector(".workbench")?.classList.toggle("policy-mode", viewId === "policyView");
+  const workbench = document.querySelector(".workbench");
+  workbench?.classList.toggle("policy-mode", viewId === "policyView");
+  workbench?.classList.toggle("filters-hidden", viewId === "policyView" || viewId === "discoveryView");
   if (syncUrl && window.history?.replaceState) {
     const hash = viewId === "graphView" ? "" : `#${viewId}`;
     window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
@@ -2675,6 +2718,7 @@ function renderAll() {
   setActiveButton(document.getElementById("graphModeFilter"), state.graphMode);
   renderSectorFilters();
   renderStatusFilters();
+  updateFilterDropdownUi();
   renderGraph(visibleStocks);
   renderDetail(visibleStocks);
   renderMatrix(visibleStocks);
@@ -2689,8 +2733,10 @@ function updateConnectionUi() {
   const status = document.getElementById("connectionStatus");
   const asOf = document.getElementById("marketAsOf");
   const refresh = document.getElementById("refreshQuotes");
+  const liveWrap = document.getElementById("statusLive");
   refresh.disabled = marketState.loading;
   refresh.classList.toggle("is-loading", marketState.loading);
+  if (liveWrap) liveWrap.classList.toggle("is-offline", Boolean(marketState.error) && !marketState.loading);
   if (marketState.loading) {
     status.textContent = "行情同步中";
     return;
@@ -2708,7 +2754,7 @@ function updateConnectionUi() {
 
 async function loadQuotes(force = false) {
   if (window.location.protocol === "file:") {
-    marketState.error = "请使用实时行情入口";
+    marketState.error = "行情暂离线";
     updateConnectionUi();
     return;
   }
@@ -2719,8 +2765,14 @@ async function loadQuotes(force = false) {
   updateConnectionUi();
   try {
     const response = expired(await fetch(`api/quotes${force ? "?refresh=1" : ""}`, { cache: "no-store" }));
-    const payload = await response.json();
-    if (!response.ok) throw new Error(payload.error || "行情暂时不可用");
+    if (!response.ok) throw new Error("行情暂离线");
+    let payload;
+    try {
+      payload = await response.json();
+    } catch {
+      throw new Error("行情暂离线");
+    }
+    if (!payload || typeof payload !== "object") throw new Error("行情暂离线");
     marketState.quotes = payload.quotes || {};
     marketState.asOf = payload.asOf || null;
     marketState.source = payload.source || null;
@@ -2731,7 +2783,8 @@ async function loadQuotes(force = false) {
     marketState.stale = Boolean(payload.stale);
     renderAll();
   } catch (error) {
-    marketState.error = error instanceof Error ? error.message : "行情暂时不可用";
+    const msg = error instanceof Error ? error.message : "";
+    marketState.error = !msg || /unexpected token|json|failed to fetch|network/i.test(msg) ? "行情暂离线" : msg;
   } finally {
     marketState.loading = false;
     updateConnectionUi();
@@ -2839,6 +2892,33 @@ function initializeEvents() {
       }
       renderMatrix(getFilteredStocks());
     });
+  });
+
+  const healthToggle = document.getElementById("healthToggle");
+  const decisionDrawer = document.getElementById("decisionDrawer");
+  if (healthToggle && decisionDrawer) {
+    healthToggle.addEventListener("click", () => {
+      const open = decisionDrawer.hidden;
+      decisionDrawer.hidden = !open;
+      healthToggle.setAttribute("aria-expanded", String(open));
+    });
+  }
+
+  const allDrops = () => document.querySelectorAll("details.filter-drop");
+  allDrops().forEach((drop) => {
+    drop.addEventListener("toggle", () => {
+      if (!drop.open) return;
+      allDrops().forEach((other) => { if (other !== drop) other.removeAttribute("open"); });
+    });
+  });
+  document.addEventListener("click", (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    if (target?.closest("details.filter-drop")) return;
+    allDrops().forEach((drop) => drop.removeAttribute("open"));
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    allDrops().forEach((drop) => drop.removeAttribute("open"));
   });
 }
 
