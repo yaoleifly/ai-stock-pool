@@ -1,5 +1,6 @@
 import { workbenchOrigin, makeResearchUrl, parseResearchReturn, reportUrl, readLinks, saveLink } from './research-bridge.js';
 import { checkSummary, normalizePoolState, tradePosition } from './trade-position.js';
+import { pendingHtml, pendingView } from './pool-pending.js';
 const linkStorage = { getItem: key => window.localStorage.getItem(key), setItem: (key, value) => window.localStorage.setItem(key, value) };
 const isDesignPreview = location.hostname === 'stocks-design-preview.mastergo.workers.dev';
 const incomingResearch = parseResearchReturn(location.hash);
@@ -301,6 +302,8 @@ const marketState = {
 
 // 每天收盘后重算的日线状态（monk-server 算好，登录后可读）
 const poolDailyState = { data: null, loaded: false };
+const pendingState = { file: null, decisions: null, busy: "", error: "" };
+let csvStocks = []; // stock-pool.csv 里的；stocks 还包括刚点了「入池」、每日任务还没写进 CSV 的
 
 const discoveryState = {
   candidates: [],
@@ -451,6 +454,7 @@ async function loadStockPool() {
     added_date: row.added_date || ""
   })).filter((stock) => stock.ticker && stock.company);
   if (!normalized.length) throw new Error("股票池数据为空");
+  csvStocks = normalized;
   stocks = normalized;
   rebuildDataModel();
 }
@@ -1629,7 +1633,53 @@ function renderMatrix(visibleStocks) {
   });
 }
 
+function currentPending() {
+  return pendingView(pendingState.file, pendingState.decisions, csvStocks.map((stock) => stock.ticker));
+}
+
+function renderPending() {
+  const slot = document.getElementById("pendingSlot");
+  if (!slot) return;
+  slot.innerHTML = pendingHtml(currentPending(), { esc: escapeHtml, href: safeExternalHref, busy: pendingState.busy, error: pendingState.error });
+  slot.querySelectorAll("[data-pending]").forEach((button) => {
+    button.addEventListener("click", () => decidePending(button.dataset.pending, button.dataset.do));
+  });
+}
+
+function applyPendingDecisions(payload) {
+  pendingState.decisions = payload;
+  const added = currentPending().added.map((row) => ({ ...row, evidence_level: "", market_state: "" }));
+  stocks = [...csvStocks, ...added];
+  rebuildDataModel();
+}
+
+async function decidePending(ticker, action) {
+  if (pendingState.busy) return;
+  pendingState.busy = ticker;
+  pendingState.error = "";
+  renderPending();
+  const payload = await monkApi("/invest/pool-pending", { method: "POST", body: { ticker, action } });
+  pendingState.busy = "";
+  if (payload.success) applyPendingDecisions(payload);
+  else pendingState.error = payload.error || "没保存上，稍后再试";
+  renderAll();
+}
+
+async function loadPending() {
+  if (!onMonk) return;
+  const [file, decisions] = await Promise.all([
+    fetch("pool-pending.json", { cache: "no-store" }).then((response) => (response.ok ? response.json() : null)).catch(() => null),
+    monkApi("/invest/pool-pending"),
+  ]);
+  // 读不到决定时不列名单：分不清哪些已经处理过
+  if (!decisions.success) return;
+  pendingState.file = file;
+  applyPendingDecisions(decisions);
+  renderAll();
+}
+
 function renderList(visibleStocks) {
+  renderPending();
   const container = document.getElementById("chainColumns");
   container.innerHTML = ["上游", "中游", "下游"].map((layer) => {
     const layerStocks = visibleStocks.filter((stock) => stock.chain_layer === layer);
@@ -2967,6 +3017,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (window.lucide) window.lucide.createIcons();
   loadQuotes(false);
   loadPoolDailyState().catch((error) => console.error(error));
+  loadPending().catch((error) => console.error(error));
   marketState.timer = window.setInterval(() => loadQuotes(false), 60_000);
   policyState.timer = window.setInterval(() => loadPolicyData(false), 300_000);
 });

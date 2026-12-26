@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/discovery-refresh.yml"
       - "discovery_engine.py"
+      - "apply_pool_adds.py"
       - "requirements.txt"
       - "scripts/build-static.mjs"
       - "scripts/validate-data.mjs"
@@ -42,6 +43,8 @@ jobs:
         run: |
           pip install -r requirements.txt
           npm ci
+      - name: Add stocks the admin approved
+        run: python3 apply_pool_adds.py
       - name: Refresh discovery artifacts
         run: >-
           python3 discovery_engine.py --fresh --days 7 --max-arxiv-results 8
@@ -51,13 +54,13 @@ jobs:
       - name: Validate data and policy model
         run: |
           npm run check
-          PYTHONPATH=. python3 -m unittest tests/test_discovery_engine.py tests/test_policy_engine.py
+          PYTHONPATH=. python3 -m unittest tests/test_discovery_engine.py tests/test_pool_adds.py tests/test_policy_engine.py
       - name: Commit verified artifacts
         run: |
           run_date="$(TZ=Asia/Shanghai date +%F)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add discovery-signals.csv arxiv-papers.csv discovery-candidates.csv discovery-history.csv discovery-status.json institutional-crowding-history.json "reports/discovery-${run_date}.md"
+          git add stock-pool.csv pool-pending.json discovery-signals.csv arxiv-papers.csv discovery-candidates.csv discovery-history.csv discovery-status.json institutional-crowding-history.json "reports/discovery-${run_date}.md"
           if git diff --cached --quiet; then
             echo "No verified discovery changes"
             exit 0
