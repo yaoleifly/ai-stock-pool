@@ -153,7 +153,7 @@ test('policy selects the newest valid snapshot without hiding source quality', (
 test('policy skips invalid dates and marks retained old snapshots stale', () => {
   const chosen = selectPolicySnapshot([snapshot('invalid'), snapshot('2026-10-01T10:00:00Z')], Date.parse('2026-10-05T11:00:00Z'));
   assert.equal(chosen.stale, true);
-  assert.match(chosen.warning, /三小时/);
+  assert.match(chosen.warning, /12 小时/);
   assert.throws(() => selectPolicySnapshot([{index:{value:50},drivers:[]}]), /No valid/);
 });
 

@@ -52,7 +52,12 @@ STATUS_FILE = WEB_DIR / "discovery-status.json"
 REPORTS_DIR = WEB_DIR / "reports"
 
 USER_AGENT = "StockDiscoveryEngine/0.1 (research dashboard; contact=local)"
-QUOTE_API_URL = "https://monk.party/invest/pool/api/quotes"
+# 直接问行情源，不绕自己网站的 /api/quotes：那个接口 2026-12-26 起要登录，任务读它只会拿到 401
+TENCENT_QUOTE_URL = "https://qt.gtimg.cn/q="
+QUOTE_BATCH = 50
+# Yahoo 连续失败这么多次就当它整体不可用，不再一只一只等超时
+MAX_CONSECUTIVE_QUOTE_FAILURES = 8
+CN_TICKER = re.compile(r"\.(SZ|SS|BJ)$")
 
 
 SIGNAL_FIELDS = [
@@ -490,7 +495,7 @@ def iso_date(value: datetime | None) -> str:
     return value.astimezone(timezone.utc).date().isoformat()
 
 
-def fetch_text(url: str, timeout: int = 25) -> str:
+def fetch_text(url: str, timeout: int = 25, referer: str = "") -> str:
     result = subprocess.run(
         [
             "curl",
@@ -501,6 +506,7 @@ def fetch_text(url: str, timeout: int = 25) -> str:
             str(timeout),
             "--user-agent",
             USER_AGENT,
+            *(["--fail", "--referer", referer] if referer else []),
             url,
         ],
         check=True,
@@ -647,10 +653,40 @@ def load_aliases(path: Path = ALIASES_FILE) -> dict[str, list[str]]:
     return aliases
 
 
+# stock-pool.csv 的「来源」列里不是代码的写法，对应到能匹配新闻的美股
+SOURCE_GROUPS = {
+    "CLOUD HYPERSCALERS": "MSFT; AMZN; GOOG",
+    "PHYSICAL AI": "TSLA",
+}
+
+
+def source_us_tickers(source: str) -> str:
+    tickers: list[str] = []
+    for token in re.split(r"[;,；、]", source or ""):
+        token = token.strip().upper()
+        if not token:
+            continue
+        expanded = SOURCE_GROUPS.get(token) or token.removesuffix(" RACK")
+        for ticker in expanded.split(";"):
+            ticker = ticker.strip()
+            if re.fullmatch(r"[A-Z]{1,5}(?:\.[A-Z]{2})?", ticker) and ticker not in tickers:
+                tickers.append(ticker)
+    return "; ".join(tickers)
+
+
+def a_rows_from_pool(pool_rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    """A 股源表只在作者电脑上，不在仓库里；缺了就从合并后的 stock-pool.csv 还原。"""
+    return [
+        {**row, "source_us": source_us_tickers(row.get("source", "")), "pool_status": row.get("status", "")}
+        for row in pool_rows
+        if row.get("market") == "A股" and row.get("ticker")
+    ]
+
+
 def build_pool_context() -> dict[str, object]:
     pool_rows = read_csv_rows(POOL_FILE)
     us_rows = read_csv_rows(US_SOURCE_FILE)
-    a_rows = read_csv_rows(A_SOURCE_FILE)
+    a_rows = read_csv_rows(A_SOURCE_FILE) or a_rows_from_pool(pool_rows)
 
     pool_by_ticker = {row["ticker"].strip().upper(): row for row in pool_rows if row.get("ticker")}
     source_by_ticker: dict[str, dict[str, str]] = {}
@@ -706,18 +742,48 @@ def analyze_themes(text: str, theme_hint: str = "") -> list[str]:
     return [theme for _hits, theme in scored[:3]]
 
 
+# 新闻标题里的常用简称；股票池里存的是全名，标题很少写全名
+SHORT_NAMES = {
+    "tsmc": "TSM", "nvidia": "NVDA", "micron": "MU", "sandisk": "SNDK", "western digital": "WDC", "seagate": "STX",
+    "corning": "GLW", "coherent": "COHR", "lumentum": "LITE", "fabrinet": "FN", "ciena": "CIEN", "marvell": "MRVL",
+    "broadcom": "AVGO", "credo": "CRDO", "arista": "ANET", "dell": "DELL", "vertiv": "VRT", "celestica": "CLS",
+    "eaton": "ETN", "ge vernova": "GEV", "bloom energy": "BE", "oklo": "OKLO", "nuscale": "SMR", "chevron": "CVX",
+    "microsoft": "MSFT", "amazon": "AMZN", "alphabet": "GOOG", "google": "GOOG", "oracle": "ORCL", "meta platforms": "META",
+    "coreweave": "CRWV", "nebius": "NBIS", "intel": "INTC", "amkor": "AMKR", "entegris": "ENTG", "applied materials": "AMAT",
+    "lam research": "LRCX", "asml": "ASML", "tesla": "TSLA", "palantir": "PLTR", "rocket lab": "RKLB", "supermicro": "SMCI",
+    "super micro": "SMCI", "lockheed": "LMT", "aerovironment": "AVAV", "schneider electric": "SU.PA",
+}
+# 跟普通单词或人名撞车的公司名：后面要跟着 Corp、stock 这类词才算
+AMBIGUOUS_NAMES = {"coherent", "credo", "meta", "eaton", "corning"}
+# 跟英文单词撞车的代码：只认 $BE、(BE)、NYSE: BE 这种明确写法
+WORD_TICKERS = {"CAT", "MOD", "PATH", "AES", "META", "COIN", "LITE", "SMR", "PL", "ROK", "NOK"}
+
+
 def direct_ticker_mentions(text: str, known_tickers: Iterable[str], company_to_ticker: dict[str, str]) -> set[str]:
     lower = text.lower()
+    known = set(known_tickers)
     mentions: set[str] = set()
-    us_tickers = [ticker for ticker in known_tickers if re.fullmatch(r"[A-Z]{1,5}(?:\.[A-Z]{2})?", ticker)]
-    for ticker in us_tickers:
-        if "." in ticker:
+    for ticker in known:
+        if not re.fullmatch(r"[A-Z]{1,5}", ticker):
             continue
-        if re.search(rf"(?<![A-Z0-9]){re.escape(ticker)}(?![A-Z0-9])", text.upper()):
+        code = re.escape(ticker)
+        # 大小写要对上：以前先把整句转成大写再找，"to be" 会被当成 BE（Bloom Energy）
+        if len(ticker) <= 2 or ticker in WORD_TICKERS:
+            pattern = rf"\${code}(?![A-Za-z0-9])|\({code}\)|(?:NYSE|NASDAQ|Nasdaq)\s*:\s*{code}(?![A-Za-z0-9])"
+        else:
+            pattern = rf"(?<![A-Za-z0-9]){code}(?![A-Za-z0-9])"
+        if re.search(pattern, text):
             mentions.add(ticker)
-    for company, ticker in company_to_ticker.items():
-        if len(company) >= 4 and company in lower:
-            mentions.add(ticker)
+    for company, ticker in {**SHORT_NAMES, **company_to_ticker}.items():
+        if ticker not in known and not CN_TICKER.search(ticker):
+            continue
+        if CN_TICKER.search(ticker):
+            if len(company) >= 3 and company in lower:
+                mentions.add(ticker)
+        elif len(company) >= 4:
+            tail = r"(?:'s)?\s+(?:corp|inc|plc|stock|shares|technology|platforms|earnings)" if company in AMBIGUOUS_NAMES else ""
+            if re.search(rf"(?<![a-z0-9]){re.escape(company)}{tail}(?![a-z0-9])", lower):
+                mentions.add(ticker)
     return mentions
 
 
@@ -746,9 +812,10 @@ def split_source_tokens(value: str) -> set[str]:
 
 
 def map_a_shares(text: str, themes: list[str], mapped_us: list[str], context: dict[str, object]) -> list[str]:
+    """标题点名了 A 股，或点名了它对应的美股，才算映射；只是同主题的不算，免得一条新闻挂上几十只。"""
     a_rows: list[dict[str, str]] = context["a_rows"]  # type: ignore[assignment]
     lower = text.lower()
-    mapped_us_set = set(ticker.upper() for ticker in mapped_us)
+    direct_us = direct_ticker_mentions(text, mapped_us, context["company_to_ticker"])  # type: ignore[arg-type]
     candidates: list[tuple[int, str]] = []
 
     for row in a_rows:
@@ -768,21 +835,22 @@ def map_a_shares(text: str, themes: list[str], mapped_us: list[str], context: di
             ]
         ).lower()
         score = 0
-        if mapped_us_set & source_tokens:
-            score += 4
+        named = bool(row.get("company")) and row["company"].lower() in lower
+        if not named and not direct_us & source_tokens:
+            continue
+        score += 4 if named else 0
+        score += 2 * len(direct_us & source_tokens)
         for theme in themes:
             if theme.lower() in combined:
                 score += 2
             rule = theme_rule(theme)
             if rule:
                 score += sum(1 for keyword in rule["keywords"] if keyword.lower() in combined)  # type: ignore[index]
-        if row.get("company", "").lower() in lower:
-            score += 3
         if score:
             candidates.append((score, ticker))
 
     candidates.sort(key=lambda item: (-item[0], item[1]))
-    return [ticker for _score, ticker in candidates[:24]]
+    return [ticker for _score, ticker in candidates[:10]]
 
 
 def parse_feed_entries(xml_text: str, source: dict[str, str]) -> list[dict[str, str]]:
@@ -1119,16 +1187,111 @@ def investment_readthrough(themes: list[str], mapped_us: list[str], mapped_a: li
     )
 
 
-def fetch_quotes() -> tuple[dict[str, object], list[str]]:
-    warnings: list[str] = []
+def tencent_symbol(ticker: str) -> str | None:
+    match = re.fullmatch(r"(\d{6})\.(SS|SZ|BJ)", ticker)
+    if match:
+        return {"SS": "sh", "SZ": "sz", "BJ": "bj"}[match.group(2)] + match.group(1)
+    if re.fullmatch(r"[A-Z][A-Z0-9.-]{0,15}", ticker):
+        return "us" + ticker.replace(".", "/")
+    return None
+
+
+def tencent_time(value: str, ticker: str) -> str | None:
+    digits = re.findall(r"\d+", value or "")
+    compact = "".join(digits)
+    if len(compact) != 14:
+        return None
+    zone = ZoneInfo("Asia/Shanghai" if CN_TICKER.search(ticker) else "America/New_York")
     try:
-        payload = json.loads(fetch_text(QUOTE_API_URL, timeout=80))
-        payload["_online_requested"] = payload.get("requested", 0)
-        payload["_online_received"] = payload.get("received", 0)
-        return payload, warnings
-    except Exception as error:
-        warnings.append(f"quote api: {type(error).__name__}: {str(error)[:120]}")
-        return {"quotes": {}, "requested": 0, "received": 0, "missing": []}, warnings
+        local = datetime.strptime(compact, "%Y%m%d%H%M%S").replace(tzinfo=zone)
+    except ValueError:
+        return None
+    return local.astimezone(timezone.utc).isoformat()
+
+
+def parse_tencent_quotes(text: str, tickers: Iterable[str]) -> dict[str, dict[str, object]]:
+    """和 cloudflare/quotes.js 读同一个接口、同样的字段；只取数字，不用它给的名字。"""
+    values = {key: body.split("~") for key, body in re.findall(r'v_([^=\s]+)="([^"]*)";', text)}
+    quotes: dict[str, dict[str, object]] = {}
+    for ticker in tickers:
+        symbol = tencent_symbol(ticker)
+        fields = values.get(symbol or "")
+        if not fields or len(fields) < 35:
+            continue
+        price, timestamp = finite_float(fields[3]), tencent_time(fields[30], ticker)
+        if price is None or price <= 0 or not timestamp:
+            continue
+        is_cn = bool(CN_TICKER.search(ticker))
+        volume = finite_float(fields[6])
+        quotes[ticker] = {
+            "price": price,
+            "previousClose": finite_float(fields[4]),
+            "change": finite_float(fields[31]),
+            "changePercent": finite_float(fields[32]),
+            "dayHigh": finite_float(fields[33]),
+            "dayLow": finite_float(fields[34]),
+            "volume": int(volume * (100 if is_cn else 1)) if volume is not None else None,
+            "currency": "CNY" if is_cn else "USD",
+            "market": "A股" if is_cn else "美股",
+            "timestamp": timestamp,
+            "source": "tencent",
+        }
+    return quotes
+
+
+def fetch_yahoo_quotes(tickers: Iterable[str], label: str, limit: int | None = None) -> tuple[dict[str, dict[str, object]], list[str]]:
+    quotes: dict[str, dict[str, object]] = {}
+    warnings: list[str] = []
+    failures = 0
+    for ticker in tickers:
+        if limit is not None and len(quotes) >= limit:
+            break
+        try:
+            quote = yahoo_chart_quote(ticker)
+        except Exception as error:
+            warnings.append(f"{label} {ticker}: {type(error).__name__}: {str(error)[:80]}")
+            failures += 1
+            if failures >= MAX_CONSECUTIVE_QUOTE_FAILURES:
+                warnings.append(f"{label}: Yahoo 连续 {failures} 次失败，停止补行情")
+                break
+            continue
+        failures = 0
+        if quote:
+            quotes[ticker] = {**quote, "source": "yahoo"}
+    return quotes, warnings
+
+
+def fetch_quotes(pool_rows: list[dict[str, str]]) -> tuple[dict[str, object], list[str]]:
+    """股票池每只都要有行情：先问腾讯，缺的逐只用 Yahoo 补，还缺的写进 missing。"""
+    warnings: list[str] = []
+    tickers = list(dict.fromkeys(row["ticker"].strip().upper() for row in pool_rows if row.get("ticker")))
+    quotes: dict[str, dict[str, object]] = {}
+    for start in range(0, len(tickers), QUOTE_BATCH):
+        batch = tickers[start:start + QUOTE_BATCH]
+        symbols = [symbol for symbol in map(tencent_symbol, batch) if symbol]
+        try:
+            text = fetch_text(TENCENT_QUOTE_URL + ",".join(symbols), timeout=20, referer="https://gu.qq.com/")
+            quotes.update(parse_tencent_quotes(text, batch))
+        except Exception as error:
+            warnings.append(f"tencent quotes: {type(error).__name__}")
+    from_tencent = len(quotes)
+    missing = [ticker for ticker in tickers if ticker not in quotes]
+    if missing and curl_requests is not None:
+        extra, yahoo_warnings = fetch_yahoo_quotes(missing, "pool quote")
+        quotes.update(extra)
+        warnings.extend(yahoo_warnings)
+        missing = [ticker for ticker in tickers if ticker not in quotes]
+    if missing:
+        warnings.append(f"股票池缺 {len(missing)}/{len(tickers)} 只行情")
+    return {
+        "quotes": quotes,
+        "requested": len(tickers),
+        "received": len(quotes),
+        "missing": missing,
+        "_online_requested": len(tickers),
+        "_online_received": len(quotes),
+        "_from_tencent": from_tencent,
+    }, warnings
 
 
 def yahoo_chart_quote(symbol: str) -> dict[str, object] | None:
@@ -1203,22 +1366,12 @@ def enrich_quotes(quotes_payload: dict[str, object], tickers: Iterable[str], max
         quotes = quotes_payload["quotes"]  # type: ignore[assignment]
     if curl_requests is None:
         return ["curl_cffi unavailable: skipped extra Yahoo quote enrichment"]
-    enriched = 0
     original_extra = int(quotes_payload.get("_extra_quote_count", 0) or 0)
-    for ticker in tickers:
-        if enriched >= max_extra:
-            break
-        if ticker in quotes:
-            continue
-        try:
-            quote = yahoo_chart_quote(ticker)
-        except Exception as error:
-            warnings.append(f"extra quote {ticker}: {type(error).__name__}: {str(error)[:80]}")
-            continue
-        if quote:
-            quotes[ticker] = quote
-            enriched += 1
-    quotes_payload["_extra_quote_count"] = original_extra + enriched
+    tried = set(quotes_payload.get("missing", []) or [])
+    wanted = [ticker for ticker in tickers if ticker not in quotes and ticker not in tried]
+    extra, warnings = fetch_yahoo_quotes(wanted, "extra quote", max_extra)
+    quotes.update(extra)
+    quotes_payload["_extra_quote_count"] = original_extra + len(extra)
     quotes_payload["_quote_available_count"] = len(quotes)
     return warnings
 
@@ -1238,7 +1391,7 @@ def finite_float(value: object) -> float | None:
     return number if math.isfinite(number) else None
 
 
-def market_setup_score(quote: dict[str, object] | None, status: str = "") -> tuple[int, str]:
+def market_setup_score(quote: dict[str, object] | None) -> tuple[int, str]:
     if not quote:
         return 5, "无线上行情，按中性处理"
     change = finite_float(quote.get("changePercent"))
@@ -1256,9 +1409,6 @@ def market_setup_score(quote: dict[str, object] | None, status: str = "") -> tup
         score, note = 6, "日内较强，注意追高"
     else:
         score, note = 3, "日内过热，优先观察不追"
-    if "过热" in status or "高估值" in status:
-        score = min(score, 4)
-        note += "；原池状态提示过热/高估值"
     return score, note
 
 
@@ -1283,6 +1433,19 @@ def row_for_ticker(ticker: str, context: dict[str, object]) -> dict[str, str]:
     return {"ticker": ticker, "company": company, "market": market, "chain_layer": "", "source_us": "", "status": ""}
 
 
+def direct_support(ticker: str, support_signals: list[Signal]) -> list[Signal]:
+    """标题或摘要直接点名这只票的信号；只因为同主题挂上来的不算。A 股点名了对应的美股也算，但打分时打折。
+
+    同一条新闻会从几个搜索词各抓到一次，按标题去重。
+    """
+    field = "mapped_a_shares" if CN_TICKER.search(ticker) else "tickers_mentioned"
+    unique: dict[str, Signal] = {}
+    for signal in support_signals:
+        if ticker in split_source_tokens(getattr(signal, field)):
+            unique.setdefault(signal.title.strip().lower(), signal)
+    return list(unique.values())
+
+
 def candidate_scores(
     ticker: str,
     support_signals: list[Signal],
@@ -1295,15 +1458,19 @@ def candidate_scores(
     status = row.get("status") or row.get("pool_status", "")
     notes: list[str] = []
 
-    source_types = Counter(signal.source_type for signal in support_signals)
-    if source_types.get("official"):
-        source_strength = min(20, 18 + source_types["official"])
-    elif source_types.get("news"):
-        source_strength = min(16, 10 + source_types["news"] * 2)
-    elif source_types.get("arxiv"):
-        source_strength = min(10, 6 + source_types["arxiv"])
-    else:
-        source_strength = 0
+    # 只有直接点名的信号加分。按主题猜的以前也加分，热门主题里的票会一起顶到同一个上限（12 只并列 77 分）
+    direct = direct_support(ticker, support_signals)
+    source_types = Counter(signal.source_type for signal in direct)
+    # A 股的信号多半来自对应的美股，隔了一层，只算三分之一；新闻自己点名了这家公司才算足
+    company = row.get("company", "").lower()
+    named = not CN_TICKER.search(ticker) or any(company and company in f"{s.title} {s.summary}".lower() for s in direct)
+    discount = 1 if named else 3
+    weight = (3 * source_types.get("official", 0) + source_types.get("news", 0)) / discount
+    source_strength = round(35 * (1 - math.exp(-weight / 6)))
+    if not direct:
+        notes.append("没有新闻直接点名，只是同主题")
+    elif not named:
+        notes.append("新闻点名的是对应的美股，不是这家公司")
 
     if presence == "online_pool":
         exposure = 13
@@ -1318,20 +1485,19 @@ def candidate_scores(
         notes.append("A股映射证据等级待补")
 
     max_paper_score = max([int(paper.get("paper_signal_score", 0) or 0) for paper in support_papers] or [0])
-    paper_score = min(15, round(max_paper_score / 10 + len(support_papers) * 1.5))
+    paper_score = min(5, round(max_paper_score / 20))  # 论文都是按主题对应的，只给少量分
 
-    signal_dates = [parse_any_date(signal.date) for signal in support_signals]
+    signal_dates = [parse_any_date(signal.date) for signal in direct]
     signal_dates = [dt for dt in signal_dates if dt]
     if signal_dates:
         newest_age = (now_utc() - max(signal_dates)).days
         novelty = 10 if newest_age <= 2 else 8 if newest_age <= 7 else 5
     else:
-        novelty = 4
-    if presence == "not_in_pool":
-        novelty = min(10, novelty + 1)
+        novelty = 2
 
-    sentiment = min(10, source_types.get("news", 0) * 2 + source_types.get("official", 0))
-    market_score, market_note = market_setup_score(quote, status)
+    # 连续几天都被点名，比同一天刷屏更有意义
+    sentiment = min(15, round(3 * len({signal.date for signal in direct}) / discount))
+    market_score, market_note = market_setup_score(quote)
     notes.append(market_note)
 
     risk_score = 5
@@ -1357,15 +1523,13 @@ def candidate_scores(
     return scores, notes
 
 
-def recommendation(total: int, presence: str, support_signals: list[Signal], support_papers: list[dict[str, object]]) -> str:
+def recommendation(total: int, presence: str, direct: list[Signal]) -> str:
     if presence == "online_pool":
         return "already_in_pool"
-    has_non_paper = any(signal.source_type in {"official", "news"} for signal in support_signals)
-    if total >= 80 and has_non_paper:
+    named = [signal for signal in direct if signal.source_type in {"official", "news"}]
+    if total >= 65 and len(named) >= 3:
         return "propose_add"
-    if total >= 65 or (support_papers and has_non_paper):
-        return "observe"
-    if presence == "source_pool_only":
+    if named or presence == "source_pool_only":
         return "observe"
     return "reject"
 
@@ -1417,6 +1581,9 @@ def build_candidates(
                 if theme.strip()
             )
         )
+        # 理由和证据先放直接点名的
+        direct_ids = {signal.signal_id for signal in direct_support(ticker, support_signals)}
+        support_signals = sorted(support_signals, key=lambda signal: signal.signal_id not in direct_ids)
         why_titles = [signal.title for signal in support_signals[:3]] + [str(paper.get("title", "")) for paper in support_papers[:2]]
         quote_change = finite_float(quote.get("changePercent")) if quote else None
         quote_price = finite_float(quote.get("price")) if quote else None
@@ -1432,7 +1599,7 @@ def build_candidates(
             "why_now": " / ".join(clean_text(title, 120) for title in why_titles if title),
             **scores,
             "total_score": total,
-            "recommendation": recommendation(total, presence, support_signals, support_papers),
+            "recommendation": recommendation(total, presence, direct_support(ticker, support_signals)),
             "review_status": "pending",
             "supporting_signals": "; ".join(signal.signal_id for signal in support_signals[:12]),
             "supporting_papers": "; ".join(str(paper.get("arxiv_id", "")) for paper in support_papers[:12] if paper.get("arxiv_id")),
@@ -1646,7 +1813,7 @@ def main(argv: list[str] | None = None) -> int:
         existing_signals = [Signal(**{field: row.get(field, "") for field in SIGNAL_FIELDS}) for row in read_csv_rows(SIGNALS_FILE)]
         papers = read_csv_rows(PAPERS_FILE)
         data_date = latest_discovery_date() or args.report_date
-        quote_payload, quote_warnings = fetch_quotes()
+        quote_payload, quote_warnings = fetch_quotes(context["pool_rows"])  # type: ignore[arg-type]
         warnings.extend(quote_warnings)
         warnings.extend(enrich_quotes(quote_payload, collect_signal_tickers(existing_signals, papers), args.max_extra_quotes))
         candidates = build_candidates(existing_signals, papers, quote_payload, context, data_date)
@@ -1685,7 +1852,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     warnings.extend(arxiv_warnings)
 
-    quote_payload, quote_warnings = fetch_quotes()
+    quote_payload, quote_warnings = fetch_quotes(context["pool_rows"])  # type: ignore[arg-type]
     warnings.extend(quote_warnings)
     extra_quote_warnings = enrich_quotes(
         quote_payload,
