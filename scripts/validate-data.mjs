@@ -53,3 +53,9 @@ for (const snapshot of crowdingHistory.snapshots) {
   }
 }
 console.log(`institutional-crowding-history.json: ${crowdingHistory.snapshots.length} point-in-time snapshots`);
+
+const pending = JSON.parse(await readFile(resolve(root, "pool-pending.json"), "utf8"));
+if (!Array.isArray(pending.items) || pending.items.some((item) => !item.ticker || !item.company || !item.market)) {
+  throw new Error("pool-pending.json items must have ticker, company and market");
+}
+console.log(`pool-pending.json: ${pending.items.length} waiting for approval`);

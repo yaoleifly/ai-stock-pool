@@ -48,6 +48,7 @@ SIGNALS_FILE = WEB_DIR / "discovery-signals.csv"
 PAPERS_FILE = WEB_DIR / "arxiv-papers.csv"
 CANDIDATES_FILE = WEB_DIR / "discovery-candidates.csv"
 HISTORY_FILE = WEB_DIR / "discovery-history.csv"
+PENDING_FILE = WEB_DIR / "pool-pending.json"
 STATUS_FILE = WEB_DIR / "discovery-status.json"
 REPORTS_DIR = WEB_DIR / "reports"
 
@@ -141,7 +142,26 @@ HISTORY_FIELDS = [
     "observe_count",
     "observe_tickers",
     "report_href",
+    "qualified_tickers",
 ]
+
+# 「待确认」：池外的候选连续 PENDING_RUNS 次更新都被新闻直接点名，而且近一周至少有 PENDING_STORIES 条不同的新闻，
+# 就写进 pool-pending.json，股票列表顶上会列出来，管理员点了才入池。2026-12-26 之前没有 qualified_tickers，不算在内。
+PENDING_RUNS = 3
+PENDING_STORIES = 2
+PENDING_KEEP_DAYS = 14  # 提名以后热度下去了也留两周，免得还没看就没了
+THEME_ZH = {
+    "Rack-scale AI factory": "整机柜 AI 工厂",
+    "CPO and optical interconnect": "CPO 与光互联",
+    "AI data center power and cooling": "数据中心电力与液冷",
+    "HBM memory and context storage": "HBM 内存与上下文存储",
+    "AI inference serving and networking": "AI 推理与网络",
+    "AI PCB and advanced packaging": "AI PCB 与先进封装",
+    "Semiconductor materials and consumables": "半导体材料与耗材",
+    "Semiconductor equipment and manufacturing": "半导体设备与制造",
+    "Physical AI and robotics": "物理 AI 与机器人",
+    "Space defense and autonomous systems": "太空防务与自主系统",
+}
 
 
 COMPANY_OVERRIDES = {
@@ -619,10 +639,89 @@ def update_discovery_history(
             "observe_count": len(observe),
             "observe_tickers": ";".join(str(row.get("ticker", "")) for row in observe if row.get("ticker")),
             "report_href": f"reports/discovery-{report_date}.md",
+            "qualified_tickers": ";".join(sorted(named_outsiders(signals, candidates))),
         }
     )
     history.sort(key=lambda row: str(row.get("date") or ""))
     write_csv_rows(HISTORY_FILE, HISTORY_FIELDS, history)
+
+
+def named_outsiders(signals: list[object], candidates: list[dict[str, object]]) -> dict[str, list[Signal]]:
+    """池外、达到观察线、而且被新闻或官方发布直接点名的候选 -> 点名它的新闻。"""
+    out: dict[str, list[Signal]] = {}
+    for row in candidates:
+        ticker = str(row.get("ticker", ""))
+        if row.get("recommendation") not in {"observe", "propose_add"} or row.get("pool_presence") == "online_pool":
+            continue
+        named = [signal for signal in direct_support(ticker, signals) if signal.source_type in {"official", "news"}]  # type: ignore[arg-type]
+        if ticker and named:
+            out[ticker] = sorted(named, key=lambda signal: signal.date, reverse=True)
+    return out
+
+
+def theme_home(theme: str, market: str, pool_by_ticker: dict[str, dict[str, str]]) -> dict[str, str]:
+    """这个主题的票在池里大多放在哪个板块、哪个位置，新票就先放在那里。美股和 A 股的板块名不一样，分开看。"""
+    rule = theme_rule(theme)
+    leaders = set(rule["tickers"]) - {"NVDA"} if rule else set()  # type: ignore[arg-type]  # 英伟达每个主题都有，会把别的板块盖过去
+    peers = [
+        row
+        for ticker, row in pool_by_ticker.items()
+        if (row.get("market") == "A股") == (market == "A股")
+        and (ticker in leaders or (market == "A股" and leaders & set(split_source_tokens(source_us_tickers(row.get("source", ""))))))
+    ]
+    if not peers:
+        return {}
+    spots = [(row.get("category", ""), row.get("sector", ""), row.get("chain_layer", "")) for row in peers]
+    category, sector, layer = max(dict.fromkeys(spots), key=spots.count)
+    return {"category": category, "sector": sector, "chain_layer": layer}
+
+
+def update_pending(report_date: str, context: dict[str, object], signals: list[object], candidates: list[dict[str, object]]) -> list[dict[str, object]]:
+    """要在 update_discovery_history 之后调用：连续几次达标是从历史里数的。"""
+    pool: dict[str, dict[str, str]] = context["pool_by_ticker"]  # type: ignore[assignment]
+    try:
+        old = {str(item["ticker"]): item for item in json.loads(PENDING_FILE.read_text(encoding="utf-8")).get("items", [])}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        old = {}
+    runs = [set(filter(None, str(row.get("qualified_tickers") or "").split(";"))) for row in read_csv_rows(HISTORY_FILE)]
+    by_ticker = {str(row.get("ticker", "")): row for row in candidates}
+    items: list[dict[str, object]] = []
+    named = named_outsiders(signals, candidates)
+    for ticker, stories in named.items():
+        streak = 0
+        for tickers in reversed(runs):
+            if ticker not in tickers:
+                break
+            streak += 1
+        before = old.get(ticker)
+        if not before and (streak < PENDING_RUNS or len(stories) < PENDING_STORIES):
+            continue
+        row = by_ticker[ticker]
+        # 用点名它的新闻里出现最多的主题，不用整张候选表上挂着的一长串
+        themes = [theme.strip() for signal in stories for theme in signal.theme.split(";") if theme.strip()]
+        theme = max(dict.fromkeys(themes), key=themes.count) if themes else str(row.get("theme", "")).split(";")[0].strip()
+        home = theme_home(theme, str(row.get("market", "")), pool)
+        items.append(
+            {
+                "ticker": ticker,
+                "company": row.get("company", ""),
+                "market": row.get("market", ""),
+                "category": home.get("category", ""),
+                "sector": home.get("sector", ""),
+                "chain_layer": home.get("chain_layer") or row.get("chain_layer", ""),
+                "theme": THEME_ZH.get(theme, theme),
+                "score": row.get("total_score", 0),
+                "runs": streak,
+                "since": before.get("since", report_date) if before else report_date,
+                "last_seen": report_date,
+                "stories": [{"title": signal.title, "url": signal.source_url, "date": signal.date} for signal in stories[:3]],
+            }
+        )
+    limit = (datetime.fromisoformat(report_date) - timedelta(days=PENDING_KEEP_DAYS)).date().isoformat()
+    items += [item for ticker, item in old.items() if ticker not in named and ticker not in pool and str(item.get("last_seen", "")) >= limit]
+    items.sort(key=lambda item: int(item.get("score") or 0), reverse=True)
+    write_json(PENDING_FILE, {"updated": report_date, "runs": PENDING_RUNS, "stories": PENDING_STORIES, "items": items})
+    return items
 
 
 def merge_rows(existing: list[dict[str, str]], new_rows: list[dict[str, object]], key: str) -> list[dict[str, object]]:
@@ -1896,6 +1995,7 @@ def main(argv: list[str] | None = None) -> int:
     report_path = REPORTS_DIR / f"discovery-{args.report_date}.md"
     write_report(report_path, signal_objects, merged_papers, candidates, quote_payload, warnings, context, args.report_date)
     update_discovery_history(args.report_date, context, quote_payload, signal_objects, merged_papers, candidates)
+    update_pending(args.report_date, context, signal_objects, candidates)
     write_discovery_status(
         status="success",
         attempted_at=generated_at,

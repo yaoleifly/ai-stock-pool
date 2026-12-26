@@ -1014,6 +1014,25 @@ html:not(.dark) .layer-band.middle { fill: rgba(40, 30, 20, .025); }
 .linked-research small { font-size: 12px; color: var(--dim); }
 
 /* ---------- 视图 2：股票列表（3 列细线编排） ---------- */
+.pend-box { margin-bottom: 28px; }
+.pend-box header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 6px; }
+.pend-box h2 { font-size: 18px; font-weight: 700; }
+.pend-box header p, .pending-note { font-size: 13.5px; color: var(--muted); }
+.pending-item { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px 28px; padding: 16px 0; border-top: 1px solid var(--line); }
+.pending-main { min-width: 0; }
+.pending-item h3 { font-size: 15px; font-weight: 600; }
+.pending-item h3 strong { font-family: var(--f-mono); color: var(--flame); margin-right: 10px; }
+.pending-item p { font-size: 13.5px; color: var(--muted); margin-top: 3px; }
+.pending-item ul { margin-top: 8px; display: grid; gap: 4px; font-size: 13.5px; list-style: none; padding: 0; }
+.pending-item li a { color: var(--soft-ink, var(--muted)); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.pending-item li a:hover { color: var(--ink); }
+.pending-do { display: flex; gap: 8px; flex: none; }
+.pending-note { padding-top: 12px; border-top: 1px solid var(--line); margin-top: 0; }
+.pending-note + .pending-note { border-top: 0; padding-top: 6px; }
+.pending-undo { border: 0; background: none; padding: 6px 4px; color: var(--flame); cursor: pointer; font-size: 13.5px; }
+.pending-undo:hover { text-decoration: underline; }
+.pending-error { margin-top: 10px; font-size: 13.5px; color: var(--err); }
+@media (max-width: 640px) { .pending-item { flex-direction: column; } }
 .chain-columns {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
