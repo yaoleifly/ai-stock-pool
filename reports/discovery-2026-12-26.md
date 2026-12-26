@@ -3,9 +3,9 @@
 ## 摘要
 
 - 当前线上合并股票池：137 只。
-- 线上股票池行情：requested=137，received=137，missing=[]。
-- 候选补充行情：extra=11，本次可用报价=148。
-- 本次新增/更新信号：135 条；arXiv 论文：38 篇；候选标的：60 个。
+- 线上股票池行情：requested=0，received=0，missing=[]。
+- 候选补充行情：extra=40，本次可用报价=40。
+- 本次新增/更新信号：137 条；arXiv 论文：38 篇；候选标的：59 个。
 - 规则：本报告只生成研究候选，不自动修改正式股票池。
 
 ## 建议新增候选
@@ -16,36 +16,35 @@ _无_
 
 | 代码 | 公司 | 市场 | 池状态 | 主题 | 总分 | 备注 |
 | --- | --- | --- | --- | --- | --- | --- |
-| AMD | Advanced Micro Devices | 美股 | not_in_pool | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
-| ISRG | Intuitive Surgical | 美股 | not_in_pool | Physical AI and robotics; Semiconductor equipment and manufacturing | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
-| NTAP | NetApp | 美股 | not_in_pool | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Semiconductor equipment and manufacturing | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
-| ROK | Rockwell Automation | 美股 | not_in_pool | Physical AI and robotics; Semiconductor equipment and manufacturing | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
-| TER | Teradyne | 美股 | not_in_pool | Physical AI and robotics; Semiconductor equipment and manufacturing | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
-| PSTG | Pure Storage | 美股 | not_in_pool | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Semiconductor equipment and manufacturing | 67 | 不在当前股票池，需人工核实业务纯度；无线上行情，按中性处理 |
-| KLAC | KLA | 美股 | not_in_pool | HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 56 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
+| AMD | Advanced Micro Devices | 美股 | not_in_pool | AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect; HBM memory and context storage | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
+| ISRG | Intuitive Surgical | 美股 | not_in_pool | AI data center power and cooling; Physical AI and robotics; Semiconductor equipment and manufacturing | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
+| NTAP | NetApp | 美股 | not_in_pool | AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect; HBM memory and context storage | 70 | 不在当前股票池，需人工核实业务纯度；日内位置温和 |
+| PSTG | Pure Storage | 美股 | not_in_pool | AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect; HBM memory and context storage | 67 | 不在当前股票池，需人工核实业务纯度；无线上行情，按中性处理 |
+| ROK | Rockwell Automation | 美股 | not_in_pool | AI data center power and cooling; Physical AI and robotics; Semiconductor equipment and manufacturing | 67 | 不在当前股票池，需人工核实业务纯度；无线上行情，按中性处理 |
+| TER | Teradyne | 美股 | not_in_pool | AI data center power and cooling; Physical AI and robotics; Semiconductor equipment and manufacturing | 67 | 不在当前股票池，需人工核实业务纯度；无线上行情，按中性处理 |
 
 ## 已在池内但信号增强的标的
 
 | 代码 | 公司 | 主题 | 总分 | 日涨跌 | 信号 |
 | --- | --- | --- | --- | --- | --- |
-| AMZN | Amazon | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 0.35 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
-| ANET | Arista Networks | AI PCB and advanced packaging; AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect | 77 | 1.17 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Unpacking the chip packaging problem - SDxCentral / Data center safety: AI infrastructure risks… |
-| AVGO | Broadcom | AI PCB and advanced packaging; AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | -0.32 | Unpacking the chip packaging problem - SDxCentral / GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative… |
-| BE | Bloom Energy | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Physical AI and robotics | 77 | -2.34 | Data center safety: AI infrastructure risks - Data Center Dynamics / Carrier launches USX EDGE modular chiller for data centers across Asia - Refindustry / Applications of world m… |
-| CRDO | Credo Technology | AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect; HBM memory and context storage | 77 | -2.93 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Data center safety: AI infrastructure risks - Data Center Dynamics / Nvidia's Jensen Huang Eyes… |
-| CRWV | CoreWeave | AI inference serving and networking; HBM memory and context storage; Physical AI and robotics; Rack-scale AI factory | 77 | 2.35 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
-| GOOG | Alphabet | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 1.3 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
-| INTC | Intel | AI PCB and advanced packaging; AI inference serving and networking; HBM memory and context storage; Physical AI and robotics | 77 | -1.6 | Unpacking the chip packaging problem - SDxCentral / From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision / Chips Industry: Latest Market Outlook, G… |
-| MRVL | Marvell Technology | AI PCB and advanced packaging; AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect | 77 | -2.41 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Unpacking the chip packaging problem - SDxCentral / Data center safety: AI infrastructure risks… |
-| MSFT | Microsoft | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 1.4 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
-| MU | Micron Technology | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Semiconductor equipment and manufacturing | 77 | -1.41 | Penguin Solutions Stock: High Demand Industry Tailwind (NASDAQ:PENG) - Seeking Alpha / Micron to build HBM products in upstate New York - Electronic Products & Technology / [News]… |
-| NBIS | Nebius Group | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | -0.15 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
-| NVDA | NVIDIA | AI PCB and advanced packaging; AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect | 77 | 0.72 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Unpacking the chip packaging problem - SDxCentral / Penguin Solutions Stock: High Demand Indust… |
-| ORCL | Oracle | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 1.88 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
-| Q | Qnity Electronics | AI PCB and advanced packaging; HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 77 | -1.45 | Unpacking the chip packaging problem - SDxCentral / From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision / Chips Industry: Latest Market Outlook, G… |
-| SNDK | Sandisk | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Semiconductor equipment and manufacturing | 77 | 0.17 | Penguin Solutions Stock: High Demand Industry Tailwind (NASDAQ:PENG) - Seeking Alpha / Micron to build HBM products in upstate New York - Electronic Products & Technology / [News]… |
-| STX | Seagate Technology | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Semiconductor equipment and manufacturing | 77 | -0.84 | Penguin Solutions Stock: High Demand Industry Tailwind (NASDAQ:PENG) - Seeking Alpha / Micron to build HBM products in upstate New York - Electronic Products & Technology / [News]… |
-| TSLA | Tesla | AI inference serving and networking; Physical AI and robotics; Semiconductor equipment and manufacturing | 77 | -0.13 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI / Applications of world models in autonomous driving / Inferring counterfactual traffic worlds under… |
+| AMZN | Amazon | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 0.355 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
+| ANET | Arista Networks | AI PCB and advanced packaging; AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect | 77 | 1.169 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Unpacking the chip packaging problem - SDxCentral / Data center safety: AI infrastructure risks… |
+| AVGO | Broadcom | AI PCB and advanced packaging; AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | -0.3178 | Unpacking the chip packaging problem - SDxCentral / Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush (AVGO) - Seeking Alpha / GLUQuant: Leveraging E… |
+| BE | Bloom Energy | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Physical AI and robotics | 77 | -2.3401 | Data center safety: AI infrastructure risks - Data Center Dynamics / The hidden environmental cost of AI data centers - DW.com / Carrier launches USX EDGE modular chiller for data… |
+| CRDO | Credo Technology | AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect; HBM memory and context storage | 77 | -2.9281 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Data center safety: AI infrastructure risks - Data Center Dynamics / Nvidia's Jensen Huang Eyes… |
+| CRWV | CoreWeave | AI inference serving and networking; HBM memory and context storage; Physical AI and robotics; Rack-scale AI factory | 77 | 2.3502 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
+| GOOG | Alphabet | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 1.296 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
+| INTC | Intel | AI PCB and advanced packaging; AI inference serving and networking; HBM memory and context storage; Physical AI and robotics | 77 | -1.6034 | Unpacking the chip packaging problem - SDxCentral / From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision / Chips Industry: Latest Market Outlook, G… |
+| MRVL | Marvell Technology | AI PCB and advanced packaging; AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect | 77 | -2.4122 | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Unpacking the chip packaging problem - SDxCentral / Data center safety: AI infrastructure risks… |
+| MSFT | Microsoft | AI data center power and cooling; AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | 1.395 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
+| MU | Micron Technology | AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect; HBM memory and context storage | 77 | -1.4059 | Penguin Solutions Stock: High Demand Industry Tailwind (NASDAQ:PENG) - Seeking Alpha / Micron to build HBM products in upstate New York - Electronic Products & Technology / [News]… |
+| NBIS | Nebius Group | AI inference serving and networking; HBM memory and context storage; Rack-scale AI factory | 77 | -0.1469 | GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs / TorchSpec: A Framework for Disaggregated Speculative Decode Training / Intel® GPU D270: Software Ready f… |
+| AMAT | Applied Materials | AI PCB and advanced packaging; HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 75 | -1.5226 | Unpacking the chip packaging problem - SDxCentral / From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision / Chips Industry: Latest Market Outlook, G… |
+| AMKR | Amkor Technology | AI PCB and advanced packaging; HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 75 | -0.4233 | Unpacking the chip packaging problem - SDxCentral / Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush (AVGO) - Seeking Alpha / Applications of world… |
+| ASML | ASML Holding | AI PCB and advanced packaging; HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 75 | -1.4996 | Unpacking the chip packaging problem - SDxCentral / Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush (AVGO) - Seeking Alpha / Applications of world… |
+| ENTG | Entegris | AI PCB and advanced packaging; HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 75 | -1.5661 | Unpacking the chip packaging problem - SDxCentral / From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision / Chips Industry: Latest Market Outlook, G… |
+| LRCX | Lam Research | AI PCB and advanced packaging; HBM memory and context storage; Physical AI and robotics; Semiconductor equipment and manufacturing | 75 | -1.2301 | Unpacking the chip packaging problem - SDxCentral / From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision / Chips Industry: Latest Market Outlook, G… |
+| NVDA | NVIDIA | AI PCB and advanced packaging; AI data center power and cooling; AI inference serving and networking; CPO and optical interconnect | 74 |  | Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera / Unpacking the chip packaging problem - SDxCentral / Penguin Solutions Stock: High Demand Indust… |
 
 ## 高相关官方/新闻信号
 
@@ -59,16 +58,16 @@ _无_
 | 2026-12-25 | Google News: physical AI robotics world model | Physical AI and robotics | 61 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOH… |
 | 2026-12-24 | Google News: AI data center liquid cooling power | AI data center power and cooling; Rack-scale AI factory | 68 | Data center safety: AI infrastructure risks - Data Center Dynamics | https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBSV25XQnV2REtzQTdpMmo3Yjk4UUhSNkE4X1RxSnBZd2JHQUp3cDNzM1BTQ21qb3hsUXpJbER3MllrSFFwby1PdkxkdEU4bFZFRGNJZTJLdkpYYVZISXE2cHpSR0… |
 | 2026-12-24 | Google News: US domestic semiconductor supply chain advanced packaging materials equipment | HBM memory and context storage; Semiconductor materials and consumables | 68 | Micron to build HBM products in upstate New York - Electronic Products & Technology | https://news.google.com/rss/articles/CBMid0FVX3lxTE5RZUFWcWZfclVXa215a2lCa3g5NFhEVTlYajY0YUhhRDZFaUd2YkNiOE1JemptWTlBbWNXVTZUQTBfclN5R2ZDazFFelB4dElZa2xOQmlRRzlrTDg4b1NzSkdfYjhFNE… |
+| 2026-12-24 | Google News: US domestic semiconductor supply chain advanced packaging materials equipment | AI PCB and advanced packaging; Semiconductor materials and consumables | 68 | Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush (AVGO) - Seeking Alpha | https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ZBYndvX0IwNmFWZWFmaE5XaWVJUk5UZldYYnEwbWNJUERyNnI0WnhkZ2FRQm5hTjBuY295YzkxQ0NLQkdvVlVkbGtRM1dQRUlETVIzdGhXaWhzSmFTcGtlRWNXRD… |
 | 2026-12-24 | Google News: Vera Rubin AI factory NVIDIA | Rack-scale AI factory | 64 | Nvidia's Jensen Huang Eyes AI Infrastructure Expansion Into Space - THE ELEC, Korea Electronics Industry Media | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kOVdFVnRQV2N6elJrejZYWUs4NHd4d1lPel9yM1hDVWtmdlpqQU0yaldoS2VkZFU4dFBjdkt6V0xDUnN0ZzYzY2x1UGNhM2txU2s4OXZjak1nR1EwdjRXTHNkeW1Ea3… |
+| 2026-12-24 | Google News: AI data center liquid cooling power | AI data center power and cooling | 64 | The hidden environmental cost of AI data centers - DW.com | https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZn… |
 | 2026-12-24 | Google News: AI data center liquid cooling power | AI data center power and cooling | 64 | Carrier launches USX EDGE modular chiller for data centers across Asia - Refindustry | https://news.google.com/rss/articles/CBMiogFBVV95cUxNaXFiQlhLN1Y3ZmRjeUtGTWFkdk5KZXBjSkh1WldvZ2s3QXk4NWxOUGhONUtBcGhWNW90bE5YbF84aHNWbmlEVU8wM251NFZGN3JDX090YnBvekhYbXpGTm9CdFY4Mk… |
 | 2026-12-24 | Google News: co-packaged optics AI data center CPO | CPO and optical interconnect | 64 | STMicroelectronics Unveils AI Data Center Optical Engine Platform - THE ELEC, Korea Electronics Industry Media | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYjlxRkFfWlF2dHNDZmEyME9LRWxjQjVrNTJxQnBjVEd0dkllQUJRZkdCQnU3NkN0MWk4SU93VzhLX2NBUWxhQ3RLNmpKX0hzLS1NYXR5aUd6UEJIeFpzZ21wb2syLT… |
 | 2026-12-24 | Google News: co-packaged optics AI data center CPO | CPO and optical interconnect | 64 | Taiwan's Tyntek Targets AI Optical Communications Boom, Aims for Optical Comms to Top 30% of Revenue Next Year and Record Full-Year Results - BigGo Finance | https://news.google.com/rss/articles/CBMidkFVX3lxTE44MmQ2NlVpWmtNc0Rya1JUQS1hREJVOWhXUmw5QmhfSXhZejl1SERsckpoSmlaRlVob0VTNkNDa1NMbHQzUDN6R1pjaXIxV2J5RkV6UjJIdnZxVzdBZUlkbWNwVWRVTH… |
 | 2026-12-24 | Google News: HBM AI server storage memory bandwidth | HBM memory and context storage | 64 | [News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push - TrendForce | https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX3BEVmxxeEsyUmNpaEtINlY0azdfX0RpUTJsUHJZVEp4RlljQWV1S0l3UFBrYXFRNEZJUjNBbzFDX0U4YVh6SE1WUnhDWHdRd192QXN2LWRyMlhFQTA5a0h1LUdScF… |
+| 2026-12-24 | Google News: HBM AI server storage memory bandwidth | HBM memory and context storage | 64 | Can Rising HBM Demand Strengthen Micron's Growth Outlook? - TradingView | https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUtvLWd1NUNoSEpEVk9QRGRZLU9SaVJzOWFMS3dMRVlyNWV4a2VXOEJTcFpRYVVNY0FINTkzQlJJdTVKQkV2OG1NOTFLdW1UNlBDUzZKQU9Tc1dtWTB1U2psUXh0bE… |
 | 2026-12-24 | Google News: US domestic semiconductor supply chain advanced packaging materials equipment | Semiconductor materials and consumables | 62 | SEMI backs Samsung and TSMC’s $119 billion US chip expansion ... - eeNews Europe | https://news.google.com/rss/articles/CBMilgFBVV95cUxNS21lcU10MkdDRFVWakx1UG4wbUVBVF9HM1VJWEpzQk95RXBLNnp2cFJfRzdxdU5PcnRBQXFoUGg3d0Frdm16XzFnQmZycUVXQmc5RWEtMHJiMVdPVi1SRENaTVcwdU… |
 | 2026-12-24 | Google News: US domestic semiconductor supply chain advanced packaging materials equipment | Semiconductor materials and consumables | 62 | 2027 Outlook: India eyes shift from chip design services to indigenous IP, commercial silicon, say Cadence, .. - electronics.economictimes.indiatimes.com | https://news.google.com/rss/articles/CBMiqAJBVV95cUxNdnZ2OXVJdzJtSUowSkktWTFZTUZTanFNMlYybEFtU1E1a0RGQTRUVVI4bmdjWWpJTkVrbXFXZ2IxUXJ4ZkpNalJxWTdreVN6MXlqVDFva0Q3Qy0yRE9JQmZYa2RKdH… |
-| 2026-12-24 | Google News: physical AI robotics world model | Physical AI and robotics | 61 | Physical AI in retail supply chains: From the dashboard to the warehouse floor - The Robot Report | https://news.google.com/rss/articles/CBMinAFBVV95cUxQOC1qT2xNclR3MjgzbHJqQUxKNHltV2RFNGtRMG96NEZzeGZsd1l4eGRQU3JLZHdibHBTNlFTUWk2SWttakQtUjJ0MUJwQ3BGelJCTmZkODEtYXlPbWUwRC02WllEaE… |
-| 2026-12-24 | Google News: physical AI robotics world model | Physical AI and robotics | 61 | General-Purpose AI Outperforms Robotics Models in Factory Tasks - THE ELEC, Korea Electronics Industry Media | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CSThHc1VMZnNsS3NGTDV6WG1DVXlEUVpPNzdVVkUtRlZFU3d0T3JqX19pdjA1NUV5UUdpMHA4R0hQYUJjVmNkRUNQUDZuNVR3aVFzV2x5YjBvTmFTbW5ScnUtbWY4RU… |
-| 2026-12-23 | Google News: AI data center liquid cooling power | HBM memory and context storage; AI data center power and cooling | 68 | Cold-Plate SSD Brings Liquid-Cooling Directly to Storage - Electronic Design | https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXVITVFCWnhLdGFlNndoZl8tMjQybHBkQ3hhNzAwWnZIZHgzRGVDWmd4M2lCaTFZc2VUcGJKSzRSTHptdnU5V212ZF9uOUs3blA5MEFVMDBCRUpZd1FnZnE1MVluT1… |
 
 ## 高相关 arXiv 论文
 
@@ -99,27 +98,27 @@ _无_
 
 | 代码 | 涨跌幅 | 价格 | 市场 |
 | --- | --- | --- | --- |
-| BTDR | 11.65 | 3.45 | 美股 |
-| GLXY | 8.85 | 10.7 | 美股 |
-| IREN | 8.62 | 13.74 | 美股 |
-| SMR | 5.94 | 3.03 | 美股 |
-| 600111.SS | 3.69 | 36.01 | A股 |
-| 002389.SZ | 3.65 | 17.34 | A股 |
-| COIN | 3.55 | 101.72 | 美股 |
-| UUUU | 3.05 | 6.75 | 美股 |
+| IREN | 8.6166 | 13.74 | 美股 |
+| DELL | 2.478 | 369.71 | 美股 |
+| CRWV | 2.3502 | 57.05 | 美股 |
+| FLNC | 2.057 | 6.45 | 美股 |
+| HPE | 1.9419 | 50.92 | 美股 |
+| LNG | 1.6544 | 314.6 | 美股 |
+| NTAP | 1.6516 | 206.18 | 美股 |
+| MSFT | 1.395 | 466.63 | 美股 |
 
 ### 跌幅靠前
 
 | 代码 | 涨跌幅 | 价格 | 市场 |
 | --- | --- | --- | --- |
-| 688535.SS | -9.38 | 76.9 | A股 |
-| 688498.SS | -8.79 | 654 | A股 |
-| 300604.SZ | -7.94 | 176.94 | A股 |
-| 688120.SS | -6.59 | 198.02 | A股 |
-| 002851.SZ | -6.42 | 58.26 | A股 |
-| 300990.SZ | -6.31 | 63.5 | A股 |
-| 920808.BJ | -6.2 | 38.71 | A股 |
-| 300870.SZ | -6.2 | 71.76 | A股 |
+| CRDO | -2.9281 | 94.15 | 美股 |
+| CIEN | -2.5621 | 267.35 | 美股 |
+| ASTS | -2.556 | 27.83 | 美股 |
+| MRVL | -2.4122 | 160.61 | 美股 |
+| BE | -2.3401 | 212.42 | 美股 |
+| GLW | -1.824 | 107.11 | 美股 |
+| LITE | -1.8106 | 632.33 | 美股 |
+| COHR | -1.6544 | 257.4 | 美股 |
 
 ## 输出文件
 
