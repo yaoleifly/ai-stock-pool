@@ -1,4 +1,5 @@
 import { workbenchOrigin, makeResearchUrl, parseResearchReturn, reportUrl, readLinks, saveLink } from './research-bridge.js';
+import { checkSummary, normalizePoolState, tradePosition } from './trade-position.js';
 const linkStorage = { getItem: key => window.localStorage.getItem(key), setItem: (key, value) => window.localStorage.setItem(key, value) };
 const isDesignPreview = location.hostname === 'stocks-design-preview.mastergo.workers.dev';
 const incomingResearch = parseResearchReturn(location.hash);
@@ -297,6 +298,9 @@ const marketState = {
   stale: false,
   timer: null
 };
+
+// 每天收盘后重算的日线状态（monk-server 算好，登录后可读）
+const poolDailyState = { data: null, loaded: false };
 
 const discoveryState = {
   candidates: [],
@@ -1679,7 +1683,7 @@ function policyMappedStocks(categories = []) {
 
 function policyStatusMeta(status) {
   const values = {
-    scheduled_snapshot: { label: "定时快照", className: "partial", note: "计划每小时更新，以实际数据时间为准" },
+    scheduled_snapshot: { label: "定时快照", className: "partial", note: "每天更新几次，以实际数据时间为准" },
     live: { label: "动态更新", className: "live", note: "六项数据源均正常" },
     partial: { label: "部分降级", className: "partial", note: "部分指标使用最近快照" },
     fallback: { label: "快照模式", className: "fallback", note: "实时接口暂不可用" },
@@ -1690,7 +1694,7 @@ function policyStatusMeta(status) {
 
 function policyFreshnessMeta(freshness) {
   const values = {
-    scheduled_snapshot: { label: "定时快照", className: "partial", note: "计划每小时更新，以实际数据时间为准" },
+    scheduled_snapshot: { label: "定时快照", className: "partial", note: "每天更新几次，以实际数据时间为准" },
     live: { label: "交易时点", className: "live" },
     current: { label: "源站最新", className: "current" },
     delayed: { label: "低频更新", className: "delayed" },
@@ -1869,7 +1873,7 @@ function renderPolicy() {
         <span>计算于 ${escapeHtml(asOfText)}</span>
       </div>
       <div>
-        <span>政策快照每小时更新 · 民调/通胀跟随源站</span>
+        <span>政策快照每天更新几次 · 民调/通胀跟随源站</span>
         <button id="policyRefresh" type="button" ${policyState.loading ? "disabled" : ""}>
           <i data-lucide="refresh-cw" aria-hidden="true"></i>
           ${policyState.loading ? "更新中" : "获取最新快照"}
@@ -2248,15 +2252,7 @@ function getMappingTier(stock) {
 }
 
 function getTradePosition(stock, quote) {
-  const position = stock.market_state || "";
-  if (position.includes("过热") || position.includes("高位") || position.includes("处年内高点")) return "偏拥挤，优先等回踩";
-  if (position.includes("回调") || position.includes("距高点") || position.includes("偏弱")) return "回撤区间，适合复核基本面";
-  if (quote && Number.isFinite(quote.changePercent)) {
-    if (quote.changePercent > 4) return "短线偏强，注意追高";
-    if (quote.changePercent < -4) return "短线偏弱，确认是否基本面破坏";
-    return "日内位置温和";
-  }
-  return "缺少行情，按中性处理";
+  return tradePosition(poolDailyState.data, stock.ticker, quote);
 }
 
 function getDecisionStatus(stock) {
@@ -2264,7 +2260,7 @@ function getDecisionStatus(stock) {
   if (action) return candidateActionLabel(action);
   const candidate = getCandidatesForTicker(stock.ticker)[0];
   if (candidate) return discoveryRecommendationLabel(candidate.recommendation);
-  if (stock.status.includes("过热") || stock.status.includes("高估值")) return "等回踩";
+  if (stock.status.includes("过热") || stock.status.includes("高估值")) return "估值待复核";
   if (stock.status.includes("核心") || stock.status.includes("正式")) return "重点跟踪";
   return stock.status || "待评级";
 }
@@ -2304,8 +2300,8 @@ function discoveryPresenceLabel(value) {
 }
 
 function discoveryScoreClass(score) {
-  if (score >= 76) return "high";
-  if (score >= 62) return "medium";
+  if (score >= 65) return "high";
+  if (score >= 45) return "medium";
   return "low";
 }
 
@@ -2484,14 +2480,20 @@ function renderDecisionPanel(visibleStocks) {
   const previous = getPreviousHistory();
   const actionCounts = getActionCounts();
   const missing = marketState.requested ? marketState.missing : latest?.missingQuotes || [];
+  const daily = checkSummary(poolDailyState.data);
+  // 每日任务没拿到行情时，当天的候选分数少了一项，要说出来
+  const runShort = latest && latest.quotesReceived < latest.poolSize;
   const quoteRequested = marketState.requested || latest?.quotesRequested || stocks.length;
   const quoteReceived = marketState.requested ? marketState.received : latest?.quotesReceived || Object.keys(marketState.quotes).length;
+  const healthy = !missing.length && quoteReceived >= quoteRequested && !runShort && (daily.ok || !poolDailyState.loaded);
   const signalsDelta = latest && previous ? latest.signals - previous.signals : 0;
   const observeDelta = latest && previous ? latest.observeCount - previous.observeCount : 0;
   const topObserve = observe.slice(0, 7);
   const healthItems = [
     `股票池 ${stocks.length} 只（美股 ${stocks.filter((stock) => stock.market === "美股").length} / A股 ${stocks.filter((stock) => stock.market === "A股").length}）`,
-    `行情 ${quoteReceived}/${quoteRequested}${missing.length ? `，缺 ${missing.map(displayTicker).join("、")}` : "，全覆盖"}`,
+    `行情 ${quoteReceived}/${quoteRequested}${missing.length ? `，缺 ${missing.map(displayTicker).join("、")}` : quoteReceived >= quoteRequested ? "，全覆盖" : "，暂时拿不全"}`,
+    poolDailyState.loaded ? daily.text : null,
+    runShort ? `${latest.date} 每日任务只拿到 ${latest.quotesReceived}/${latest.poolSize} 只行情，当天的发现分数不完整` : null,
     `arXiv ${discoveryState.papers.length || latest?.arxivPapers || 0} 篇`,
     `最后有效报告 ${discoveryState.asOf || latest?.date || "待加载"}`,
     discoveryState.status?.attemptedDate && discoveryState.status.attemptedDate !== discoveryState.asOf
@@ -2516,7 +2518,7 @@ function renderDecisionPanel(visibleStocks) {
     </div>
     <div class="decision-card health">
       <span>数据健康</span>
-      <strong>${missing.length ? "有缺口" : "正常"}</strong>
+      <strong>${healthy ? "正常" : "有缺口"}</strong>
       <ul>${healthItems.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
     </div>
     <div class="decision-card trend">
@@ -2752,6 +2754,14 @@ function updateConnectionUi() {
   }
 }
 
+async function loadPoolDailyState() {
+  if (!onMonk) return;
+  const payload = await monkApi("/invest/pool-state");
+  poolDailyState.data = normalizePoolState(payload);
+  poolDailyState.loaded = true;
+  renderAll();
+}
+
 async function loadQuotes(force = false) {
   if (window.location.protocol === "file:") {
     marketState.error = "行情暂离线";
@@ -2956,6 +2966,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
   if (window.lucide) window.lucide.createIcons();
   loadQuotes(false);
+  loadPoolDailyState().catch((error) => console.error(error));
   marketState.timer = window.setInterval(() => loadQuotes(false), 60_000);
   policyState.timer = window.setInterval(() => loadPolicyData(false), 300_000);
 });

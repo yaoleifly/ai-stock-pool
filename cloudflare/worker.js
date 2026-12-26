@@ -151,16 +151,19 @@ export function buildMobileBriefing(signalRows, poolRows, searchParams, now = ne
   };
 }
 
+// 任务每小时排一次，但 GitHub 实际一天只跑四次左右，隔 6 小时是常态
+const POLICY_STALE_MS = 12 * 3600000;
+
 export function selectPolicySnapshot(candidates, now = Date.now()) {
   const valid = candidates.filter(payload => payload?.index && Array.isArray(payload.drivers)
     && payload.drivers.length === 6 && Number.isFinite(Date.parse(payload.asOf)));
   valid.sort((a, b) => Date.parse(b.asOf) - Date.parse(a.asOf));
   if (!valid.length) throw new Error('No valid policy snapshot');
   const payload = valid[0];
-  const stale = now - Date.parse(payload.asOf) > 3 * 3600000;
+  const stale = now - Date.parse(payload.asOf) > POLICY_STALE_MS;
   return { ...payload, sourceStatus: payload.status, status: 'scheduled_snapshot', stale,
-    warning: stale ? '政策快照超过三小时未更新' : payload.warning || null,
-    method: { ...payload.method, marketRefresh: '定时快照，计划每小时更新；更新时间以数据源为准' } };
+    warning: stale ? '政策快照超过 12 小时未更新' : payload.warning || null,
+    method: { ...payload.method, marketRefresh: '定时快照，每天更新几次；更新时间以数据源为准' } };
 }
 
 async function loadPolicySnapshot(request, env) {

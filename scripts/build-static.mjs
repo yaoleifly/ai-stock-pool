@@ -15,6 +15,7 @@ const files = [
   "llms.txt",
   "brand.svg",
   "research-bridge.js",
+  "trade-position.js",
   "stock-pool.csv",
   "discovery-candidates.csv",
   "discovery-signals.csv",

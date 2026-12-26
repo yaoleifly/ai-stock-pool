@@ -71,7 +71,7 @@ flowchart LR
     F --> UI
     Q["/api/quotes"] --> UI
     P["/api/policy"] --> UI
-    G["GitHub Actions 每小时运行 Python"] --> P
+    G["GitHub Actions 定时运行 Python"] --> P
     UI --> W["Cloudflare Worker"]
 ```
 
@@ -86,7 +86,7 @@ flowchart LR
 | 静态页面 | 原生托管 | Workers Static Assets |
 | `/api/health` | Python Function | Worker 本地计算 |
 | `/api/quotes` | 独立运行 | Worker 直接批量获取腾讯行情 |
-| `/api/policy` | 独立运行 | 每小时 Python 快照，失败时回退部署快照 |
+| `/api/policy` | 独立运行 | 每天约 4 次 Python 快照，失败时回退部署快照 |
 | API Key | 不需要 | 不需要 |
 | 推荐场景 | 完整自托管 | 正式站独立托管 |
 
@@ -111,8 +111,8 @@ Cloudflare 会执行 `npm run build`，把页面、数据快照和日报整理�
 正式站 `monk.party/invest/pool/` 使用独立 Worker，不再代理 Vercel：
 
 - `/api/quotes`：直接批量获取腾讯财经行情，缓存 60 秒；交易所行情可能延迟，缺失数据会明确标记。
-- `/api/policy`：读取本仓库 main 分支的最新政策快照，与部署快照比较后选较新数据；超出三小时提示过期。
-- GitHub Actions `Refresh policy snapshot` 每小时运行原 Python 算法，保留政策压力和机构拥挤度计算；第三方数据源失败时保留原降级标记。
+- `/api/policy`：读取本仓库 main 分支的最新政策快照，与部署快照比较后选较新数据；超过 12 小时提示过期。
+- GitHub Actions `Refresh policy snapshot` 每小时排一次（GitHub 实际每天跑约 4 次）原 Python 算法，保留政策压力和机构拥挤度计算；第三方数据源失败时保留原降级标记。
 - `/api/mobile/briefing` 和 `/api/mobile/feed` 在 Worker 内运行。
 - 正式站要登录 Monk 账号才能用（`cloudflare/auth.js`）：没登录时首页是介绍和登录入口（`gate.html`），数据文件和接口返回 401，只有 `/api/health` 和样式、图标公开。自己部署时把环境变量 `REQUIRE_LOGIN` 设为 `0` 就不检查登录。
 - `/api/mobile/analyze` 需要通过 `npx wrangler secret put DEEPSEEK_API_KEY` 配置密钥；未配置时返回明确的 503 状态。可选 `DEEPSEEK_MODEL`，不要将密钥写进代码。
@@ -189,6 +189,10 @@ python3 sync_pool.py \
 ```
 
 省略参数时，脚本默认读取项目上一级目录中的 `美股股票池.csv` 与 `A股映射股票池.csv`。
+
+股票池里每只的行情先问腾讯，缺的逐只用 Yahoo 补，还缺的会写进 `discovery-history.csv` 的 `missing_quotes`，页面「数据健康」会提示。A 股源表不在仓库里时，从 `stock-pool.csv` 还原 A 股和美股的对应关系。
+
+「交易位置」不读 `stock-pool.csv` 的 `market_state`（那是 2026 年 6 月手写的备注）。正式站用 monk-server 每天收盘后重算并核对过的日线状态（`/invest/pool-state`）；自己部署时没有这个接口，会显示「日线状态暂时拿不到」。
 
 正式源表与主动发现层是两套状态：发现引擎只生成 `observe`、`already_in_pool`、`reject` 等研究建议，不会自动把候选写入正式股票池。
 
