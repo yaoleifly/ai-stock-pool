@@ -1,13 +1,11 @@
 import { getQuotes } from "./quotes.js";
 import { mobileFeed, mobileAnalyze } from "./mobile.js";
+import { LOGIN_ORIGIN, isOpen, whoIs } from "./auth.js";
 
 const QUOTE_CACHE_SECONDS = 60;
 const POLICY_CACHE_SECONDS = 300;
 
 const SECURITY_HEADERS = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
   "Referrer-Policy": "strict-origin-when-cross-origin",
   "X-Content-Type-Options": "nosniff",
   "Strict-Transport-Security": "max-age=31536000",
@@ -219,13 +217,13 @@ async function handleApi(request, env) {
     }
   }
   if (pathname === "/api/mobile/feed") {
-    try { return jsonResponse(await mobileFeed(), 200, 'public, max-age=0, s-maxage=600'); }
+    try { return jsonResponse(await mobileFeed(), 200, 'private, max-age=600'); }
     catch { return jsonResponse({ error: 'Feed unavailable', items: [] }, 503); }
   }
   if (pathname === "/api/mobile/briefing") {
     try {
       const [signals, poolRows] = await Promise.all([loadDiscoverySignals(request, env), loadPool(request, env)]);
-      return jsonResponse(buildMobileBriefing(signals, poolRows, new URL(request.url).searchParams), 200, "public, max-age=0, s-maxage=900, stale-while-revalidate=1800");
+      return jsonResponse(buildMobileBriefing(signals, poolRows, new URL(request.url).searchParams), 200, "private, max-age=900");
     } catch (error) {
       return jsonResponse({ schemaVersion: "1.0", error: { code: "DATA_UNAVAILABLE", message: "主动发现数据暂时不可用", retryable: true } }, 503);
     }
@@ -249,12 +247,14 @@ export function withScriptNonce(response) {
 
 // 2026-12-13 起股票池也挂在 monk.party/invest/pool/（Cloudflare 路由 monk.party/invest/pool* 指到这个 Worker）。
 // 这里把前缀去掉再交给静态资源和 /api；页面里的资源和接口都写成相对路径，所以两个地址都能用。
-export const LEGACY_HOST = "stocks.mastersgo.cc";
-export const CANONICAL_ORIGIN = "https://monk.party";
-export const BASE_PATH = "/invest/pool";
-export function stripBasePath(request) {
+// 只在 monk.party 上提供服务：登录 cookie 只有那里有。旧域名 stocks.mastersgo.cc、*.workers.dev 都转过去，
+// 不然从那些地址能绕开登录。本地预览用 npx wrangler dev --host monk.party，或者加 --var REQUIRE_LOGIN:0。
+const CANONICAL_ORIGIN = LOGIN_ORIGIN;
+const HOME_HOST = new URL(LOGIN_ORIGIN).hostname;
+const BASE_PATH = "/invest/pool";
+export function stripBasePath(request, env = {}) {
   const url = new URL(request.url);
-  if (url.hostname === LEGACY_HOST) {
+  if (url.hostname !== HOME_HOST && env.REQUIRE_LOGIN !== "0") {
     const cleanPath = url.pathname === BASE_PATH || url.pathname.startsWith(BASE_PATH + "/")
       ? url.pathname
       : `${BASE_PATH}${url.pathname === "/" ? "/" : url.pathname}`;
@@ -267,22 +267,48 @@ export function stripBasePath(request) {
   return { request: new Request(url, request) };
 }
 
+// 登录后才能看的内容只许这个人的浏览器缓存
+function asPrivate(response) {
+  const output = new Response(response.body, response);
+  const cache = output.headers.get("cache-control") || "";
+  output.headers.set("cache-control", cache.includes("immutable") ? cache.replace("public", "private") : "private, no-cache");
+  return output;
+}
+
+// 没登录：首页给介绍和登录入口，其它一律 401
+async function gate(url, env, who) {
+  if (url.pathname !== "/" && url.pathname !== "/index.html") {
+    return who === "unknown"
+      ? jsonResponse({ error: "登录状态暂时查不到，请稍后再试" }, 503)
+      : jsonResponse({ error: "登录 Monk 账号后才能用", login: `${LOGIN_ORIGIN}/me/?next=${BASE_PATH}/` }, 401);
+  }
+  const page = withScriptNonce(await env.ASSETS.fetch(new Request(new URL("/gate", url))));
+  const output = new Response(page.body, { status: who === "unknown" ? 503 : page.status, headers: page.headers });
+  output.headers.set("cache-control", "private, no-store");
+  return output;
+}
+
 export default {
   async fetch(original, env) {
-    const based = stripBasePath(original);
+    const based = stripBasePath(original, env);
     if (based.redirect) return Response.redirect(based.redirect, based.status || 301);
     const request = based.request;
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: applyHeaders({}) });
+    const url = new URL(request.url);
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: applyHeaders({}) });
+
+    const open = isOpen(url.pathname);
+    if (!open && env.REQUIRE_LOGIN !== "0") {
+      const who = await whoIs(request);
+      if (who !== "user") return gate(url, env, who);
     }
-    if (new URL(request.url).pathname === '/api/mobile/analyze' && request.method === 'POST') {
+    if (url.pathname === '/api/mobile/analyze' && request.method === 'POST') {
       try { return await mobileAnalyze(request, env); } catch { return jsonResponse({error:{code:'AI_UNAVAILABLE',message:'AI 分析暂时不可用，请稍后重试。'}},502); }
     }
-    const url = new URL(request.url);
     if (!url.pathname.startsWith("/api/")) {
-      // 首页经过 Worker 只是为了加 nonce：GET 和 HEAD 都照常交给静态资源
+      // 首页经过 Worker 还要加 nonce：GET 和 HEAD 都照常交给静态资源
       const asset = await env.ASSETS.fetch(request);
-      return url.pathname === "/" || url.pathname === "/index.html" ? withScriptNonce(asset) : asset;
+      if (open) return asset;
+      return asPrivate(url.pathname === "/" || url.pathname === "/index.html" ? withScriptNonce(asset) : asset);
     }
     if (request.method !== "GET") return jsonResponse({ error: "Method not allowed" }, 405);
     return handleApi(request, env);

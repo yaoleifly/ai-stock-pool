@@ -1,6 +1,6 @@
 # AI 产业链股票池（monk.party/invest/pool）
 
-> 把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力。属于 monk 宇宙（https://universe.monk.party/）里的 Monk 投研，看到线索可以一键带进股市挖掘机 https://monk.party/invest/ 做深度研究（免费，用 Monk API）。旧地址 https://monk.party/invest/pool/ 也能访问。免费使用，不构成投资建议。
+> 把 AI 产业链上的美股和 A 股映射放进一张关系图：上中下游位置、新冒出来的候选、论文信号、行情位置和政策压力。属于 monk 宇宙（https://universe.monk.party/）里的 Monk 投研，看到线索可以一键带进股市挖掘机 https://monk.party/invest/ 做深度研究。要登录 Monk 账号（https://monk.party/me/）才能用，登录后免费，不构成投资建议。
 
 ## 页面
 - [产业图谱](https://monk.party/invest/pool/#graphView)：上游 / 中游 / 下游的公司和它们之间的关系（产业链、资本开支、电力映射、主题关联、A 股映射）
@@ -10,10 +10,8 @@
 - 个股：https://monk.party/invest/pool/?stock=NVDA 直接选中一只；详情里有 Monk AI 解读（每只每天更新一次），完整的个股速览在 https://monk.party/invest/?s=NVDA
 
 ## 数据接口（只读 JSON）
-- https://monk.party/invest/pool/api/health ：标的数量、各市场数量
-- https://monk.party/invest/pool/stock-pool.csv ：股票池（代码、公司、市场、产业链位置、板块）
-- https://monk.party/invest/pool/discovery-candidates.csv ：主动发现的候选
-- https://monk.party/invest/pool/arxiv-papers.csv ：论文信号
+- https://monk.party/invest/pool/api/health ：标的数量、各市场数量（不用登录）
+- 其它数据文件和接口都要登录，没登录返回 401
 
 ## 相关
 - 挖掘机（AI 投资研究）：https://monk.party/invest/
