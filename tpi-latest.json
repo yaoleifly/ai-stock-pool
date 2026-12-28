@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-28T02:56:40.348451+00:00",
+  "asOf": "2026-12-28T11:53:11.137351+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
   "summary": "压力尚未进入高位，政策转向仍缺少足够的市场与政治约束。",
   "index": {
-    "value": 53.4,
+    "value": 58.4,
     "zone": "neutral",
-    "change5d": -12.8
+    "change5d": -7.8
   },
   "drivers": [
     {
@@ -78,14 +78,14 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 12.2,
-      "value": "14.82",
-      "changeLabel": "近5日 -5.56",
+      "pressureScore": 45.2,
+      "value": "17.17",
+      "changeLabel": "近5日 -0.22",
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
-      "updatedAt": "2026-12-24T18:15:00+00:00",
-      "freshness": "delayed",
-      "freshnessLabel": "最近交易日",
+      "updatedAt": "2026-12-28T11:38:01+00:00",
+      "freshness": "live",
+      "freshnessLabel": "最新交易时点",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -131,7 +131,7 @@
     {
       "id": "market",
       "name": "市场与波动压力",
-      "score": 27.3,
+      "score": 38.3,
       "components": [
         "MOVE",
         "标普500",
@@ -155,7 +155,7 @@
     {
       "date": "2026-11-04",
       "label": "11.04",
-      "value": 70.6
+      "value": 70.5
     },
     {
       "date": "2026-11-11",
@@ -199,19 +199,12 @@
       "name": "关税与贸易",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 7,
+        "escalation": 6,
         "softening": 1,
         "execution": 0,
-        "monitoring": 0
+        "monitoring": 1
       },
       "items": [
-        {
-          "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "publishedAt": "2026-12-17T08:00:00+00:00",
-          "phase": "escalation"
-        },
         {
           "title": "Trump says U.S. and Canada reached deal to delay 50% U.S. tariffs on Canadian imports - NPR",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSzhrd21rSldqYjJuV1lCdWxVbE8xWVhQM3pKRDltTDJrLWMtM09IUFFOR05LbllKd0VUblUxOTdwdHpTSjFIbktvTG9pVk5nT1JEMzl5RzRLMFhORC0zUDk5Nkx5aWlRUC1jc3dzWHo?oc=5",
@@ -224,6 +217,13 @@
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDQ4MzBmeUdBV0VLNnNTVXFKU3NkUVowYXZxVE5nNTJiYU9YT1dWOWRhdEg3ZG5NelNqSW55clZsb0lXbVdvOFQyVDdodGEzandYQ1BDUGZTbmc1eUU4c3pNUGlMUFc1b2Z1d0xQdGpEVHhzQnhNa1ZUdGNJZFREdVpyZmpkUQ?oc=5",
           "source": "The New York Times",
           "publishedAt": "2026-08-18T07:00:00+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "Democratic wins would shift Congress' trade debate but fall short of US tariff rollbacks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObVJlTmFuVEh3WkZZZS12S0NPTjRoamIzUVJCNURKWHl6QzR5eHpjT0pobGt0b0ZSLWw0TE1seWV0S1ZLRjJOb1ByZWVCVmJEcXRlZ29kbzA0X0ppTmVTZ1M4cHVSRnhWMy1USGxhTmtROFU0V3luU1lsWTlkeVFqU3BwUXlQaTU2NEpPNC1xRTE0TlFyRjJYd1ZCNlhsZHFiaFpFbGNlem9pdm0teVZaUExyY2x6QTFnWUQzamdDYlpVT0hlUXdfY1h0bks0Zw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-11-01T07:00:00+00:00",
           "phase": "escalation"
         },
         {
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-28T02:56:39.681364+00:00",
+      "updatedAt": "2026-12-28T11:53:10.426621+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -258,18 +258,18 @@
       },
       "items": [
         {
-          "title": "Trump says he won’t sign chip export bill, but will allow it to take effect - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
-          "source": "CNN",
-          "publishedAt": "2026-12-27T21:39:02+00:00",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-12-28T08:29:23+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress - Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5",
-          "source": "Tom's Hardware",
-          "publishedAt": "2026-12-27T23:20:28+00:00",
-          "phase": "escalation"
+          "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-28T08:36:47+00:00",
+          "phase": "monitoring"
         },
         {
           "title": "Trump Reverses Course on AI Chip Export Bill: ‘Bad and Dangerous’ - Newsweek",
@@ -279,10 +279,10 @@
           "phase": "monitoring"
         },
         {
-          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T09:03:34+00:00",
+          "title": "Trump Won't Sign Semiconductor Export Control Bill, Allows It to Take Effect - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2dqcGEyeHEySFpiZTZ5LUxzOXFPbm1QUjJVYmE4NzJTb0NUQkc3bUprb0s5b05xRVVuYU5sTk1NYXM1eGNXT1lkcUVUdWNuajdtbGVPQ3RSSWx3Wlg0aEJHQ3g3S1hqNkJrelNXWEk5QUhzaTBZVW1ZUXBjV2pxUTg0ck4?oc=5",
+          "source": "조선일보",
+          "publishedAt": "2026-12-27T23:42:22+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-28T02:56:39.443404+00:00",
+      "updatedAt": "2026-12-28T11:53:10.364339+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -304,38 +304,38 @@
       "phase": "escalation",
       "phaseCounts": {
         "escalation": 4,
-        "softening": 3,
+        "softening": 1,
         "execution": 0,
-        "monitoring": 1
+        "monitoring": 3
       },
       "items": [
         {
-          "title": "U.S. military strikes Iranian targets in first military action in a month - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3ZaTmR4OEVQWjVMZWRibUo2TGJTRDMtUVl6SmdLblprZlRsOXNPeTNvVmJRX2VUbU5JX3dCeXFfbUtqaExPa2pxZzByOEl4aDNNOThMajlXMnNHdFhFVlViTmIzTVZqMmh4RnVsMkdNTmV5ZGNVUThJYjZBRHpfdmFTY0QzYVpuUDdXUFl4c21VWDhvNWZib3NFbE00QQ?oc=5",
-          "source": "CBS News",
-          "publishedAt": "2026-08-30T07:00:00+00:00",
+          "title": "Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2Y2X1JlRXc2NEZjUFRUdnV2MFhuMEt1ZjV5SmxJdW4zd1BUWmFGcWc1RU10enlOeGRhRnhwcFp5VXcyQzhmckVOSUdaMS03OU85QUJmMm1UM1AxSk5OT003bVdROXhNMVE5Y0VkX0dubjlLZlR3NmFUVEQ5U1JfX3prNzBleUd0WjVpd2VJWE1hMDFEN3JaNDkwZkF3WXNOaG9RQkFkSjlFdkJQ?oc=5",
+          "source": "The Guardian",
+          "publishedAt": "2026-12-28T07:28:00+00:00",
           "phase": "escalation"
         },
         {
-          "title": "U.S. and Iran pause fighting, Trump dismisses concerns of dwindling stockpiles - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SzJtbzRPcjctRkx3Z0x3aGJUdm5zaEtkNExTLXYwczlGNUNxZ2V3VTZ4Wm9BOG1JUHdpM3licHFJVWU3d1RGRlE2bFlMN1NNSEFIQ3pPaS00TmpPcVdrODNaSFlWVDBSWTRqZTRn0gFzQVVfeXFMUDNxZFJCcW1MQVBXb3JrWWxhSFVLTVBOQlhFOVl3Nm9PT2xtLURudDkydFdsaUM5RmZUWUx3S1JpUjNCZkNTLU9EVWw0MWxCRlhvNWpQRGJscFE2bmZnNVRVUUJMOFIwRnJtX25RN2EtcWJMSQ?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-07-27T07:00:00+00:00",
-          "phase": "softening"
+          "title": "Trump says US hit military targets in Cuba - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-28T09:48:06+00:00",
+          "phase": "monitoring"
         },
         {
-          "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
-          "source": "Ynetnews",
-          "publishedAt": "2026-09-25T07:00:00+00:00",
-          "phase": "softening"
+          "title": "Trump Responds as Iran Claims Nuclear Program ‘Stronger Than Before’ - Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVJJMGc2d25HRDFPZ3YyN0lmcl91cnc5ZEpMV0FNcTNDU2x4ZTFrM0d1TDgwVVBTcGdsWkpia0xIbHQwcl9ocHdGQjR4ZklUZzBiVGowSmtadHV0eEUwU3MxTDJidDRuVXFSN0JQUEFpamxVVmtyNEVrTktSUDVxcFF0ZHNjMElubmV3ek9ZWHlFcndKUzdVTG9UbDI0dC1SU2c?oc=5",
+          "source": "Newsweek",
+          "publishedAt": "2026-12-27T21:45:00+00:00",
+          "phase": "monitoring"
         },
         {
-          "title": "U.S. officials believe sanctions could hurt Iran more than bombs - Axios",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKWnotVXlUcGZSMVN3RUNfWFhlY1d2dFFQWU4talV0ZVdZc2Y2djk4bDFnd01tVTZ6VUlUSVFESWs0WjFEamFVdy02d01aMnhtYmVvWTlaZ0xsLTRZSzNWdVVET2VlUGdIdWExZ3paelQyVTlvQXdKZzFuQ1oxdjA?oc=5",
-          "source": "Axios",
-          "publishedAt": "2026-07-27T07:00:00+00:00",
-          "phase": "escalation"
+          "title": "US launches military operation in Cuba after months of Trump pressure on communist regime - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa01FaU1pa2JfakZOY3VaNTFUOTZ0N0FZeWVyaUR6TDY4UjF0bm1zYmFEMVJxVjE5UEJ5NHE3ZXpOcTBxT1FnLVVxbVNPNEdOZ2kxc19LQ0VjalFiVTBzZnJvd1N5cWFNaUtBUk5UenZsdGh5X0d2YV9YVGZfeV9IM3NwOGZhUFc4WENfczllVGRILUE3dEo2OUREYVlPbkdLY2ZwSVBSUWtKdk5qelRr0gG0AUFVX3lxTE5ENHZWTjYyRW5rLV9WMEVjNTBQQ1BGVG90SXBERXlnX091NER1N0o4RUxMUVN0a1FVODJXeWpMSTRDQ2FEY3lkaVBlZGtoMW5GNktjY2dFamdPZm5qZ3NzVTByZlQxSnIzbFZSNm5WWmxxdWluTDkwQVFfcXRGdlhFN0xNc0ZYS3l0NnZPcFBqZTFBcllaa2xiS2t6SzBtVWQ0c2djTFA0aUtxQVl0S2ZDMno0TQ?oc=5",
+          "source": "Fox News",
+          "publishedAt": "2026-12-28T07:17:38+00:00",
+          "phase": "monitoring"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-28T02:56:39.755055+00:00",
+      "updatedAt": "2026-12-28T11:53:10.327019+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-28T02:56:39.451814+00:00",
+      "updatedAt": "2026-12-28T11:53:10.394303+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-28T02:56:40.346357+00:00",
+    "asOf": "2026-12-28T11:53:11.135502+00:00",
     "aggregateScore": 65.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
@@ -15911,9 +15911,9 @@
     {
       "id": "vix",
       "name": "股市恐慌",
-      "freshness": "delayed",
-      "freshnessLabel": "最近交易日",
-      "updatedAt": "2026-12-24T18:15:00+00:00",
+      "freshness": "live",
+      "freshnessLabel": "最新交易时点",
+      "updatedAt": "2026-12-28T11:38:01+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     },
