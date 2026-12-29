@@ -293,6 +293,7 @@ Yahoo Finance 可能缺少特定市场代码或临时限流。页面会保留股
 - 不要把持仓明细、内部研究或付费数据内容提交到公开仓库；
 - 漏洞请通过 GitHub Security Advisory 私下报告，参见 [SECURITY.md](SECURITY.md)；
 - 源代码采用 [MIT License](LICENSE)；
+- 已知的数据缺口、退市标的清理与回测口径说明，详见 [DATA_KNOWN_ISSUES.md](DATA_KNOWN_ISSUES.md)；
 - 行情、新闻、论文和政策数据仍受原始提供方条款约束，详见 [NOTICE](NOTICE)。
 
 ## 参与贡献
