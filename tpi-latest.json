@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T02:53:04.308642+00:00",
+  "asOf": "2027-01-01T11:26:53.944243+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -7,7 +7,7 @@
   "index": {
     "value": 79.1,
     "zone": "extreme_pressure",
-    "change5d": 24.1
+    "change5d": 24.2
   },
   "drivers": [
     {
@@ -78,7 +78,7 @@
       "id": "vix",
       "name": "股市恐慌",
       "weight": 0.15,
-      "pressureScore": 52.7,
+      "pressureScore": 52.6,
       "value": "17.69",
       "changeLabel": "近5日 +2.01",
       "direction": "指数上升增加压力",
@@ -170,7 +170,7 @@
     {
       "date": "2026-12-02",
       "label": "12.02",
-      "value": 64.2
+      "value": 64.1
     },
     {
       "date": "2026-12-09",
@@ -180,12 +180,12 @@
     {
       "date": "2026-12-16",
       "label": "12.16",
-      "value": 82.7
+      "value": 82.6
     },
     {
       "date": "2026-12-23",
       "label": "12.23",
-      "value": 55.0
+      "value": 54.9
     },
     {
       "date": "2026-12-31",
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T02:53:03.533380+00:00",
+      "updatedAt": "2027-01-01T11:26:53.119456+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -251,38 +251,38 @@
       "name": "科技与出口管制",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 2,
-        "softening": 0,
+        "escalation": 1,
+        "softening": 1,
         "execution": 0,
         "monitoring": 6
       },
       "items": [
         {
-          "title": "What's in the chip bill that Trump says he won't sign? - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm51di1BTGU4b2xLSEUybENGQ2E1WEc5VEstQ3FMLUtWOUNoVkxNbGE2c09IZEhiWEdsWkozbXV1YXQ1OUFmTktzYmFQaldIbWdaVWJUUmNVRWE3U1dXTnVpcE5nX0xWTkQ3akRud3VlcWtsc1RUN21mZTUzdXlfSUwxcGI?oc=5",
-          "source": "CBS News",
-          "publishedAt": "2026-12-30T21:40:00+00:00",
+          "title": "Congress Sends AI Chip Export Control Package to the President: What… - Kelley Drye & Warren LLP",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWFZGX3RTcTkyR0toeXFqT1JPeUJTLXFheHBOVVo5Y05RMG5pa0FWMzVybG1BWWNnZjc3RUJMU21uTmZkemFaMmJoUEI1SWZESHVESGkyMkdfMjlvbnNZTGd4Vk1WcmZtT3E4ZW1RaTlnd2hqd0N4amtUYTJpOGQ2RzA5YWgwa3VlOUpLaldnNTRWNU13ZUt1ZnVSejZWX0FWUUtraGtWWGkxNjZTUDlqQlhuVlRWeXJpeHdNRk96bVN3TEV6WmtRX1l5MnN1YUlJRGFHRXNEYzhmNTNkRmFwc1o0cFVJRnkzMEs5UUhrR0hYdlRJbHdybzZZc2pUdnEyTVUyMGVNU29CeHVmQ2tnNVlFWQ?oc=5",
+          "source": "Kelley Drye & Warren LLP",
+          "publishedAt": "2026-12-23T08:00:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEF5RjluRkJxYUt3cmVyWDlLbFhrT251VmtqcjB3emYxNEZXSDliU2JjeklSSVJZZDQ0VjQ4TGlISWVtaDVkOWRhRy1LcFhHai1aZHFkWlhMM0hIVFJpYzhQcjVGaUZBcjRBNEI4em5KV09NbVhhOUZYQTZ6U3dqbmRQMmEyOGpUb0hn?oc=5",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-30T01:00:00+00:00",
+          "title": "Congress Passes Sweeping Export Controls Package, With Key Details To Follow In BIS Rulemaking - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRVpMdnAydDlBT2FuSWtEZ2VDemtNMlQxM2lTdlkzcGEzNjNGUm9kaF9KTmtTcEtNWGJQZnpwaVRvNWhlWnhkeDdPd0xVcXJVTXR1T2gtZVZhSDhXS3pNQWM4SV9qVUZXSjVkQi1IbGpYX2pHdnMzSUlYRTBPOWNHd2IzWFZ2RE03TjZCd25nalBPQnRFajVBRVBKLXVobVJ1dGtocU03eG9xYk5OODdjOGRUdllGcWYyLTFRTzlESnFMV0JzOVYwY1hzSDY4SGZuRUF2dTd1ckk0aHBwcXpnWUhLN1hEOEE0cXMxQld4cUJ0eXhlUnc?oc=5",
+          "source": "Legal 500",
+          "publishedAt": "2026-12-26T08:23:31+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Opinion | Trump’s good-cop, bad-cop opportunity - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVZHcUVuV0wyUDcya0hMbEZYM09PNk5hcnVNVDhaeTNSSDVXa3NoRHFFRERraUxGd25hNk8xdERSSWlwNFk1M0l0NGFqdDBXU1VHdFJFZVd4ZkpGVzB4VjVmaTF4VV9na1dSUF9UYmZqZGttRnhIX2hLamU1REIxbjVXdWFKblpIdkRIZkttaVBHTVY5R2xMYTFiVWpYYkVxQ3hYcjktc0o4aXZyNXFVcXQzRW5SSW93bUlB?oc=5",
-          "source": "The Washington Post",
-          "publishedAt": "2026-12-30T06:16:29+00:00",
+          "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
+          "source": "China Briefing",
+          "publishedAt": "2026-12-24T08:00:00+00:00",
           "phase": "monitoring"
         },
         {
-          "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-29T13:51:47+00:00",
+          "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+          "source": "Bloomberg.com",
+          "publishedAt": "2026-12-21T08:00:00+00:00",
           "phase": "monitoring"
         }
       ],
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T02:53:03.538373+00:00",
+      "updatedAt": "2027-01-01T11:26:53.063513+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -317,24 +317,24 @@
           "phase": "escalation"
         },
         {
-          "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-31T23:26:00+00:00",
+          "publishedAt": "2027-01-01T09:44:11+00:00",
           "phase": "escalation"
         },
         {
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFE5MmM3QkRwM3ZZNGVmRmh3bWl0QzhpN0w5V2dyX0gwUWZWem40WkhrQUJ0OEN2akNzN2dDWFRyMTJoeG5JRnVWN3VyTFVpRzFWNmotTUNPUC1fUlE3MktBZklJOWoyRVNTc3phWU5xODZqTWplNjdrMjRPRVdHblpveVl6S2kxSG5XXw?oc=5",
+          "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMk15TU9DMTFFNjFFcC11cFc0VjdzMzN3M3dCYTg0RGFDUXdTREVtYUFzdlJPNU9pS2psV0ZTcVZLWU1ydHp5Q1FZSkJfOWZ2N3NDbm9nUnBGWlIxOHQ0cmg2cG42M3VzV2JoN0VncDRnNVI5NWJ1TVFkUlhzWjdvWWZpenZDZw?oc=5",
           "source": "Yahoo",
-          "publishedAt": "2026-12-31T12:59:25+00:00",
+          "publishedAt": "2026-12-31T22:58:17+00:00",
           "phase": "escalation"
         },
         {
-          "title": "Iran waves regional threat, oil prices rise as Trump is said to mull resuming strikes - The Arab Weekly",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnE3Z3c4aXo3b1A2V05RbVI0YjZqX0VRM2UxUVR4ZFNVdUo4M0k0eERnM0tYTmVJQWNPRmd1TS1PWWcxekFURFNuNXFuZ0pUbnl0UF9EdDZ6Uy1qS2JtQ25ZbHVuWGpBc3YtLVFyYUtYbHZQSTUzc2VSaWpzbEdiSDN6eUZVZGo0Y3RMdVFqMC1XMEF6Z2NrTk5od2ViVlF3TW9z?oc=5",
-          "source": "The Arab Weekly",
-          "publishedAt": "2026-12-31T13:44:55+00:00",
+          "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNEttWnV6WTZ6aGhKbkNtQ1BqUkdZSEk3SFFDdEFhc3FXTFdTRnRNSlpUTV9GN1pGbmZ2WmVFNm9nT3VHRWZ1R1ZnRjZycGNDRG9JUGV3Y2p1am1qT2ZrVGZtZjJwZnRwS2JZb29qMXd0enJDd0U2REJ1dThzQ3F1SUV0Y0RfcEphOHBOOUQtRkNWTXp3SEViSzc2ZzZzckRGdk9CZ2Zoekxjd9IBrwFBVV95cUxOVDlOVmNycDhZTWlaTE9WTkxPUnY1YWVRdHlrV09pR2J3QnZ4Tkc0ZU1CaFZ1OGtlbkZnNGExYjl4UUtzNW1ycUE2MEE4aWZtN2FiTHdRSmJNVTdEVF9mQjNKRFQ5MW1aWnE2QlI1azE0UXBObllRbkhfVGRKa3NqYnpIa3pDSjdON1YwOHNXZDFUNkY0ZjFJZHZLYUsyb2puVjcyVG9NRUloTFU0ZkFJ?oc=5",
+          "source": "Fox News",
+          "publishedAt": "2026-12-31T16:00:50+00:00",
           "phase": "escalation"
         }
       ],
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T02:53:03.565317+00:00",
+      "updatedAt": "2027-01-01T11:26:53.356967+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T02:53:03.516130+00:00",
+      "updatedAt": "2027-01-01T11:26:53.146012+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2027-01-01T02:53:04.306368+00:00",
+    "asOf": "2027-01-01T11:26:53.942033+00:00",
     "aggregateScore": 68.2,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
